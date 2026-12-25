@@ -1,0 +1,48 @@
+{
+  "name": "flotille-manifest",
+  "version": "0.3.5",
+  "private": true,
+  "description": "Flotille Manifest: the directory and pixel wall blocks, the settings screen and the editor panels.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npm run build:blocks && npm run build:admin && npm run build:directory && npm run build:wall && node bin/copy-assets.mjs",
+    "postbuild": "node bin/guard-build.mjs",
+    "build:blocks": "wp-scripts build --webpack-src-dir=src/blocks --webpack-copy-php --blocks-manifest --output-path=build/blocks --experimental-modules",
+    "build:admin": "wp-scripts build settings=./settings/index.js --webpack-src-dir=src/admin --output-path=build/admin",
+    "build:directory": "wp-scripts build types-fields=./types-fields/index.js editor=./editor/index.js variations=./variations/index.js --webpack-src-dir=src/directory --output-path=build/directory",
+    "build:wall": "wp-scripts build placement-editor=./placement-editor/index.js --webpack-src-dir=src/wall --output-path=build/wall",
+    "start": "wp-scripts start --webpack-src-dir=src/blocks --webpack-copy-php --blocks-manifest --output-path=build/blocks --experimental-modules",
+    "lint:js": "wp-scripts lint-js src bin",
+    "lint:style": "wp-scripts lint-style \"src/**/*.scss\"",
+    "format": "wp-scripts format src tests/e2e bin"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "38.0.1"
+  },
+  "dependencies": {
+    "@wordpress/a11y": "5.4.1",
+    "@wordpress/api-fetch": "8.4.1",
+    "@wordpress/block-editor": "20.3.1",
+    "@wordpress/blocks": "17.4.1",
+    "@wordpress/components": "45.2.1",
+    "@wordpress/compose": "9.4.1",
+    "@wordpress/core-data": "9.4.1",
+    "@wordpress/data": "11.4.1",
+    "@wordpress/dataviews": "22.3.1",
+    "@wordpress/date": "6.4.1",
+    "@wordpress/dom-ready": "5.4.1",
+    "@wordpress/editor": "16.4.1",
+    "@wordpress/element": "10.4.1",
+    "@wordpress/hooks": "5.4.1",
+    "@wordpress/i18n": "7.4.1",
+    "@wordpress/icons": "21.2.1",
+    "@wordpress/interactivity": "8.4.1",
+    "@wordpress/interactivity-router": "3.4.1",
+    "@wordpress/notices": "6.4.1",
+    "@wordpress/plugins": "8.4.1",
+    "@wordpress/preferences": "5.4.1",
+    "@wordpress/server-side-render": "7.4.1",
+    "@wordpress/url": "5.4.1",
+    "leaflet": "1.9.4"
+  }
+}

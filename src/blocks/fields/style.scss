@@ -1,0 +1,79 @@
+.flotille-manifest-fields {
+	display: grid;
+	$columns: var(--flotille-manifest-fields-columns, 1);
+	grid-template-columns: repeat($columns, minmax(0, 1fr));
+	gap: 0.5rem 1.5rem;
+	margin: 0;
+
+	&__row {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+		padding-block: 0.35rem;
+		border-bottom:
+			1px solid
+			color-mix(in srgb, currentcolor 12%, transparent);
+	}
+
+	&__label {
+		font-size: 0.8em;
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		opacity: 0.7;
+		margin: 0;
+	}
+
+	&__value {
+		margin: 0;
+	}
+
+	&__image {
+		max-width: 200px;
+		height: auto;
+		border-radius: 4px;
+	}
+
+	&__group {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.95em;
+
+		th,
+		td {
+			padding: 0.35em 0.6em;
+			text-align: left;
+			border-bottom: 1px solid color-mix(in srgb, currentcolor 12%, transparent);
+			vertical-align: top;
+		}
+
+		th {
+			font-size: 0.8em;
+			text-transform: uppercase;
+			letter-spacing: 0.04em;
+			opacity: 0.7;
+		}
+	}
+
+	&__swatch {
+		display: inline-block;
+		width: 1em;
+		height: 1em;
+		border-radius: 3px;
+		border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+		vertical-align: middle;
+		margin-right: 0.35em;
+	}
+
+	&__gallery {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+
+	&__gallery-image {
+		width: 72px;
+		height: 72px;
+		object-fit: cover;
+		border-radius: 4px;
+	}
+}

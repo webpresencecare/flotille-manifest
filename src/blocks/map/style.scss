@@ -1,0 +1,22 @@
+@use "../map-consent";
+
+.flotille-manifest-map {
+
+	&__frame {
+		display: block;
+		border-radius: 6px;
+	}
+
+	// Leaflet needs an explicit width/height on its container; height is set
+	// inline by view.js (from the block's `height` attribute), width fills
+	// the block like the iframe it replaces.
+	&__leaflet {
+		width: 100%;
+		border-radius: 6px;
+	}
+
+	&__link {
+		margin: 0.4rem 0 0;
+		font-size: 0.85em;
+	}
+}

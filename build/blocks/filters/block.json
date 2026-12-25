@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/filters",
+  "version": "0.3.0",
+  "title": "Directory filters",
+  "category": "flotille-manifest",
+  "description": "Search, type and field-facet controls for a directory Query Loop — place next to a Query block using the \"Directory entries\" variation (its post-template items need a flotille-manifest/entry-card wrapper to respond to these filters).",
+  "keywords": [
+    "directory",
+    "filter",
+    "search",
+    "facet"
+  ],
+  "textdomain": "flotille-manifest",
+  "attributes": {
+    "group": {
+      "type": "string",
+      "default": ""
+    },
+    "types": {
+      "type": "array",
+      "default": []
+    },
+    "enableSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableTypeFilter": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableFacets": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "interactivity": true
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "viewScriptModule": "file:./view.js",
+  "render": "file:./render.php"
+}

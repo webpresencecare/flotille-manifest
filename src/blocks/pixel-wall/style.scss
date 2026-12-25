@@ -1,0 +1,365 @@
+/*
+ * Block themes: the buttons take the theme's own button style (theme.json
+ * elements.button, through the wp-element-button class) and the text the
+ * theme's colours. Only the wall itself keeps a fixed light surface, so the
+ * sponsors' logos look the same on every theme.
+ */
+.flotille-manifest-wall {
+	--flotille-manifest-wall-grid: #e6e6e6;
+	--flotille-manifest-wall-reserved: #f0c674;
+	--flotille-manifest-wall-inv: 1;
+}
+
+.flotille-manifest-wall__sr {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.flotille-manifest-wall__scroll {
+	width: fit-content;
+	max-width: 100%;
+	margin-inline: auto;
+	overflow: auto;
+	border: 1px solid var(--flotille-manifest-wall-grid);
+	background: #fff;
+	-webkit-overflow-scrolling: touch;
+}
+
+.flotille-manifest-wall__viewtabs {
+	display: flex;
+	justify-content: center;
+	gap: 6px;
+	margin: 0 0 10px;
+}
+
+.flotille-manifest-wall__viewtabs[hidden] {
+	display: none;
+}
+
+/* Compact sizes; colours, font and corners come from the theme's buttons. */
+.flotille-manifest-wall .wp-element-button {
+	font-size: 0.875em;
+	padding: 0.45em 1em;
+	cursor: pointer;
+}
+
+/* The not-chosen view tab and Cancel: outlined, in the theme's text colour. */
+.flotille-manifest-wall .flotille-manifest-wall__viewtab:not(.is-active),
+.flotille-manifest-wall .flotille-manifest-wall__cancel {
+	background: transparent;
+	color: inherit;
+	border: 1px solid currentcolor;
+}
+
+.flotille-manifest-wall__canvas {
+	position: relative;
+	transform-origin: top left;
+
+	/* Touch keeps scrolling the page / panning the wall; a tap places a box. */
+	touch-action: manipulation;
+	background-color: #fff;
+	background-image:
+		linear-gradient(to right, var(--flotille-manifest-wall-grid) 1px, transparent 1px),
+		linear-gradient(to bottom, var(--flotille-manifest-wall-grid) 1px, transparent 1px);
+	background-size: 50px 50px;
+	cursor: crosshair;
+}
+
+.flotille-manifest-wall__canvas:focus {
+	outline: none;
+}
+
+.flotille-manifest-wall__canvas:focus-visible {
+	outline: calc(3px * var(--flotille-manifest-wall-inv)) solid currentcolor;
+	outline-offset: calc(2px * var(--flotille-manifest-wall-inv));
+}
+
+.flotille-manifest-wall__tile {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #fafafa;
+	text-decoration: none;
+	line-height: 0;
+}
+
+.flotille-manifest-wall__tile:hover,
+.flotille-manifest-wall__tile:focus-within {
+	z-index: 10;
+}
+
+.flotille-manifest-wall__tile img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	display: block;
+}
+
+/* Tips, labels and the selection frame are drawn inside the scaled wall:
+   their sizes are multiplied by --flotille-manifest-wall-inv (1 / scale),
+   so they keep their normal size on screen however small the wall is shown. */
+.flotille-manifest-wall__tip {
+	position: absolute;
+	top: calc(100% + 4px * var(--flotille-manifest-wall-inv));
+	left: 0;
+	z-index: 10;
+	display: none;
+	flex-direction: column;
+	gap: 1px;
+	padding: calc(4px * var(--flotille-manifest-wall-inv)) calc(8px * var(--flotille-manifest-wall-inv));
+	border-radius: calc(4px * var(--flotille-manifest-wall-inv));
+	background: #1e1e1e;
+	color: #fff;
+	font-size: calc(12px * var(--flotille-manifest-wall-inv));
+	line-height: 1.35;
+	white-space: nowrap;
+	pointer-events: none;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+/* Near the bottom / right edge of the wall the tip opens upwards /
+   leftwards. */
+.flotille-manifest-wall__tile.is-tip-up .flotille-manifest-wall__tip {
+	top: auto;
+	bottom: calc(100% + 4px * var(--flotille-manifest-wall-inv));
+}
+
+.flotille-manifest-wall__tile.is-tip-end .flotille-manifest-wall__tip {
+	left: auto;
+	right: 0;
+}
+
+/* On touch screens a tap shows the sponsor card instead (a hover tip would
+   stick). */
+@media ( hover: none ) {
+
+	.flotille-manifest-wall__tip {
+		display: none !important;
+	}
+}
+
+.flotille-manifest-wall__tile:hover .flotille-manifest-wall__tip,
+.flotille-manifest-wall__tile:focus-visible .flotille-manifest-wall__tip,
+.flotille-manifest-wall__tile:focus .flotille-manifest-wall__tip {
+	display: flex;
+}
+
+.flotille-manifest-wall__tip-name {
+	font-weight: 600;
+}
+
+.flotille-manifest-wall__tip-cats {
+	opacity: 0.8;
+	font-size: 0.92em;
+}
+
+.flotille-manifest-wall__reserved {
+	position: absolute;
+	background: color-mix(in srgb, var(--flotille-manifest-wall-reserved) 55%, transparent);
+	border: 1px dashed color-mix(in srgb, var(--flotille-manifest-wall-reserved) 80%, #000 20%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	pointer-events: none;
+}
+
+.flotille-manifest-wall__reserved span {
+	font-size: calc(10px * var(--flotille-manifest-wall-inv));
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #6b4e00;
+	background: rgba(255, 255, 255, 0.75);
+	padding: 0 calc(3px * var(--flotille-manifest-wall-inv));
+	white-space: nowrap;
+}
+
+/* view.js hides a label that does not fit its box at the current scale. */
+.flotille-manifest-wall__reserved.is-label-hidden span {
+	visibility: hidden;
+}
+
+/* Drawn on the wall's own light surface. Sizes are multiplied by
+   --flotille-manifest-wall-inv (1 / scale), so the frame and its handle
+   stay usable on a phone. */
+.flotille-manifest-wall__marquee {
+	position: absolute;
+	z-index: 5;
+	border: calc(2px * var(--flotille-manifest-wall-inv)) solid #2271b1;
+	background: rgba(34, 113, 177, 0.15);
+	box-sizing: border-box;
+	cursor: move;
+
+	/* Moving / resizing the box with a finger must not scroll the page. */
+	touch-action: none;
+}
+
+.flotille-manifest-wall__marquee::after {
+	content: "";
+	position: absolute;
+	right: calc(-7px * var(--flotille-manifest-wall-inv));
+	bottom: calc(-7px * var(--flotille-manifest-wall-inv));
+	width: calc(14px * var(--flotille-manifest-wall-inv));
+	height: calc(14px * var(--flotille-manifest-wall-inv));
+	background: #2271b1;
+	border: calc(2px * var(--flotille-manifest-wall-inv)) solid #fff;
+	border-radius: 2px;
+	box-sizing: border-box;
+	cursor: nwse-resize;
+}
+
+.flotille-manifest-wall__marquee.is-invalid {
+	border-color: #b32d2e;
+	background: rgba(179, 45, 46, 0.15);
+}
+
+.flotille-manifest-wall__marquee.is-invalid::after {
+	background: #b32d2e;
+}
+
+.flotille-manifest-wall__bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 6px 14px;
+	min-height: 34px;
+	margin: 0 0 10px;
+}
+
+/* display:flex above would beat the hidden attribute (List view hides the
+   bar). */
+.flotille-manifest-wall__bar[hidden] {
+	display: none;
+}
+
+.flotille-manifest-wall__toolbar {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin: 0;
+}
+
+.flotille-manifest-wall__toolbar[hidden] {
+	display: none;
+}
+
+.flotille-manifest-wall__toolbar button[disabled] {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.flotille-manifest-wall__hint {
+	margin: 0;
+	font-size: 0.9em;
+	text-align: center;
+}
+
+.flotille-manifest-wall__entry {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	font-size: 0.875em;
+}
+
+.flotille-manifest-wall__invite {
+	margin: 0 0 0.75em;
+	font-size: 0.9em;
+	text-align: center;
+}
+
+/* ---- List view: the Sponsor list block inside the wall (its own styles are
+   in pixel-wall-sponsors/style.scss) ---- */
+
+.flotille-manifest-wall__list[hidden] {
+	display: none;
+}
+
+/* ---- Sponsor card (a tap on a logo on touch screens, or keyboard focus)
+   ---- */
+
+.flotille-manifest-wall__card {
+	position: fixed;
+	z-index: 100000;
+	left: 50%;
+	bottom: 16px;
+	transform: translateX(-50%);
+	width: min(480px, calc(100vw - 32px));
+	box-sizing: border-box;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 44px 12px 12px;
+	border-radius: 8px;
+	box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+	background: var(--flotille-manifest-wall-surface, var(--wp--preset--color--base, #fff));
+	color: var(--flotille-manifest-wall-text, var(--wp--preset--color--contrast, #1e1e1e));
+}
+
+.flotille-manifest-wall__card[hidden] {
+	display: none;
+}
+
+.flotille-manifest-wall__card-logo {
+	flex: 0 0 64px;
+	height: 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #fff;
+	border-radius: 4px;
+}
+
+.flotille-manifest-wall__card-logo img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+}
+
+.flotille-manifest-wall__card-text {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 140px;
+	min-width: 0;
+}
+
+.flotille-manifest-wall__card-name {
+	overflow-wrap: anywhere;
+}
+
+.flotille-manifest-wall__card-cats {
+	font-size: 0.85em;
+	opacity: 0.8;
+}
+
+.flotille-manifest-wall__card .flotille-manifest-wall__card-visit {
+	flex: 0 0 auto;
+	font-size: 0.875em;
+	padding: 0.45em 1em;
+	text-decoration: none;
+}
+
+.flotille-manifest-wall__card-visit[hidden] {
+	display: none;
+}
+
+.flotille-manifest-wall__card-close {
+	position: absolute;
+	top: 6px;
+	right: 6px;
+	border: none;
+	background: transparent;
+	color: inherit;
+	font-size: 22px;
+	line-height: 1;
+	padding: 4px 8px;
+	cursor: pointer;
+}

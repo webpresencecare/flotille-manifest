@@ -1,0 +1,81 @@
+.flotille-manifest-claim {
+	--flotille-manifest-claim-accent: var(--wp--preset--color--primary, #2271b1);
+
+	margin-block: 1.5em;
+	padding: 1em 1.25em;
+	// currentColor tracks whatever the theme resolves as this element's text
+	// colour, so the tint stays visible on a dark-surface skin too — same
+	// pattern as `flotille-manifest/fields`.
+	border: 1px solid color-mix(in srgb, currentcolor 12%, transparent);
+	border-radius: 6px;
+	background: color-mix(in srgb, currentcolor 2%, transparent);
+
+	&__heading {
+		margin: 0 0 0.5em;
+		font-weight: 600;
+	}
+
+	&__msg {
+		margin: 0;
+
+		&.is-owner {
+			font-weight: 600;
+		}
+
+		&.is-pending {
+			opacity: 0.8;
+		}
+	}
+
+	&__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75em;
+		align-items: center;
+		margin: 0.75em 0 0;
+	}
+
+	&__btn {
+		cursor: pointer;
+		font: inherit;
+
+		&.is-primary {
+			padding: 0.5em 1.1em;
+			border: 0;
+			border-radius: 4px;
+			background: var(--flotille-manifest-claim-accent);
+			color: var(--wp--preset--color--base, #fff);
+
+			&:disabled {
+				opacity: 0.55;
+				cursor: default;
+			}
+		}
+
+		&.is-link {
+			padding: 0;
+			border: 0;
+			background: none;
+			color: var(--flotille-manifest-claim-accent);
+			text-decoration: underline;
+		}
+	}
+
+	&__edit {
+		font-weight: 600;
+	}
+
+	&__note {
+		margin: 0.5em 0 0;
+		font-size: 0.85em;
+		opacity: 0.7;
+	}
+
+	&__feedback {
+		margin: 0.75em 0 0;
+
+		&.is-error {
+			color: #b32d2e;
+		}
+	}
+}

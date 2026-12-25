@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/pixel-wall-sponsor-template",
+	"version": "0.1.0",
+	"title": "Sponsor template",
+	"category": "flotille-manifest",
+	"description": "Repeats its blocks for each sponsor: design one card, every sponsor gets it.",
+	"keywords": [ "sponsor", "pixel wall" ],
+	"textdomain": "flotille-manifest",
+	"ancestor": [ "flotille-manifest/pixel-wall-sponsors" ],
+	"usesContext": [ "flotille-manifest/wallSponsorGroup" ],
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"layout": {
+			"default": {
+				"type": "grid",
+				"minimumColumnWidth": "14rem"
+			},
+			"allowInheriting": false
+		},
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true,
+			"blockGap": {
+				"__experimentalDefault": "12px"
+			}
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"style": "flotille-manifest-wall-sponsors"
+}

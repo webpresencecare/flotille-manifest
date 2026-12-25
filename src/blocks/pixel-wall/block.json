@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/pixel-wall",
+	"version": "0.1.0",
+	"title": "Pixel Wall",
+	"category": "flotille-manifest",
+	"description": "The sponsor pixel wall: logos, a drag-to-select grid, and the request form.",
+	"keywords": [ "pixel", "wall", "sponsor", "grid", "pixel wall" ],
+	"textdomain": "flotille-manifest",
+	"allowedBlocks": [ "flotille-manifest/pixel-wall-sponsors" ],
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true
+		},
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js"
+}

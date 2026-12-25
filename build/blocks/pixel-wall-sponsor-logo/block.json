@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/pixel-wall-sponsor-logo",
+  "version": "0.1.0",
+  "title": "Sponsor logo",
+  "category": "flotille-manifest",
+  "description": "The sponsor’s logo, on a white box by default (as on the wall).",
+  "keywords": [
+    "sponsor",
+    "pixel wall"
+  ],
+  "textdomain": "flotille-manifest",
+  "ancestor": [
+    "flotille-manifest/pixel-wall-sponsor-template"
+  ],
+  "usesContext": [
+    "postId",
+    "postType",
+    "flotille-manifest/wallSponsorGroup"
+  ],
+  "attributes": {
+    "width": {
+      "type": "number",
+      "default": 64
+    },
+    "height": {
+      "type": "number",
+      "default": 48
+    },
+    "isLink": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true,
+      "text": false
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "__experimentalBorder": {
+      "radius": true,
+      "color": true,
+      "width": true,
+      "style": true
+    }
+  }
+}

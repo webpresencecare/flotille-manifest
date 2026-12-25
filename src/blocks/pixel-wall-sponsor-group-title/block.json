@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/pixel-wall-sponsor-group-title",
+	"version": "0.1.0",
+	"title": "Sponsor group title",
+	"category": "flotille-manifest",
+	"description": "The category name above each group. Shown only when the list is grouped by category.",
+	"keywords": [ "sponsor", "pixel wall" ],
+	"textdomain": "flotille-manifest",
+	"ancestor": [ "flotille-manifest/pixel-wall-sponsors" ],
+	"usesContext": [ "flotille-manifest/wallSponsorGroup" ],
+	"attributes": {
+		"level": {
+			"type": "number",
+			"default": 3
+		},
+		"otherLabel": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true,
+			"__experimentalDefaultControls": {
+				"text": true
+			}
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"textAlign": true,
+			"__experimentalFontFamily": true,
+			"__experimentalFontWeight": true,
+			"__experimentalFontStyle": true,
+			"__experimentalTextTransform": true,
+			"__experimentalLetterSpacing": true,
+			"__experimentalDefaultControls": {
+				"fontSize": true
+			}
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	}
+}

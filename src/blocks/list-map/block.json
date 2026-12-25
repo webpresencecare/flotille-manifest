@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/list-map",
+	"version": "0.3.0",
+	"title": "Directory entries map",
+	"category": "flotille-manifest",
+	"description": "One map with a pin for every directory entry in scope (all, one type, or a group).",
+	"keywords": [ "directory", "map", "leaflet", "multi-pin" ],
+	"textdomain": "flotille-manifest",
+	"attributes": {
+		"group": {
+			"type": "string",
+			"default": ""
+		},
+		"types": {
+			"type": "array",
+			"default": []
+		},
+		"height": {
+			"type": "number",
+			"default": 420
+		},
+		"maxEntries": {
+			"type": "number",
+			"default": 200
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

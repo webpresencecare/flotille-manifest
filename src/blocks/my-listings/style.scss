@@ -1,0 +1,74 @@
+.flotille-manifest-my-listings {
+
+	&__heading {
+		margin: 1.5em 0 0.5em;
+		font-weight: 600;
+	}
+
+	&__list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	&__item {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75em;
+		align-items: baseline;
+		padding: 0.6em 0;
+		border-bottom: 1px solid color-mix(in srgb, currentcolor 10%, transparent);
+	}
+
+	&__title {
+		font-weight: 600;
+	}
+
+	&__status {
+		font-size: 0.8em;
+		text-transform: uppercase;
+		letter-spacing: 0.03em;
+		opacity: 0.7;
+
+		&.is-pending,
+		&.is-draft {
+			color: #8a6d0b;
+			opacity: 1;
+		}
+	}
+
+	&__flag {
+		font-size: 0.8em;
+		color: #8a6d0b;
+	}
+
+	&__edit {
+		margin-left: auto;
+		font-size: 0.9em;
+	}
+
+	&__empty,
+	&__note {
+		margin: 0.5em 0 0;
+		opacity: 0.75;
+	}
+
+	&__note {
+		font-size: 0.85em;
+	}
+}
+
+.flotille-manifest-my-listings__sponsor,
+.flotille-manifest-my-listings__due {
+	font-size: 0.875em;
+}
+
+.flotille-manifest-my-listings__ask,
+.flotille-manifest-my-listings__pay {
+	font-size: 0.875em;
+	padding: 0.35em 0.9em;
+}
+
+.flotille-manifest-my-listings__ask[hidden] {
+	display: none;
+}

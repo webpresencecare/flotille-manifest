@@ -1,0 +1,171 @@
+// Search/type-chip/facet controls, shared between `flotille-manifest/list` (its
+// own bundled controls) and the standalone `flotille-manifest/filters` block —
+// same flat BEM classes either way, so they look identical regardless of
+// which block a page actually uses.
+.flotille-manifest-list {
+
+	&__controls {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		// Bottom-align: a facet carries a label *above* its dropdown, the
+		// search box and "Clear filters" don't — flex-end lines up the
+		// actual controls' own edges instead of stacking from each
+		// element's differently-tall top.
+		align-items: flex-end;
+		margin-bottom: 1.5rem;
+	}
+
+	&__search {
+		flex: 1 1 14rem;
+		min-width: 12rem;
+		box-sizing: border-box;
+		// Same padding/border as a facet <select> (below) so the two sit at
+		// an identical height — the whole row bottom-aligns to one clean
+		// baseline instead of the search box floating above the selects.
+		padding: 0.4rem 0.6rem;
+		border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+		border-radius: 6px;
+		font: inherit;
+	}
+
+	&__chips {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+	}
+
+	&__chip {
+		border: 1px solid color-mix(in srgb, currentcolor 35%, transparent);
+		background: transparent;
+		color: inherit;
+		border-radius: 999px;
+		padding: 0.3rem 0.8rem;
+		cursor: pointer;
+		font: inherit;
+
+		&.is-active {
+			background: currentcolor;
+		}
+
+		&.is-active > * {
+			color: canvas;
+		}
+	}
+
+	// A closed toggle button that opens a checkbox tree — keeps a facet
+	// with many/hierarchical options (a country list, "Plugin" > "Page
+	// Builder") out of the controls row until it's actually opened, while
+	// still allowing several values checked at once (see the facet
+	// markup in list/render.php and filters/render.php).
+	&__facet {
+		position: relative;
+	}
+
+	&__facet-toggle {
+		box-sizing: border-box;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.4rem 0.6rem;
+		border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+		border-radius: 6px;
+		background: canvas;
+		color: inherit;
+		font: inherit;
+		cursor: pointer;
+
+		&[aria-expanded="true"] {
+			border-color: currentcolor;
+		}
+	}
+
+	// A visibility *class* (data-wp-class--is-visible), not [hidden]/
+	// data-wp-bind--hidden: the plugin never registers PHP-side
+	// Interactivity state (`wp_interactivity_state()`) for this namespace,
+	// so core's server-side directive processing can't resolve
+	// `data-wp-bind--hidden` against real state at render time and strips
+	// any static `hidden` attribute we set — the count would flash visible
+	// (and the panel below flash *open*) until JS hydrates. A class toggle
+	// has no such server-side reconciliation step to fight; same pattern
+	// `chipActive`/`.is-active` already uses.
+	&__facet-count {
+		display: none;
+		align-items: center;
+		justify-content: center;
+		min-width: 1.3em;
+		height: 1.3em;
+		padding: 0 0.35em;
+		border-radius: 999px;
+		// The theme's own contrast / base colours (core preset slugs), so the
+		// number reads on any theme.
+		background: var(--wp--preset--color--contrast, #1e1e1e);
+		color: var(--wp--preset--color--base, #fff);
+		font-size: 0.75em;
+		line-height: 1;
+
+		&.is-visible {
+			display: inline-flex;
+		}
+	}
+
+	&__facet-panel {
+		display: none;
+		position: absolute;
+		z-index: 10;
+		top: calc(100% + 0.3rem);
+		left: 0;
+		min-width: 12rem;
+		max-height: 16rem;
+		overflow-y: auto;
+		box-sizing: border-box;
+		padding: 0.6rem 0.75rem;
+		border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+		border-radius: 6px;
+		background: canvas;
+		box-shadow: 0 4px 16px color-mix(in srgb, canvastext 15%, transparent);
+
+		&.is-open {
+			display: block;
+		}
+	}
+
+	&__facet-tree {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+
+		&--child {
+			padding-left: 1.25rem;
+			margin-top: 0.15rem;
+		}
+
+		li {
+			margin: 0.2rem 0;
+		}
+
+		label {
+			display: flex;
+			align-items: center;
+			gap: 0.4rem;
+			cursor: pointer;
+			white-space: nowrap;
+		}
+	}
+
+	&__facet-group-label {
+		display: block;
+		font-weight: 600;
+		opacity: 0.8;
+	}
+
+	&__clear {
+		background: none;
+		border: 0;
+		color: inherit;
+		text-decoration: underline;
+		cursor: pointer;
+		font: inherit;
+		padding: 0.3rem 0;
+	}
+}

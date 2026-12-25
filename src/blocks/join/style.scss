@@ -1,0 +1,75 @@
+.flotille-manifest-join {
+	--flotille-manifest-join-accent: var(--wp--preset--color--primary, #2271b1);
+
+	margin-block: 1.5em;
+	padding: 1em 1.25em;
+	// currentColor follows the theme's text colour, so the tint shows on dark
+	// skins too (as the claim block).
+	border: 1px solid color-mix(in srgb, currentcolor 12%, transparent);
+	border-radius: 6px;
+	background: color-mix(in srgb, currentcolor 2%, transparent);
+
+	&__heading {
+		margin: 0 0 0.5em;
+		font-weight: 600;
+	}
+
+	&__msg {
+		margin: 0;
+	}
+
+	&__form {
+		display: grid;
+		gap: 0.5em;
+		margin: 0;
+
+		// Hidden once sent (data-wp-bind--hidden): the display above would
+		// otherwise win over the attribute.
+		&[hidden] {
+			display: none;
+		}
+	}
+
+	&__label {
+		display: grid;
+		gap: 0.25em;
+	}
+
+	&__note-field {
+		min-height: 4em;
+		font: inherit;
+	}
+
+	&__links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1em;
+		margin: 0.75em 0 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	&__btn {
+		justify-self: start;
+		padding: 0.5em 1.1em;
+		border: 0;
+		border-radius: 4px;
+		background: var(--flotille-manifest-join-accent);
+		color: var(--wp--preset--color--base, #fff);
+		font: inherit;
+		cursor: pointer;
+
+		&:disabled {
+			opacity: 0.55;
+			cursor: default;
+		}
+	}
+
+	&__feedback {
+		margin: 0.75em 0 0;
+
+		&.is-error {
+			color: var(--wp--preset--color--vivid-red, #b32d2e);
+		}
+	}
+}

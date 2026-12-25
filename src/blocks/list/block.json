@@ -1,0 +1,81 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/list",
+	"version": "0.3.0",
+	"title": "Directory list",
+	"category": "flotille-manifest",
+	"description": "A filterable grid of directory entries — search, type chips and field facets.",
+	"keywords": [ "directory", "list", "grid", "filter" ],
+	"textdomain": "flotille-manifest",
+	"attributes": {
+		"group": {
+			"type": "string",
+			"default": ""
+		},
+		"types": {
+			"type": "array",
+			"default": []
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"maxEntries": {
+			"type": "number",
+			"default": 100
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"showType": {
+			"type": "boolean",
+			"default": true
+		},
+		"showExcerpt": {
+			"type": "boolean",
+			"default": false
+		},
+		"descriptionField": {
+			"type": "string",
+			"default": ""
+		},
+		"orderby": {
+			"type": "string",
+			"default": "title"
+		},
+		"order": {
+			"type": "string",
+			"default": "asc"
+		},
+		"enableSearch": {
+			"type": "boolean",
+			"default": true
+		},
+		"enableTypeFilter": {
+			"type": "boolean",
+			"default": true
+		},
+		"enableFacets": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		},
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

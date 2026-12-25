@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/my-listings",
+  "version": "0.3.0",
+  "title": "My directory listings",
+  "category": "flotille-manifest",
+  "description": "For a signed-in member: the directory listings they manage, their sponsor status (ask, pay), their Pixel Wall areas, and any claims still awaiting review.",
+  "keywords": [
+    "directory",
+    "listings",
+    "account",
+    "dashboard",
+    "claim"
+  ],
+  "textdomain": "flotille-manifest",
+  "attributes": {
+    "headingText": {
+      "type": "string",
+      "default": ""
+    },
+    "headingLevel": {
+      "type": "number",
+      "default": 2
+    },
+    "showPendingClaims": {
+      "type": "boolean",
+      "default": true
+    },
+    "emptyText": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "color": {
+      "text": true,
+      "background": true,
+      "link": true
+    },
+    "interactivity": true
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

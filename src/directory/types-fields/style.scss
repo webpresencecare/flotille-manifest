@@ -1,0 +1,68 @@
+// Not nested under .flotille-manifest-app: the type editor is a Modal, which
+// WordPress renders outside the app's container, so rules scoped to the app
+// never reached the field rows.
+.flotille-manifest-muted {
+	opacity: 0.65;
+}
+
+.flotille-manifest-app {
+	max-width: 1100px;
+}
+
+.flotille-manifest-app__bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 16px 0;
+}
+
+.flotille-manifest-app__tabs {
+	margin-bottom: 16px;
+}
+
+// One field: label, key and type side by side, then the switches (each with its
+// help text), then full-width sections (move/delete, options, validation, show-
+// if). Wraps on narrow screens.
+.flotille-manifest-field-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 24px;
+	align-items: flex-start;
+	padding: 16px;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	margin-bottom: 12px;
+
+	> * {
+		min-width: 0;
+	}
+
+	> .components-base-control:not(.components-toggle-control) {
+		flex: 1 1 200px;
+	}
+
+	> .components-toggle-control {
+		flex: 0 1 190px;
+	}
+
+	> div:not(.components-base-control) {
+		flex: 1 1 100%;
+	}
+}
+
+// Full-width sections (select options, a relationship's edge attributes) under
+// a field or relationship row.
+.flotille-manifest-field-row__options {
+	grid-column: 1 / -1;
+}
+
+.flotille-manifest-relation-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 160px 40px;
+	gap: 12px;
+	align-items: end;
+	padding: 12px;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	margin-bottom: 8px;
+}

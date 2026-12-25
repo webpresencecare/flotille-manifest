@@ -1,0 +1,18 @@
+.flotille-manifest-entry-card[hidden] {
+	display: none !important;
+}
+
+// `core/post-template` wraps every item in its own `<li class="wp-block-
+// post …">` — markup this block doesn't render and has no directive on
+// (it isn't ours to bind `data-wp-bind--hidden` to). Hiding only the
+// entry-card inside it leaves that `<li>` itself still in the grid/flex
+// flow, empty — a blank gap where the filtered-out item used to be.
+// `:has()` collapses the `<li>` itself
+// whenever the card inside it is hidden, with no directive needed on an
+// element this block doesn't control. Scoped to `.wp-block-post-
+// template`'s own `<li>`s specifically, not every ancestor, and not
+// requiring the card to be a *direct* child (a user may wrap it in
+// another block first).
+.wp-block-post-template > li:has(.flotille-manifest-entry-card[hidden]) {
+	display: none !important;
+}

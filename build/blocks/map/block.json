@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/map",
+  "version": "0.3.0",
+  "title": "Directory map",
+  "category": "flotille-manifest",
+  "description": "Shows this directory entry's address on a map.",
+  "keywords": [
+    "directory",
+    "map",
+    "address",
+    "location"
+  ],
+  "textdomain": "flotille-manifest",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "fieldKey": {
+      "type": "string",
+      "default": ""
+    },
+    "height": {
+      "type": "number",
+      "default": 320
+    },
+    "zoom": {
+      "type": "number",
+      "default": 15
+    },
+    "showLink": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "interactivity": true
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "viewScriptModule": "file:./view.js",
+  "render": "file:./render.php"
+}

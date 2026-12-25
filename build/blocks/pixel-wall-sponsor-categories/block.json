@@ -1,0 +1,60 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/pixel-wall-sponsor-categories",
+  "version": "0.1.0",
+  "title": "Sponsor categories",
+  "category": "flotille-manifest",
+  "description": "The sponsor’s categories. In a list grouped by category, the group’s own category is left out.",
+  "keywords": [
+    "sponsor",
+    "pixel wall"
+  ],
+  "textdomain": "flotille-manifest",
+  "ancestor": [
+    "flotille-manifest/pixel-wall-sponsor-template"
+  ],
+  "usesContext": [
+    "postId",
+    "postType",
+    "flotille-manifest/wallSponsorGroup"
+  ],
+  "attributes": {
+    "hideGroupCategory": {
+      "type": "boolean",
+      "default": true
+    },
+    "separator": {
+      "type": "string",
+      "default": ", "
+    }
+  },
+  "supports": {
+    "html": false,
+    "color": {
+      "text": true,
+      "background": true,
+      "link": true,
+      "__experimentalDefaultControls": {
+        "text": true
+      }
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true
+      }
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  }
+}

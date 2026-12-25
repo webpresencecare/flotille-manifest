@@ -1,0 +1,73 @@
+@use "../../directory/shared/list-controls";
+
+.flotille-manifest-list {
+
+	&__item[hidden] {
+		display: none !important;
+	}
+
+	&__grid {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 1.25rem;
+		$columns: var(--flotille-manifest-list-columns, 3);
+		grid-template-columns: repeat($columns, minmax(0, 1fr));
+	}
+
+	// The card as a whole: the link (image/title/badge) then, as a separate
+	// sibling — not inside the <a> — any description/excerpt text. A long
+	// paragraph of body text inside a link is bad for both a11y and for
+	// letting a visitor actually select that text.
+	&__item {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+	}
+
+	&__link {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		text-decoration: none;
+	}
+
+	&__media img {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+		border-radius: 6px;
+	}
+
+	&__title {
+		font-weight: 600;
+	}
+
+	&__badge {
+		align-self: flex-start;
+		font-size: 0.72em;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		border: 1px solid color-mix(in srgb, currentcolor 30%, transparent);
+		border-radius: 4px;
+		padding: 0.1rem 0.4rem;
+		opacity: 0.75;
+	}
+
+	&__excerpt,
+	&__description {
+		margin: 0;
+		font-size: 0.9em;
+		opacity: 0.8;
+	}
+
+	@media (max-width: 600px) {
+
+		&__grid {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+}

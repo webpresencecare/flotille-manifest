@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/claim",
+	"version": "0.1.0",
+	"title": "Claim this listing",
+	"category": "flotille-manifest",
+	"description": "Lets a signed-in member ask to manage this directory entry. Shown only for claimable types.",
+	"keywords": [ "directory", "claim", "owner", "manage" ],
+	"textdomain": "flotille-manifest",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"claimLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"headingText": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		},
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js"
+}

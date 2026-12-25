@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/pixel-wall-sponsor-price",
+	"version": "0.1.0",
+	"title": "Sponsor price paid",
+	"category": "flotille-manifest",
+	"description": "The price the sponsor paid (Price paid field of the placement). Nothing is shown when it is empty.",
+	"keywords": [ "sponsor", "pixel wall" ],
+	"textdomain": "flotille-manifest",
+	"ancestor": [ "flotille-manifest/pixel-wall-sponsor-template" ],
+	"usesContext": [
+		"postId",
+		"postType",
+		"flotille-manifest/wallSponsorGroup"
+	],
+	"supports": {
+		"html": false,
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true,
+			"__experimentalDefaultControls": {
+				"text": true
+			}
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"textAlign": true,
+			"__experimentalFontFamily": true,
+			"__experimentalFontWeight": true,
+			"__experimentalFontStyle": true,
+			"__experimentalTextTransform": true,
+			"__experimentalLetterSpacing": true,
+			"__experimentalDefaultControls": {
+				"fontSize": true
+			}
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	}
+}

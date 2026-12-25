@@ -1,0 +1,23 @@
+@use "../map-consent";
+
+.flotille-manifest-list-map {
+	// Leaflet needs an explicit width/height on its container; height is set
+	// inline by view.js (from the block's `height` attribute).
+	&__leaflet {
+		width: 100%;
+		border-radius: 6px;
+	}
+
+	&__fallback {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+		gap: 0.4rem 1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		li {
+			margin: 0;
+		}
+	}
+}

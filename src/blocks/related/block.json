@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/related",
+	"version": "0.3.0",
+	"title": "Related directory entries",
+	"category": "flotille-manifest",
+	"description": "Lists the directory entries linked to this entry through one relationship.",
+	"keywords": [ "directory", "relationship", "related" ],
+	"textdomain": "flotille-manifest",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"relationKey": {
+			"type": "string",
+			"default": ""
+		},
+		"direction": {
+			"type": "string",
+			"default": "auto",
+			"enum": [ "auto", "to", "from" ]
+		},
+		"headingText": {
+			"type": "string",
+			"default": ""
+		},
+		"headingLevel": {
+			"type": "number",
+			"default": 3
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"steps": {
+			"type": "integer",
+			"default": 1,
+			"enum": [ 1, 2, 3 ]
+		},
+		"maxEntries": {
+			"type": "integer",
+			"default": 50,
+			"minimum": 1
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"interactivity": {
+			"clientNavigation": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

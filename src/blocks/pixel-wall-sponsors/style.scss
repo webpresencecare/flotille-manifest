@@ -1,0 +1,78 @@
+/*
+ * Sponsor list blocks. Every default sits in :where() (no specificity), so
+ * the settings of each block in the editor always win.
+ */
+
+/* Space between the blocks of the list, and between category groups. */
+:where(.wp-block-flotille-manifest-pixel-wall-sponsors) > *,
+:where(.flotille-manifest-wall-sponsors__group) > * {
+	margin-block: 0;
+}
+
+:where(.wp-block-flotille-manifest-pixel-wall-sponsors) > * + *,
+:where(.flotille-manifest-wall-sponsors__group) > * + * {
+	margin-block-start: var(--wp--style--block-gap, 1em);
+}
+
+:where(.flotille-manifest-wall-sponsors__group) + :where(.flotille-manifest-wall-sponsors__group) {
+	margin-block-start: 2.5em;
+}
+
+/* The template is a list of cards. */
+:where(.wp-block-flotille-manifest-pixel-wall-sponsor-template) {
+	margin-inline: 0;
+	padding: 0;
+	list-style: none;
+}
+
+:where(.flotille-manifest-wall-sponsor) {
+	margin: 0;
+	min-width: 0;
+}
+
+/* Default card (the Group block with this class in the default design). */
+:where(.flotille-manifest-wall-sponsor-card) {
+	box-sizing: border-box;
+	height: 100%;
+	padding: 10px;
+	border: 1px solid color-mix(in srgb, currentcolor 18%, transparent);
+	border-radius: 6px;
+}
+
+/* Logos sit on the same white surface as on the wall. */
+:where(.wp-block-flotille-manifest-pixel-wall-sponsor-logo) {
+	box-sizing: border-box;
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	background: #fff;
+	border-radius: 4px;
+}
+
+.wp-block-flotille-manifest-pixel-wall-sponsor-logo img {
+	display: block;
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+}
+
+:where(.wp-block-flotille-manifest-pixel-wall-sponsor-name) {
+	overflow-wrap: anywhere;
+}
+
+:where(.wp-block-flotille-manifest-pixel-wall-sponsor-categories) {
+	opacity: 0.8;
+}
+
+/* Editor only: sample text and the no-sponsor notice. */
+.flotille-manifest-wall-sponsors__placeholder {
+	opacity: 0.6;
+	font-style: italic;
+}
+
+.flotille-manifest-wall-sponsors__notice {
+	font-size: 13px;
+	opacity: 0.75;
+}

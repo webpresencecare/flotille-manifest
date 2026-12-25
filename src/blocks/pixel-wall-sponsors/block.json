@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-manifest/pixel-wall-sponsors",
+	"version": "0.1.0",
+	"title": "Pixel Wall Sponsor List",
+	"category": "flotille-manifest",
+	"description": "The live sponsors of the pixel wall, in the order you choose, optionally grouped by category. Inside the Pixel Wall block it is the wall’s List view.",
+	"keywords": [ "pixel", "wall", "sponsor", "list", "pixel wall" ],
+	"textdomain": "flotille-manifest",
+	"attributes": {
+		"orderBy": {
+			"type": "array",
+			"default": [
+				{
+					"key": "name",
+					"dir": "asc"
+				}
+			]
+		},
+		"groupByCategory": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"style": "file:./style-index.css",
+	"editorScript": "file:./index.js"
+}

@@ -1,0 +1,58 @@
+.flotille-manifest-related {
+	// Space between one relationship's list and the next one's heading.
+	&__section + &__section {
+		margin-top: 2rem;
+	}
+
+	&__heading {
+		margin: 0 0 0.75em;
+	}
+
+	&__list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 1rem;
+		$columns: var(--flotille-manifest-related-columns, 3);
+		grid-template-columns: repeat($columns, minmax(0, 1fr));
+	}
+
+	&__item {
+		margin: 0;
+	}
+
+	&__link {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		text-decoration: none;
+	}
+
+	&__media img {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: 4px;
+		object-fit: cover;
+		aspect-ratio: 4 / 3;
+	}
+
+	&__title {
+		font-weight: 600;
+	}
+
+	&__edge {
+		display: block;
+		margin-top: 0.25rem;
+		font-size: 0.85em;
+		opacity: 0.7;
+	}
+
+	@media (max-width: 600px) {
+
+		&__list {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+}

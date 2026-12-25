@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/join",
+  "version": "0.1.0",
+  "title": "Join the directory",
+  "category": "flotille-manifest",
+  "description": "Lets signed-in people ask to join the directory; members get links to add their entry and to their entries.",
+  "keywords": [
+    "directory",
+    "join",
+    "member",
+    "register"
+  ],
+  "textdomain": "flotille-manifest",
+  "attributes": {
+    "headingText": {
+      "type": "string",
+      "default": ""
+    },
+    "joinLabel": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true
+    },
+    "interactivity": true
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-manifest/repeater",
+  "version": "0.3.0",
+  "title": "Directory group field",
+  "category": "flotille-manifest",
+  "description": "Shows one of this entry's group fields (e.g. a discography) as a table or list of rows.",
+  "keywords": [
+    "directory",
+    "group",
+    "repeater",
+    "table",
+    "rows"
+  ],
+  "textdomain": "flotille-manifest",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "field": {
+      "type": "string",
+      "default": ""
+    },
+    "columns": {
+      "type": "array",
+      "default": []
+    },
+    "layout": {
+      "type": "string",
+      "default": "table",
+      "enum": [
+        "table",
+        "list"
+      ]
+    },
+    "showHeader": {
+      "type": "boolean",
+      "default": true
+    },
+    "showLabels": {
+      "type": "boolean",
+      "default": true
+    },
+    "headingText": {
+      "type": "string",
+      "default": ""
+    },
+    "headingLevel": {
+      "type": "number",
+      "default": 3
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "color": {
+      "text": true,
+      "background": true
+    },
+    "interactivity": {
+      "clientNavigation": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}
