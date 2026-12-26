@@ -9,8 +9,8 @@
  * - editors, with the "Featured entry" checkbox of the entry sidebar (members cannot change it).
  *
  * A second field, `_flotille_manifest_featured_order` (1, 2, 3…), orders featured entries among themselves: lower numbers
- * first, entries without a number after the numbered ones. It is set in the entry sidebar or on the Directory → Featured
- * entries screen.
+ * first, entries without a number after the numbered ones. It is set in the entry sidebar or on the Flotille Manifest →
+ * Featured entries screen.
  *
  * Lists that put featured entries first: directory archives (all entries, a type, a group, a tag), every Query Loop of
  * directory entries, and the Directory list block. After the featured entries, the list keeps its own order. Featured

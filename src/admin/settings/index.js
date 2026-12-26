@@ -3,8 +3,8 @@
  *
  * - Network screen (plugin activated for the whole network): delete the data on every site on uninstall.
  * - Site screen: tabs. General (which parts run on the site, delete this site's data on uninstall), then one tab per
- *   part that runs: Directory (the Directory's own settings screen) and Pixel Wall (a DataForm). The parts' menus open
- *   their tab (`&tab=directory`, `&tab=wall`).
+ *   part that runs: Directory (the Directory's own settings screen) and Pixel Wall (a DataForm). `&tab=directory` or
+ *   `&tab=wall` in the address opens that tab.
  */
 import apiFetch from '@wordpress/api-fetch';
 import { speak } from '@wordpress/a11y';

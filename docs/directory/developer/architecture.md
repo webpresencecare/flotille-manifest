@@ -39,7 +39,7 @@ per type are a schema concern, not a post-type one.
 
 `Schema` reads and writes the `flotille_manifest_schema` option (see [Data model](data-model.md)), normalising everything on
 save (allowed field types, keys, option hierarchy capped at three levels, show-if rules, edge fields). The Types & Fields
-screen is a React app (`src/types-fields/`, DataViews) that saves through `POST /flotille-manifest/v1/schema`.
+screen is a React app (`src/directory/types-fields/`, DataViews) that saves through `POST /flotille-manifest/v1/schema`.
 
 Field values are registered as post meta per type and field, with a REST schema derived from the field type and its
 validation rules, so core's REST layer enforces them for the block editor. Meta is re-registered idempotently

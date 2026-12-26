@@ -151,7 +151,7 @@ $flotille_manifest_wrapper = get_block_wrapper_attributes(
 	)
 );
 // query/types/facets live in Interactivity *state* (shared, global to the
-// namespace — see src/shared/list-store.js), not per-element context — only
+// namespace, see src/directory/shared/list-store.js), not per-element context: only
 // `requeryNeeded` (this instance's own display cap vs. total-in-scope) is
 // genuinely per-block, so it's the one thing this root carries in context.
 $flotille_manifest_router_region = Post_Types::next_router_region_id( 'flotille-manifest-list' );

@@ -7,9 +7,9 @@
  * bound field, whatever's been composed) is rendered as-is inside.
  *
  * Filters via the SAME shared Interactivity `state` as `flotille-manifest/
- * filters` (see `src/shared/list-store.js`) — this card is its own
+ * filters` (see `src/directory/shared/list-store.js`): this card is its own
  * top-level interactive region (a sibling of the filters block in the DOM,
- * not nested under it — a Query Loop and the filters controls are separate
+ * not nested under it: a Query Loop and the filters controls are separate
  * blocks), but state is shared across the whole namespace regardless of
  * DOM position, unlike per-element context.
  *

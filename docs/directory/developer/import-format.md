@@ -1,6 +1,6 @@
 # Import format
 
-The export bundle is one JSON object. The same format is accepted by **Flotille Manifest → Settings** (Directory tab) (Directory tab of Flotille Manifest → Settings), **Import / Export**, by
+The export bundle is one JSON object. The same format is accepted by **Flotille Manifest → Settings** (Directory tab), **Import / Export**, by
 `POST /wp-json/flotille-manifest/v1/porter/import` (as `{ "bundle": … }`) and by `\Flotille\Manifest\Directory\Porter::import( $bundle,
 $opts )`, so a script can prepare entries in bulk.
 

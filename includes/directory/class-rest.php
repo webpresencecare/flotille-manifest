@@ -4,7 +4,7 @@
  *
  * Routes: the schema and settings (Types & Fields and Settings screens), entry
  * search and field values, relationship edges, the geocoding proxy, import /
- * export, and claims. See docs/developer/rest-api.md.
+ * export, and claims. See docs/directory/developer/rest-api.md.
  *
  * @package Flotille\Manifest\Directory
  */
@@ -609,7 +609,7 @@ class Rest {
 	}
 
 	/**
-	 * GET /directory-settings: the Directory's settings plus the groups and FluentCRM tags its screen shows..
+	 * GET /directory-settings: the Directory's settings plus the groups and FluentCRM tags its screen shows.
 	 *
 	 * @return \WP_REST_Response
 	 */

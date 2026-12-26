@@ -244,4 +244,48 @@ class MapsTest extends Manifest_TestCase {
 		$this->assertStringContainsString( 'when your browser shows them', $text() );
 		set_current_screen( 'front' );
 	}
+
+	/**
+	 * The address search tells Photon which site asks (its User-Agent), and the suggested privacy text says so.
+	 */
+	public function test_the_address_search_names_the_site_and_the_privacy_text_says_so(): void {
+		$sent = array();
+		add_filter(
+			'pre_http_request',
+			static function ( $pre, $args, $url ) use ( &$sent ) {
+				$sent[] = array(
+					'url'        => (string) $url,
+					'user_agent' => (string) ( $args['headers']['User-Agent'] ?? '' ),
+				);
+				return array(
+					'response' => array(
+						'code'    => 200,
+						'message' => 'OK',
+					),
+					'body'     => '{"features":[]}',
+					'headers'  => array(),
+					'cookies'  => array(),
+				);
+			},
+			10,
+			3
+		);
+		\Flotille\Manifest\Directory\Geocoding::search( 'Quai du Mont-Blanc ' . wp_generate_password( 8, false ) );
+
+		$this->assertCount( 1, $sent, 'One request, to Photon.' );
+		$this->assertStringStartsWith( \Flotille\Manifest\Directory\Geocoding::endpoint(), $sent[0]['url'] );
+		$this->assertStringContainsString( home_url(), $sent[0]['user_agent'], 'The request names the site.' );
+
+		require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		require_once ABSPATH . 'wp-admin/includes/class-wp-privacy-policy-content.php';
+		set_current_screen( 'dashboard' );
+		$GLOBALS['wp_actions']['admin_init'] = ( $GLOBALS['wp_actions']['admin_init'] ?? 0 ) + 1; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- the test pretends admin_init ran.
+		$content                             = new ReflectionProperty( WP_Privacy_Policy_Content::class, 'policy_content' );
+		$content->setValue( null, array() );
+		\Flotille\Manifest\Directory\Privacy::policy_text();
+		$text = (string) wp_json_encode( $content->getValue() );
+		set_current_screen( 'front' );
+
+		$this->assertStringContainsString( 'Addresses typed in a listing, by you or by our team, are looked up with the Photon service, which receives the address typed, the language and the web address of this site', $text );
+	}
 }

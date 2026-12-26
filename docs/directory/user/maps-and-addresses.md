@@ -20,12 +20,14 @@ through a block binding (`"part": "city"`, see [Pages, blocks and templates](blo
 
 Suggestions and look-ups come from [Photon](https://photon.komoot.io), a free geocoding service built on
 OpenStreetMap data. Your server asks Photon (never the visitor's browser), only while someone edits an entry or when an
-entry with a pasted address is saved, and keeps each answer for a while so the same search is not sent twice.
+entry with a pasted address is saved, and keeps each answer for a while so the same search is not sent twice. Each
+request carries the address typed, the site's language and, as its User-Agent, the plugin's name and version with your
+site's web address.
 
 Photon's public service is meant for light use. For a large directory or frequent imports, run your own Photon server and
-enter its address under **Flotille Manifest → Settings** (Directory tab) (Directory tab of Flotille Manifest → Settings), **Geocoding → Photon endpoint URL**. An address on your own network
-(`http://localhost:2322`, a private IP) is refused by WordPress's safe requests unless a developer allows it with the
-`http_request_host_is_external` filter.
+enter its address under **Flotille Manifest → Settings** (Directory tab), **Geocoding → Photon endpoint URL**. An address
+on your own network (`http://localhost:2322`, a private IP) is refused by WordPress's safe requests unless a developer
+allows it with the `http_request_host_is_external` filter.
 
 ## Maps
 

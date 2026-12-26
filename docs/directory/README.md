@@ -1,9 +1,10 @@
 # Directory: documentation
 
 The Directory is one of the two parts of Flotille Manifest (the other is the [Pixel Wall](../wall/README.md)); it is on
-when the plugin is first activated. It turns a WordPress site into a configurable directory: you define the types of entries (people, companies,
-bands, places…), each with its own fields, link entries to each other, and show them with block templates, filters and
-maps. Members can claim and update their own entry, under review; visitors can propose entries through a form.
+when the plugin is first activated. It turns a WordPress site into a configurable directory: you define the types of
+entries (people, companies, bands, places…), each with its own fields, link entries to each other, and show them with
+block templates, filters and maps. People with an account ask to join with the Join the directory block; once you
+approve them, members add their own entries, claim entries already listed and update them, all under your review.
 
 ## For site owners
 

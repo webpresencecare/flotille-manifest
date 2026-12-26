@@ -70,5 +70,4 @@ card the page's background. The wall surface itself stays white with light grid 
 look the same on any theme; the grid and reserved colours are in the settings. The block supports Wide and Full width
 and margins, and takes an additional CSS class in its Advanced panel.
 
-The plugin is made for block themes. With a classic theme it might work but look plainer; see the readme's FAQ
-"Does it work with my theme?" for a CSS example.
+The plugin is made for block themes. With a classic theme it might work but look plainer.

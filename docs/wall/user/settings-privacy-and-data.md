@@ -2,8 +2,7 @@
 
 ## Settings
 
-**Flotille Manifest → Settings**, Pixel Wall tab (administrators only; **Flotille Manifest → Settings** (Pixel Wall tab) opens it). Save with
-**Save changes**.
+**Flotille Manifest → Settings**, Pixel Wall tab (administrators only). Save with **Save changes**.
 
 | Setting | What it does | Default |
 |---|---|---|

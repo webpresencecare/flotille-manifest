@@ -857,7 +857,11 @@ class Notifications {
 		 * `to` (or `false`) to skip it.
 		 *
 		 * @param array<string,mixed>|false $email   `{ to, subject, message, headers }`.
-		 * @param string                    $event   Event key (claim_approved|claim_rejected|claim_requested).
+		 * @param string                    $event   Event key: claim_requested, claim_approved, claim_rejected,
+		 *                                           join_requested, join_approved, join_rejected, entry_submitted,
+		 *                                           sponsor_requested, sponsor_approved, sponsor_rejected, sponsor_paid,
+		 *                                           sponsor_expired, sponsor_ends_soon, wall_requested, wall_approved,
+		 *                                           wall_paid, wall_expired or payment_unmatched.
 		 * @param array<string,mixed>       $context `{ entry_id, user_id, ... }`.
 		 */
 		$email = apply_filters( 'flotille_manifest_notification_email', $email, $event, $context );

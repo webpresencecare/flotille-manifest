@@ -40,28 +40,24 @@ class Address {
 	);
 
 	/**
-	 * Default Leaflet raster tile URL for the interactive (JS-hydrated) map.
+	 * Default Leaflet raster tile URL for the interactive (JS-hydrated) map: CARTO's "Positron" tiles, drawn from
+	 * OpenStreetMap data and served from CARTO's CDN.
 	 *
-	 * CartoDB "Positron" tiles are OSM-derived but served from a CDN — chosen
-	 * over the public `tile.openstreetmap.org` endpoint, which explicitly
-	 * prohibits third-party app/plugin use and intermittently blocks such
-	 * traffic (GatherPress hit this and moved to CartoDB; mirrored here
-	 * rather than repeating the mistake).
+	 * Why not `tile.openstreetmap.org`: OpenStreetMap's own tile servers are funded by donations, have limited
+	 * capacity and no guarantee, and access may be blocked without notice when use degrades the service: see its tile
+	 * usage policy (https://operations.osmfoundation.org/policies/tiles/), which names services built on the same data
+	 * as the alternative. A plugin cannot know how many maps its sites will show, so the default is a service where
+	 * each site has its own key.
 	 *
-	 * **CARTO requires a (free) API key.** Without one, its tile server
-	 * returns a watermark tile ("API KEY REQUIRED" drawn into the PNG) with
-	 * HTTP 200, so no status-code check can detect it. A key is free (`carto.com/basemaps/apikey`, no
-	 * approval queue, 5M tile requests/month fair-use) — set it via
-	 * `carto_api_key` in the plugin's own Settings screen and
-	 * {@see tile_url()} appends it automatically. CARTO's own docs also say
-	 * raster (PNG) basemaps are being phased out in favour of vector ones —
-	 * a future move to vector tiles (MapLibre GL, not Leaflet's raster
-	 * `L.tileLayer()`) would be a bigger change.
+	 * CARTO's tiles need an API key: without one, the tile server answers with a watermark tile ("API KEY REQUIRED"
+	 * drawn into the PNG) and HTTP 200, so no status check can detect it. CARTO gives a key by e-mail, free up to a
+	 * number of requests a month that its page states (https://carto.com/basemaps, the key at
+	 * https://carto.com/basemaps/apikey/). The key is the `carto_api_key` setting of the Directory's settings screen,
+	 * and {@see tile_url()} adds it.
 	 *
-	 * Override the whole URL with the `flotille_manifest_map_tile_url` filter
-	 * (e.g. for a self-hosted tile server, or a different provider
-	 * entirely) — a filter callback is trusted to return something that
-	 * already works, so `tile_url()` does not append the CARTO key to it.
+	 * The `flotille_manifest_map_tile_url` filter replaces the whole URL (a self-hosted tile server, or another
+	 * provider): a filter callback is trusted to return something that already works, so `tile_url()` does not add
+	 * the CARTO key to it.
 	 */
 	public const TILE_URL = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
 

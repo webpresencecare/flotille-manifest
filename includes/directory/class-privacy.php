@@ -315,7 +315,7 @@ class Privacy {
 		$text .= '<p>' . esc_html__( 'When you claim a listing, we keep your account, the note you wrote and our decision, and we may send you an e-mail about it. When you manage a listing, your changes are kept for review before they are published.', 'flotille-manifest' ) . '</p>';
 		$text .= '<p>' . ( Address::load_after_click()
 			? esc_html__( 'Maps on our pages are loaded from OpenStreetMap or CARTO only when you click "Show the map"; these services then receive your IP address. If you tick "Remember for this site", your browser keeps that choice (in its local storage, not a cookie) and shows our maps at once on your next visits.', 'flotille-manifest' )
-			: esc_html__( 'Maps on our pages are loaded from OpenStreetMap or CARTO, which receive your IP address when your browser shows them.', 'flotille-manifest' ) ) . ' ' . esc_html__( 'Addresses typed by our team are looked up with the Photon service.', 'flotille-manifest' ) . '</p>';
+			: esc_html__( 'Maps on our pages are loaded from OpenStreetMap or CARTO, which receive your IP address when your browser shows them.', 'flotille-manifest' ) ) . ' ' . esc_html__( 'Addresses typed in a listing, by you or by our team, are looked up with the Photon service, which receives the address typed, the language and the web address of this site.', 'flotille-manifest' ) . '</p>';
 		$text .= '<p>' . esc_html__( 'You can ask for an export or the deletion of your claims and pending edits; listings you manage are then handed back to us, and their content is kept.', 'flotille-manifest' ) . '</p>';
 
 		wp_add_privacy_policy_content(

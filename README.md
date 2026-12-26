@@ -6,7 +6,7 @@ A directory with your own entry types, fields and links, run by its members, and
 |---|---|
 | **Requires** | WordPress 7.2, PHP 8.4, a block theme for the directory's automatic pages; the Pixel Wall needs the Directory part |
 | **Optional** | [FluentCart](https://wordpress.org/plugins/fluent-cart/) (free: online payment of sponsor status and wall areas; without it, you mark payments by hand), [FluentCRM](https://wordpress.org/plugins/fluent-crm/) (free: which contacts may join, claim, edit or be featured), a free [CARTO](https://carto.com/basemaps/) key or your own tile server (interactive maps) |
-| **Stable tag** | 0.3.5 |
+| **Stable tag** | 0.3.6 |
 | **License** | GPL-2.0-or-later |
 
 ## What it does
@@ -29,11 +29,11 @@ A directory with your own entry types, fields and links, run by its members, and
 
 **Payments**: the sponsor status at a price you set; a wall area at pixels × price per pixel, minus the sponsor price when the entry is already a paid sponsor (never below 0). The member pays after your approval, through FluentCart (free; Stripe, PayPal or offline), with the payment link sent by e-mail and shown in their My directory listings block; or you mark a payment arranged outside the site as paid. A set period (12 months by default), renewed by a new request. Details: [Sponsors and payments](docs/directory/user/sponsors-and-payments.md).
 
-**Both**: one settings screen (Flotille Manifest, Settings: General, Directory and Pixel Wall tabs; each part's menu links to its tab), privacy policy text, personal data export and erase, data kept on uninstall unless chosen, updates from GitHub releases. A release that needs a newer WordPress or PHP than the site has is not installed: WordPress refuses it where it checks, and the plugin's updater refuses the download in every other case.
+**Both**: one settings screen (Flotille Manifest, Settings: General, Directory and Pixel Wall tabs), privacy policy text, personal data export and erase, data kept on uninstall unless chosen, updates from GitHub releases. A release that needs a newer WordPress or PHP than the site has is not installed: WordPress refuses it where it checks, and the plugin's updater refuses the download in every other case.
 
 **Deleting a site of a network**: when a network administrator deletes a site for good (Network Admin, Sites), WordPress drops that site's own tables, and the plugin adds its two tables of that site to them (`wpmu_drop_tables`). The plugin is usually activated site by site, and this only works when it is loaded in the request that deletes the site, which runs in the network admin: the plugin must be active for the whole network or on the main site. Otherwise the two tables stay in the database, and the claims table holds account IDs and notes. Then drop them by hand after deleting the site: `{prefix}<site ID>_flotille_manifest_relations` and `{prefix}<site ID>_flotille_manifest_claims` (for example `wp_5_flotille_manifest_claims` for site 5), with your database tool or `wp db query "DROP TABLE IF EXISTS <table>"`. Or activate the plugin on the main site before you delete the site.
 
-Documentation: [index](docs/README.md), [Directory](docs/directory/README.md), [Pixel Wall](docs/wall/README.md).
+Documentation: [index](docs/README.md), [Directory](docs/directory/README.md), [Pixel Wall](docs/wall/README.md). The examples in these pages use characters and places from the Outlander television series and the novels by Diana Gabaldon. They are examples only: Flotille Manifest is not affiliated with or endorsed by the author, Starz or Sony Pictures Television.
 
 ## Data model
 
@@ -62,7 +62,7 @@ Directory content is public, every field value included (REST): do not store pri
 
 ## Outside services
 
-- **Photon** (`photon.komoot.io`, or your own server): address search and look-up, from your server, only while entries are edited, saved or imported.
+- **Photon** (`photon.komoot.io`, or your own server): address search and look-up, from your server, only while entries are edited, saved or imported. Sent: the address typed, the site's language (two letters) and, as the request's User-Agent, the plugin's name and version with the site's web address. The suggested privacy policy text says so.
 - **OpenStreetMap** (`openstreetmap.org`): the embedded map of an entry when no CARTO key or tile server is set, loaded by the visitor's browser; by default only after the visitor's click on "Show the map" (setting Maps).
 - **CARTO** (`basemaps.cartocdn.com`), or **your own tile server**: map tiles, only when you enter a key or a tile address, loaded by the visitor's browser; by default only after the visitor's click on "Show the map".
 - **Payments**: the plugin itself sends nothing to a payment service. With FluentCart, members pay at FluentCart's checkout, through the gateway the site chooses there (Stripe, PayPal or offline); see FluentCart's own documentation and terms.
@@ -80,6 +80,8 @@ npm run lint:js
 npm run lint:style
 ```
 
+After every build, `bin/third-party-notices.js` writes `build/third-party-notices.txt`: the npm packages whose code webpack put into the built files (`webpack.config.js` adds that list to wp-scripts' own configuration), each with its version, license and license text.
+
 PHP checks (`composer install` brings the tools):
 
 ```
@@ -91,7 +93,15 @@ vendor/bin/phpunit                              # multisite
 vendor/bin/phpunit -c phpunit-single.xml.dist   # single site
 ```
 
-PHPUnit runs on its own test database, never on a site's data; FluentCart is not needed there (the tests call its hooks with stand-in orders). The Playwright tests (`tests/e2e/`) run against a WordPress multisite with WP-CLI (WordPress in the folder the `E2E_WP_PATH` environment variable names, or where WP-CLI finds it from the current folder) and a site at the path `/manifest` where the plugin is active, with your own `playwright.config` (`baseURL` the main site, logged in as a super admin); they put back every setting and delete what they made.
+PHPUnit runs on its own test database, never on a site's data; FluentCart is not needed there (the tests call its hooks with stand-in orders).
+
+**Browser tests.** The Playwright tests in `tests/e2e/` are not run on GitHub, and nothing in this repository installs or configures Playwright. To run them you need `@playwright/test` and `@axe-core/playwright` installed yourself; a Playwright configuration of your own (`testDir` this folder, `baseURL` the main site's address, and the stored login of a network administrator); and WP-CLI (`wp`) on the same machine, working on that network. The tests read one environment variable, `E2E_WP_PATH` (the WordPress folder; without it WP-CLI finds WordPress from the folder the tests run in). They expect a WordPress multisite used for tests, never a live one: a subdirectory network in English with a site at the path `/manifest` where Flotille Manifest is active. On that site they create and delete their own accounts, entry types, entries, pages, wall placements and requests, and put back the plugin's settings and the directory's types and fields. The map tests answer the map services' addresses themselves: no map service is contacted.
+
+**Translations.** `languages/flotille-manifest.pot` is the template translators start from, made with WP-CLI from the PHP files and the built scripts. Refresh it after `npm run build` when texts have changed, from the plugin's folder:
+
+```
+wp i18n make-pot . languages/flotille-manifest.pot --exclude=node_modules,vendor,tests,src,bin,stubs,dist --headers='{"Report-Msgid-Bugs-To":"https://github.com/webpresencecare/flotille-manifest/issues"}'
+```
 
 **On GitHub** (`.github/workflows/ci.yml`, every push to `main` and every pull request): php -l on PHP 8.4 and 8.5, PHPCS, PHPStan (PHP 8.4), JavaScript and style lint with a fresh build equal to the committed `build/`, PHPUnit multisite and single site on PHP 8.4 and 8.5, each against the newest WordPress release and the nightly (`bin/install-wp-tests.sh`). Playwright stays local (it needs a running network). Wait for the green tick on the commit before tagging a release: a tag `vX.Y.Z` builds `<slug>.zip` (`bin/build-zip.sh`) and publishes the release.
 
@@ -105,4 +115,4 @@ Reviews, tests and issues are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-GPL-2.0-or-later.
+GPL-2.0-or-later. The built scripts contain code of npm packages under their own licenses (most of them MIT): `build/third-party-notices.txt`, also in the release zip, names each one with its version and its license text. Leaflet's stylesheet and marker images are copied into `build/leaflet/`, with its license beside them.

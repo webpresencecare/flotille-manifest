@@ -237,8 +237,8 @@ class Meta {
 		);
 
 		if ( 'address' === (string) $field['type'] ) {
-			// Structured object — geocoding fills every sub-key. `repeatable`
-			// is ignored for address fields in this phase.
+			// Structured object: geocoding fills every sub-key. An address
+			// field holds one address: its `repeatable` switch is ignored.
 			$args['type']              = 'object';
 			$args['default']           = array();
 			$args['show_in_rest']      = array( 'schema' => Address::rest_schema() );

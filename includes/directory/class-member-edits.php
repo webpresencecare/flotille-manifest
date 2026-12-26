@@ -357,7 +357,7 @@ class Member_Edits {
 
 		update_post_meta( $entry_id, self::PENDING_META, $blob );
 
-		/** This action is documented in includes/class-member-edits.php */
+		/** This action is documented in includes/directory/class-member-edits.php */
 		do_action( 'flotille_manifest_member_edit_submitted', $entry_id, $blob );
 	}
 

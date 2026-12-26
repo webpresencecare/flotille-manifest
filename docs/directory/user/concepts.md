@@ -1,9 +1,13 @@
 # How Flotille Manifest thinks
 
 Flotille Manifest turns a WordPress site into a directory of anything: people and companies, bands and albums, or, in the
-example used for these pages, the characters, seasons and places of a TV series. You decide what kinds of things the
-directory holds and what is known about each of them; the plugin gives you the screens to fill it in, the pages to show
-it, and the links between everything.
+example used for these pages, the characters, seasons and places of a television series. You decide what kinds of
+things the directory holds and what is known about each of them; the plugin gives you the screens to fill it in, the
+pages to show it, and the links between everything.
+
+The examples in these pages use characters and places from the Outlander television series and the novels by Diana
+Gabaldon. They are examples only: Flotille Manifest is not affiliated with or endorsed by the author, Starz or Sony
+Pictures Television.
 
 Five ideas are enough to understand it.
 

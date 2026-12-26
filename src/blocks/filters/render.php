@@ -7,7 +7,7 @@
  * user composes) instead of a one-size card layout.
  *
  * Filters entries via the SAME Interactivity `state` (not per-element
- * context) as `flotille-manifest/entry-card` — see `src/shared/list-store.js` —
+ * context) as `flotille-manifest/entry-card` (see `src/directory/shared/list-store.js`),
  * so the two work together despite being separate, sibling top-level
  * interactive regions on the page, not nested inside one shared block.
  *

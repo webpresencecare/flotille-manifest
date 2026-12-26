@@ -3,7 +3,7 @@
  * Plugin Name:       Flotille Manifest - Directory and Pixel Wall
  * Plugin URI:        https://www.webpresencecare.com/plugins
  * Description:       A directory with your own entry types, fields and links, and a pixel wall where sponsors request an area for their logo.
- * Version:           0.3.5
+ * Version:           0.3.6
  * Requires at least: 7.2
  * Requires PHP:      8.4
  * Author:            Patricia BT
@@ -25,7 +25,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FLOTILLE_MANIFEST_VERSION', '0.3.5' );
+define( 'FLOTILLE_MANIFEST_VERSION', '0.3.6' );
 define( 'FLOTILLE_MANIFEST_FILE', __FILE__ );
 define( 'FLOTILLE_MANIFEST_DIR', __DIR__ );
 define( 'FLOTILLE_MANIFEST_PATH', __DIR__ . '/' );

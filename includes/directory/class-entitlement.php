@@ -128,8 +128,8 @@ class Entitlement {
 
 	/**
 	 * Attach or detach one specific tag on a user's FluentCRM contact.
-	 * Public — the Moderation screen calls this directly, per checked box,
-	 * when a claim is approved (see the class doc block above).
+	 * Public: the Moderation screen calls this directly, per checked box,
+	 * when a claim is approved (see the doc block of {@see self::init()}).
 	 *
 	 * @param int  $user_id User id.
 	 * @param int  $tag_id  FluentCRM tag id.
@@ -391,8 +391,7 @@ class Entitlement {
 			return false;
 		}
 
-		// 'contacts' (plural) — see the identical fix + explanation in
-		// set_grant_tag() above.
+		// 'contacts' (plural): see the explanation in set_edit_tag() above.
 		$contact = FluentCrmApi( 'contacts' )->getContact( $user->user_email );
 		if ( ! $contact ) {
 			return false;

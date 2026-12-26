@@ -56,8 +56,11 @@ class Roles {
 	/**
 	 * The custom `capabilities` map for {@see register_post_type()}. Mirrors
 	 * what core would auto-derive from the `capability_type`, but pins
-	 * `create_posts` to its own cap so members (who hold `edit_*_entries`)
-	 * cannot add entries.
+	 * `create_posts` to its own cap (`create_flotille_mani_entries`), so adding
+	 * entries is a right of its own, apart from editing them. Administrators,
+	 * editors and members all hold it ({@see self::admin_caps()},
+	 * {@see self::member_caps()}); a member's new entry waits for review, because
+	 * members have no publish capability.
 	 *
 	 * @return array<string,string>
 	 */

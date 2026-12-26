@@ -8,7 +8,7 @@
  * templates and the relationships. One post type rather than one per type:
  * `register_post_type()` caps names at 20 characters, and one post type keeps
  * relationships, queries and templates in one place (see
- * docs/developer/architecture.md).
+ * docs/directory/developer/architecture.md).
  *
  * @package Flotille\Manifest\Directory
  */
@@ -28,8 +28,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Post_Types {
 
 	/**
-	 * Entry post type name. 19 chars — within the 20-char `register_post_type`
-	 * limit, so no abbreviation needed.
+	 * Entry post type name: 19 characters, within the 20-character limit of
+	 * `register_post_type()`. "mani" stands for "manifest", which would not fit.
 	 */
 	public const POST_TYPE = 'flotille_mani_entry';
 
@@ -43,11 +43,6 @@ class Post_Types {
 	 */
 	public const TAG_TAXONOMY = 'flotille_manifest_tag';
 
-	/**
-	 * Wire hooks.
-	 *
-	 * @return void
-	 */
 	/**
 	 * Front-end query var for a group archive (`/directory-group/<slug>/`).
 	 */
@@ -318,7 +313,7 @@ class Post_Types {
 	 * search and/or a set of facet values — the exact same per-entry facet
 	 * tags {@see Format::entry_facets()} already computes for cards/vocab, so
 	 * this can never drift from what a visitor sees client-side
-	 * ({@see \WordPress `src/blocks/list/filter.js`}'s `isVisible()`: title
+	 * (`isVisible()` in `src/blocks/list/filter.js`: title
 	 * substring match, OR within one facet key, AND across facet keys).
 	 *
 	 * Returns `null` (not `[]`) when neither `$search` nor `$facets` is
@@ -512,8 +507,8 @@ class Post_Types {
 				'taxonomies'      => array( self::TAXONOMY, self::TAG_TAXONOMY ),
 				// Own capability set so directory editing is independent of blog
 				// posting; see {@see Roles}. `create_posts` is pinned to a
-				// dedicated cap so members (who hold `edit_*_entries`) can edit
-				// their own listing but not add new entries.
+				// dedicated cap, which members hold too: they add entries (which
+				// wait for review, as members cannot publish) and edit their own.
 				'capability_type' => array( Roles::CAP_SINGULAR, Roles::CAP_PLURAL ),
 				'map_meta_cap'    => true,
 				'capabilities'    => Roles::post_type_caps(),

@@ -311,11 +311,13 @@ JS;
 		$count = absint( $_GET['flotille_manifest_featured'] );
 		$on    = 'on' === sanitize_key( wp_unslash( $_GET['flotille_manifest_fmode'] ) );
 		// phpcs:enable WordPress.Security.NonceVerification.Recommended
-		$text = $on
+		if ( $on ) {
 			/* translators: %d: number of entries. */
-			? _n( '%d entry marked as featured.', '%d entries marked as featured.', $count, 'flotille-manifest' )
+			$text = _n( '%d entry marked as featured.', '%d entries marked as featured.', $count, 'flotille-manifest' );
+		} else {
 			/* translators: %d: number of entries. */
-			: _n( '%d entry removed from featured.', '%d entries removed from featured.', $count, 'flotille-manifest' );
+			$text = _n( '%d entry removed from featured.', '%d entries removed from featured.', $count, 'flotille-manifest' );
+		}
 		wp_admin_notice(
 			sprintf(
 				'%1$s <a href="%2$s">%3$s</a>',

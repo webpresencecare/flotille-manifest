@@ -1,8 +1,12 @@
 # Getting started
 
 This walk-through builds a small directory from scratch: two types, a relationship, a few entries and the pages that
-show them. It takes about fifteen minutes. The examples are a made-up fan directory (characters and seasons of a TV series);
-use your own types instead.
+show them. It takes about fifteen minutes. The examples are a fan directory (characters and seasons of a television
+series); use your own types instead.
+
+The examples in these pages use characters and places from the Outlander television series and the novels by Diana
+Gabaldon. They are examples only: Flotille Manifest is not affiliated with or endorsed by the author, Starz or Sony
+Pictures Television.
 
 ## 1. Install and activate
 

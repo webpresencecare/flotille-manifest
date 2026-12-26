@@ -4,7 +4,7 @@ A whole directory (its types, fields, relationships, entries and links) can be s
 another site, or back into the same one. Use it to move a directory from a test site to the live site, to keep a copy, or
 to prepare entries in bulk with a script.
 
-Both are on **Flotille Manifest → Settings** (Directory tab) (the Directory tab of Flotille Manifest → Settings), in the **Import / Export** card at the bottom. Only administrators can use them.
+Both are on **Flotille Manifest → Settings** (Directory tab), in the **Import / Export** card at the bottom. Only administrators can use them.
 
 ## Export
 

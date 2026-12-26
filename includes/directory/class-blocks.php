@@ -42,21 +42,18 @@ class Blocks {
 	 * Force `enhancedPagination` on for any `core/query` Loop targeting our
 	 * CPT, regardless of when/how it was inserted.
 	 *
-	 * Why: `src/variations/index.js` defaulting
-	 * `enhancedPagination: true` only affects a *new* block inserted from the
-	 * "Directory entries" variation — it does nothing for a Query Loop
-	 * already saved into a page's `post_content` before this default existed.
-	 * Without
-	 * enhanced pagination active, core never sets up the Interactivity Router
-	 * region on the Query block at all, so `flotille-manifest/filters`' requery
-	 * navigate() has nothing to morph into: the visitor is silently left with
-	 * only the old, page-scoped optimistic client-side hide/show — which is
-	 * exactly the bug this whole feature exists to fix — and pagination links
-	 * become plain full-page-reload `<a href>`s, silently discarding all
-	 * client filter state on click. Forcing this here fixes every existing
-	 * and future page carrying our CPT in a Query Loop, no content edits
-	 * needed. An explicit `false` already set on the block is respected
-	 * (only an *absent* key is forced to `true`).
+	 * Why: the `enhancedPagination: true` default of
+	 * `src/directory/variations/index.js` only affects a *new* block inserted
+	 * from the "Directory entries" variation: it does nothing for a Query Loop
+	 * already saved into a page's `post_content` without it. Without enhanced
+	 * pagination, core does not set up the Interactivity Router region on the
+	 * Query block, so the navigate() of `flotille-manifest/filters` has nothing
+	 * to update: the visitor is left with the client-side hide and show of
+	 * the entries of the current page only, and pagination links reload the
+	 * whole page, which loses the chosen filters. Forcing it here covers every
+	 * page with a Query Loop of directory entries, with no content edit. An
+	 * explicit `false` already set on the block is respected (only an *absent*
+	 * key is forced to `true`).
 	 *
 	 * @param array<string,mixed> $parsed_block A block, as returned by `parse_blocks()`.
 	 * @return array<string,mixed>

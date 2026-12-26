@@ -4,7 +4,7 @@ Tags: directory, listings, members, sponsors, maps
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.3.5
+Stable tag: 0.3.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,7 +41,7 @@ Directory content is public, every field value included: do not store private in
 
 == External services ==
 
-* Photon (photon.komoot.io, or your own Photon server): address search and look-up, from your server, only while directory entries are edited, saved or imported. Sent: the address typed. Terms: https://photon.komoot.io, data © OpenStreetMap contributors.
+* Photon (photon.komoot.io, or your own Photon server): address search and look-up, from your server, only while directory entries are edited, saved or imported. Sent: the address typed, the site's language (two letters) and, as the request's User-Agent, the plugin's name and version with your site's web address. Terms: https://photon.komoot.io, data © OpenStreetMap contributors.
 * OpenStreetMap (openstreetmap.org): the embedded map of an entry when no CARTO key or tile server is set, loaded by the visitor's browser. Terms: https://wiki.osmfoundation.org/wiki/Terms_of_Use
 * CARTO (basemaps.cartocdn.com): map tiles, only when you enter a CARTO key, loaded by the visitor's browser. Terms: https://carto.com/legal/ . Or your own tile server, if you set one.
 * Payments: the plugin itself sends nothing to a payment service. With FluentCart, members pay at FluentCart's checkout through the gateway the site sets up there (Stripe, PayPal or offline), under FluentCart's and the gateway's terms.
@@ -54,6 +54,12 @@ Deleting the plugin keeps all its data unless "Delete data on uninstall" is on i
 On a network, a site deleted for good in Network Admin takes the plugin's two tables of that site with it, when the plugin is active for the whole network or on the main site. Otherwise those two tables stay: the plugin's page on GitHub (Deleting a site of a network) says how to remove them.
 
 == Changelog ==
+
+= 0.3.6 =
+* Privacy: the suggested privacy policy text now says that the address search (Photon) receives the address typed and the web address of the site. The list of external services says it too.
+* Documentation: the example pages name the television series their examples come from; screen paths and a few outdated sentences are corrected.
+* The release zip now holds a translations template (languages/flotille-manifest.pot) and build/third-party-notices.txt: the npm packages inside the built scripts, each with its version and license.
+* No other change in behavior.
 
 = 0.3.5 =
 * Comments, docs and test data tidied. No change in behavior.

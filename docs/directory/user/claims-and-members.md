@@ -9,7 +9,7 @@ People who are not members yet can also ask to join first and add entries of the
 
 ## Turn it on
 
-1. **Flotille Manifest → Settings** (Directory tab) (Directory tab of Flotille Manifest → Settings), **Ownership & claims**: tick **Let members claim & manage listings** (the master switch).
+1. **Flotille Manifest → Settings** (Directory tab), **Ownership & claims**: tick **Let members claim & manage listings** (the master switch).
 2. **Directory owner (main user)**: the account that entered or imported the directory data. Entries still authored by
    this account count as unclaimed. (Entries authored by any other account count as already managed by that account.)
 3. **Approval**: *Manual* (every claim waits for review) or *Automatic when the account is entitled* (see

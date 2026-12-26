@@ -17,7 +17,7 @@ save. The **Flotille Manifest** menu gains **Pixel Wall** (the overview), **Wall
 
 ## 2. Settings
 
-Open **Flotille Manifest → Settings** (Pixel Wall tab) (the Pixel Wall tab of Flotille Manifest, Settings) and set at least:
+Open **Flotille Manifest → Settings** (Pixel Wall tab) and set at least:
 
 - the **wall size**: up to 1000 px wide (so one pixel of the wall stays one pixel on a computer screen) and up to
   5000 px tall;

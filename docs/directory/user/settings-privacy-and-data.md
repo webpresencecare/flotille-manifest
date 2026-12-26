@@ -2,9 +2,8 @@
 
 ## Settings
 
-The Directory's settings are the **Directory** tab of **Flotille Manifest → Settings** (**Flotille Manifest → Settings** (Directory tab) opens
-it). The tab saves by itself as you change things ("All changes saved"); **Save now** forces a save. Only
-administrators can open it.
+The Directory's settings are the **Directory** tab of **Flotille Manifest → Settings**. The tab saves by itself as you
+change things ("All changes saved"); **Save now** forces a save. Only administrators can open it.
 
 | Card | Settings | More |
 |---|---|---|
