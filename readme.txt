@@ -4,7 +4,7 @@ Tags: directory, listings, members, sponsors, maps
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.3.6
+Stable tag: 0.3.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,9 @@ Deleting the plugin keeps all its data unless "Delete data on uninstall" is on i
 On a network, a site deleted for good in Network Admin takes the plugin's two tables of that site with it, when the plugin is active for the whole network or on the main site. Otherwise those two tables stay: the plugin's page on GitHub (Deleting a site of a network) says how to remove them.
 
 == Changelog ==
+
+= 0.3.7 =
+* French translation (fr_FR): every text of the plugin, in the release zip. No change in behavior.
 
 = 0.3.6 =
 * Privacy: the suggested privacy policy text now says that the address search (Photon) receives the address typed and the web address of the site. The list of external services says it too.

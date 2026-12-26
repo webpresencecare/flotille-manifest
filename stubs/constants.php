@@ -5,7 +5,7 @@
  * @package Flotille\Manifest
  */
 
-define( 'FLOTILLE_MANIFEST_VERSION', '0.3.6' );
+define( 'FLOTILLE_MANIFEST_VERSION', '0.3.7' );
 define( 'FLOTILLE_MANIFEST_FILE', __DIR__ . '/../flotille-manifest.php' );
 define( 'FLOTILLE_MANIFEST_DIR', dirname( __DIR__ ) );
 define( 'FLOTILLE_MANIFEST_PATH', dirname( __DIR__ ) . '/' );

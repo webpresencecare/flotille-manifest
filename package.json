@@ -1,6 +1,6 @@
 {
   "name": "flotille-manifest",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "private": true,
   "description": "Flotille Manifest: the directory and pixel wall blocks, the settings screen and the editor panels.",
   "license": "GPL-2.0-or-later",
