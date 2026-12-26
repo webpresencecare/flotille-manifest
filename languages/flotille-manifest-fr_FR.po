@@ -1,0 +1,3711 @@
+# French translation of Flotille Manifest - Directory and Pixel Wall 0.3.6.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-26 08:21:18+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr_FR\n"
+"Project-Id-Version: Flotille Manifest - Directory and Pixel Wall 0.3.6\n"
+"X-Domain: flotille-manifest\n"
+
+#. translators: %s: name of an address field.
+#: build/directory/variations.js:3
+msgid "%s › Country"
+msgstr "%s › Pays"
+
+#. translators: %s: name of an address field.
+#: build/directory/variations.js:2
+msgid "%s › City"
+msgstr "%s › Ville"
+
+#: includes/directory/class-privacy.php:318
+msgid "Addresses typed in a listing, by you or by our team, are looked up with the Photon service, which receives the address typed, the language and the web address of this site."
+msgstr "Les adresses saisies dans une fiche, par vous ou par notre équipe, sont recherchées avec le service Photon, qui reçoit l’adresse saisie, la langue et l’adresse web de ce site."
+
+#. translators: 1: plugin name, 2: PHP version the new version needs, 3: PHP
+#. version of the server.
+#: includes/class-updater.php:349
+msgid "%1$s was not updated: the new version needs PHP %2$s, and this server runs PHP %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite PHP %2$s, et ce serveur utilise PHP %3$s."
+
+#. translators: 1: plugin name, 2: WordPress version the new version needs, 3:
+#. WordPress version of the site.
+#: includes/class-updater.php:337
+msgid "%1$s was not updated: the new version needs WordPress %2$s, and this site runs WordPress %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite WordPress %2$s, et ce site utilise WordPress %3$s."
+
+#: build/blocks/repeater/block.json
+msgctxt "block keyword"
+msgid "rows"
+msgstr "lignes"
+
+#: build/blocks/repeater/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr "tableau"
+
+#: build/blocks/repeater/block.json
+msgctxt "block keyword"
+msgid "repeater"
+msgstr "répéteur"
+
+#: build/blocks/repeater/block.json
+msgctxt "block keyword"
+msgid "group"
+msgstr "groupe"
+
+#: build/blocks/repeater/block.json
+msgctxt "block description"
+msgid "Shows one of this entry's group fields (e.g. a discography) as a table or list of rows."
+msgstr "Affiche un des champs de groupe de cette fiche (p. ex. une discographie) sous forme de tableau ou de liste de lignes."
+
+#: build/blocks/repeater/block.json
+msgctxt "block title"
+msgid "Directory group field"
+msgstr "Champ de groupe du répertoire"
+
+#: build/blocks/related/block.json
+msgctxt "block keyword"
+msgid "related"
+msgstr "liées"
+
+#: build/blocks/related/block.json
+msgctxt "block keyword"
+msgid "relationship"
+msgstr "relation"
+
+#: build/blocks/related/block.json
+msgctxt "block description"
+msgid "Lists the directory entries linked to this entry through one relationship."
+msgstr "Liste les fiches du répertoire reliées à cette fiche par une relation."
+
+#: build/blocks/related/block.json
+msgctxt "block title"
+msgid "Related directory entries"
+msgstr "Fiches liées du répertoire"
+
+#: build/blocks/pixel-wall/block.json
+msgctxt "block description"
+msgid "The sponsor pixel wall: logos, a drag-to-select grid, and the request form."
+msgstr "Le mur de pixels des sponsors : logos, grille de sélection par glisser-déposer et formulaire de demande."
+
+#: build/blocks/pixel-wall/block.json
+msgctxt "block title"
+msgid "Pixel Wall"
+msgstr "Pixel Wall"
+
+#: build/blocks/pixel-wall-sponsors/block.json
+#: build/blocks/pixel-wall/block.json
+msgctxt "block keyword"
+msgid "wall"
+msgstr "mur"
+
+#: build/blocks/pixel-wall-sponsors/block.json
+#: build/blocks/pixel-wall/block.json
+msgctxt "block keyword"
+msgid "pixel"
+msgstr "pixel"
+
+#: build/blocks/pixel-wall-sponsors/block.json
+msgctxt "block description"
+msgid "The live sponsors of the pixel wall, in the order you choose, optionally grouped by category. Inside the Pixel Wall block it is the wall’s List view."
+msgstr "Les sponsors en ligne du mur, dans l’ordre de votre choix, éventuellement groupés par catégorie. Dans le bloc Pixel Wall, c’est l’affichage Liste du mur."
+
+#: build/blocks/pixel-wall-sponsors/block.json
+msgctxt "block title"
+msgid "Pixel Wall Sponsor List"
+msgstr "Liste des sponsors Pixel Wall"
+
+#: build/blocks/pixel-wall-sponsor-template/block.json
+msgctxt "block description"
+msgid "Repeats its blocks for each sponsor: design one card, every sponsor gets it."
+msgstr "Répète ses blocs pour chaque sponsor : concevez une carte, chaque sponsor en reçoit une."
+
+#: build/blocks/pixel-wall-sponsor-template/block.json
+msgctxt "block title"
+msgid "Sponsor template"
+msgstr "Modèle de sponsor"
+
+#: build/blocks/pixel-wall-sponsor-price/block.json
+msgctxt "block description"
+msgid "The price the sponsor paid (Price paid field of the placement). Nothing is shown when it is empty."
+msgstr "Le prix payé par le sponsor (champ Prix payé de l’emplacement). Rien n’est affiché quand il est vide."
+
+#: build/blocks/pixel-wall-sponsor-price/block.json
+msgctxt "block title"
+msgid "Sponsor price paid"
+msgstr "Prix payé par le sponsor"
+
+#: build/blocks/pixel-wall-sponsor-name/block.json
+msgctxt "block description"
+msgid "The sponsor’s name (the link name, or the placement title), linked to their website."
+msgstr "Le nom du sponsor (le nom du lien, ou le titre de l’emplacement), avec un lien vers son site."
+
+#: build/blocks/pixel-wall-sponsor-name/block.json
+msgctxt "block title"
+msgid "Sponsor name"
+msgstr "Nom du sponsor"
+
+#: build/blocks/pixel-wall-sponsor-logo/block.json
+msgctxt "block description"
+msgid "The sponsor’s logo, on a white box by default (as on the wall)."
+msgstr "Le logo du sponsor, sur un fond blanc par défaut (comme sur le mur)."
+
+#: build/blocks/pixel-wall-sponsor-logo/block.json
+msgctxt "block title"
+msgid "Sponsor logo"
+msgstr "Logo du sponsor"
+
+#: build/blocks/pixel-wall-sponsor-group-title/block.json
+msgctxt "block description"
+msgid "The category name above each group. Shown only when the list is grouped by category."
+msgstr "Le nom de la catégorie au-dessus de chaque groupe. Affiché seulement quand la liste est groupée par catégorie."
+
+#: build/blocks/pixel-wall-sponsor-group-title/block.json
+msgctxt "block title"
+msgid "Sponsor group title"
+msgstr "Titre de groupe de sponsors"
+
+#: build/blocks/pixel-wall-sponsor-date/block.json
+msgctxt "block description"
+msgid "When the sponsor went on the wall (the placement’s publish date)."
+msgstr "La date à laquelle le sponsor est arrivé sur le mur (la date de publication de l’emplacement)."
+
+#: build/blocks/pixel-wall-sponsor-date/block.json
+msgctxt "block title"
+msgid "Sponsor date added"
+msgstr "Date d’ajout du sponsor"
+
+#: build/blocks/pixel-wall-sponsor-categories/block.json
+#: build/blocks/pixel-wall-sponsor-date/block.json
+#: build/blocks/pixel-wall-sponsor-group-title/block.json
+#: build/blocks/pixel-wall-sponsor-logo/block.json
+#: build/blocks/pixel-wall-sponsor-name/block.json
+#: build/blocks/pixel-wall-sponsor-price/block.json
+#: build/blocks/pixel-wall-sponsor-template/block.json
+#: build/blocks/pixel-wall-sponsors/block.json
+#: build/blocks/pixel-wall/block.json
+msgctxt "block keyword"
+msgid "pixel wall"
+msgstr "pixel wall"
+
+#: build/blocks/pixel-wall-sponsor-categories/block.json
+#: build/blocks/pixel-wall-sponsor-date/block.json
+#: build/blocks/pixel-wall-sponsor-group-title/block.json
+#: build/blocks/pixel-wall-sponsor-logo/block.json
+#: build/blocks/pixel-wall-sponsor-name/block.json
+#: build/blocks/pixel-wall-sponsor-price/block.json
+#: build/blocks/pixel-wall-sponsor-template/block.json
+#: build/blocks/pixel-wall-sponsors/block.json
+#: build/blocks/pixel-wall/block.json
+msgctxt "block keyword"
+msgid "sponsor"
+msgstr "sponsor"
+
+#: build/blocks/pixel-wall-sponsor-categories/block.json
+msgctxt "block description"
+msgid "The sponsor’s categories. In a list grouped by category, the group’s own category is left out."
+msgstr "Les catégories du sponsor. Dans une liste groupée par catégorie, la catégorie propre au groupe est omise."
+
+#: build/blocks/pixel-wall-sponsor-categories/block.json
+msgctxt "block title"
+msgid "Sponsor categories"
+msgstr "Catégories du sponsor"
+
+#: build/blocks/my-listings/block.json
+msgctxt "block keyword"
+msgid "dashboard"
+msgstr "tableau de bord"
+
+#: build/blocks/my-listings/block.json
+msgctxt "block keyword"
+msgid "account"
+msgstr "compte"
+
+#: build/blocks/my-listings/block.json
+msgctxt "block keyword"
+msgid "listings"
+msgstr "fiches"
+
+#: build/blocks/my-listings/block.json
+msgctxt "block description"
+msgid "For a signed-in member: the directory listings they manage, their sponsor status (ask, pay), their Pixel Wall areas, and any claims still awaiting review."
+msgstr "Pour un membre connecté : les fiches du répertoire qu’il ou elle gère, son statut de sponsor (demande, paiement), ses zones du Pixel Wall et les revendications encore en attente de relecture."
+
+#: build/blocks/my-listings/block.json
+msgctxt "block title"
+msgid "My directory listings"
+msgstr "Mes fiches du répertoire"
+
+#: build/blocks/map/block.json
+msgctxt "block keyword"
+msgid "location"
+msgstr "localisation"
+
+#: build/blocks/map/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr "adresse"
+
+#: build/blocks/map/block.json
+msgctxt "block description"
+msgid "Shows this directory entry's address on a map."
+msgstr "Affiche l’adresse de cette fiche du répertoire sur une carte."
+
+#: build/blocks/map/block.json
+msgctxt "block title"
+msgid "Directory map"
+msgstr "Carte du répertoire"
+
+#: build/blocks/list/block.json build/blocks/pixel-wall/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr "grille"
+
+#: build/blocks/list/block.json build/blocks/pixel-wall-sponsors/block.json
+msgctxt "block keyword"
+msgid "list"
+msgstr "liste"
+
+#: build/blocks/list/block.json
+msgctxt "block description"
+msgid "A filterable grid of directory entries — search, type chips and field facets."
+msgstr "Une grille filtrable de fiches du répertoire — recherche, pastilles de type et facettes de champs."
+
+#: build/blocks/list/block.json
+msgctxt "block title"
+msgid "Directory list"
+msgstr "Liste du répertoire"
+
+#: build/blocks/list-map/block.json
+msgctxt "block keyword"
+msgid "multi-pin"
+msgstr "multi-marqueurs"
+
+#: build/blocks/list-map/block.json
+msgctxt "block keyword"
+msgid "leaflet"
+msgstr "leaflet"
+
+#: build/blocks/list-map/block.json build/blocks/map/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "carte"
+
+#: build/blocks/list-map/block.json
+msgctxt "block description"
+msgid "One map with a pin for every directory entry in scope (all, one type, or a group)."
+msgstr "Une seule carte avec un marqueur pour chaque fiche concernée (toutes, un type ou un groupe)."
+
+#: build/blocks/list-map/block.json
+msgctxt "block title"
+msgid "Directory entries map"
+msgstr "Carte des fiches du répertoire"
+
+#: build/blocks/join/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr "inscription"
+
+#: build/blocks/join/block.json
+msgctxt "block keyword"
+msgid "member"
+msgstr "membre"
+
+#: build/blocks/join/block.json
+msgctxt "block keyword"
+msgid "join"
+msgstr "rejoindre"
+
+#: build/blocks/join/block.json
+msgctxt "block description"
+msgid "Lets signed-in people ask to join the directory; members get links to add their entry and to their entries."
+msgstr "Permet aux personnes connectées de demander à rejoindre le répertoire ; les membres reçoivent des liens pour ajouter leur fiche et vers leurs fiches."
+
+#: build/blocks/join/block.json
+msgctxt "block title"
+msgid "Join the directory"
+msgstr "Rejoindre le répertoire"
+
+#: build/blocks/filters/block.json
+msgctxt "block keyword"
+msgid "facet"
+msgstr "facette"
+
+#: build/blocks/filters/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr "recherche"
+
+#: build/blocks/filters/block.json build/blocks/list/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr "filtre"
+
+#: build/blocks/filters/block.json
+msgctxt "block description"
+msgid "Search, type and field-facet controls for a directory Query Loop — place next to a Query block using the \"Directory entries\" variation (its post-template items need a flotille-manifest/entry-card wrapper to respond to these filters)."
+msgstr "Contrôles de recherche, de type et de facettes de champs pour une boucle de requête du répertoire — à placer à côté d’un bloc Boucle de requête utilisant la variation « Fiches du répertoire » (les éléments de son modèle de publication doivent être enveloppés dans un bloc flotille-manifest/entry-card pour réagir à ces filtres)."
+
+#: build/blocks/filters/block.json
+msgctxt "block title"
+msgid "Directory filters"
+msgstr "Filtres du répertoire"
+
+#: build/blocks/fields/block.json
+msgctxt "block keyword"
+msgid "meta"
+msgstr "méta"
+
+#: build/blocks/fields/block.json
+msgctxt "block keyword"
+msgid "fields"
+msgstr "champs"
+
+#: build/blocks/fields/block.json
+msgctxt "block description"
+msgid "Shows this directory entry's fields as a labelled list."
+msgstr "Affiche les champs de cette fiche du répertoire sous forme de liste avec libellés."
+
+#: build/blocks/fields/block.json
+msgctxt "block title"
+msgid "Directory fields"
+msgstr "Champs du répertoire"
+
+#: build/blocks/entry-card/block.json
+msgctxt "block keyword"
+msgid "template"
+msgstr "modèle"
+
+#: build/blocks/entry-card/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr "vignette"
+
+#: build/blocks/entry-card/block.json
+msgctxt "block keyword"
+msgid "query"
+msgstr "requête"
+
+#: build/blocks/entry-card/block.json
+msgctxt "block description"
+msgid "Wraps one directory entry inside a Query Loop's post template so it responds to a flotille-manifest/filters block — build the card itself from whatever blocks you like inside (title, image, a bound field…)."
+msgstr "Enveloppe une fiche du répertoire dans le modèle de publication d’une boucle de requête pour qu’elle réagisse à un bloc flotille-manifest/filters — construisez la vignette elle-même avec les blocs de votre choix à l’intérieur (titre, image, champ lié…)."
+
+#: build/blocks/entry-card/block.json
+msgctxt "block title"
+msgid "Directory entry card"
+msgstr "Vignette de fiche du répertoire"
+
+#: build/blocks/claim/block.json
+msgctxt "block keyword"
+msgid "manage"
+msgstr "gérer"
+
+#: build/blocks/claim/block.json
+msgctxt "block keyword"
+msgid "owner"
+msgstr "propriétaire"
+
+#: build/blocks/claim/block.json build/blocks/my-listings/block.json
+msgctxt "block keyword"
+msgid "claim"
+msgstr "revendiquer"
+
+#: build/blocks/claim/block.json build/blocks/entry-card/block.json
+#: build/blocks/fields/block.json build/blocks/filters/block.json
+#: build/blocks/join/block.json build/blocks/list-map/block.json
+#: build/blocks/list/block.json build/blocks/map/block.json
+#: build/blocks/my-listings/block.json build/blocks/related/block.json
+#: build/blocks/repeater/block.json
+msgctxt "block keyword"
+msgid "directory"
+msgstr "répertoire"
+
+#: build/blocks/claim/block.json
+msgctxt "block description"
+msgid "Lets a signed-in member ask to manage this directory entry. Shown only for claimable types."
+msgstr "Permet à un membre connecté de demander à gérer cette fiche du répertoire. Affiché uniquement pour les types pouvant être revendiqués."
+
+#: build/blocks/claim/block.json
+msgctxt "block title"
+msgid "Claim this listing"
+msgstr "Revendiquer cette fiche"
+
+#: build/wall/placement-editor.js:3
+msgid "What the sponsor actually paid, filled in when the area is paid. Used to sort the sponsor list; shown only where a Sponsor price block is added."
+msgstr "Ce que le sponsor a réellement payé, rempli lorsque la zone est payée. Sert à trier la liste des sponsors ; affiché uniquement là où un bloc Prix payé par le sponsor est ajouté."
+
+#: build/wall/placement-editor.js:3
+msgid "End date and price"
+msgstr "Date de fin et prix"
+
+#. translators: %s: currency symbol or code.
+#: build/wall/placement-editor.js:3
+msgid "Price paid, in %s (optional)"
+msgstr "Prix payé, en %s (facultatif)"
+
+#: build/wall/placement-editor.js:2
+msgid "The start date is the placement’s publish date. Once this end date passes, the placement is removed and the area is freed or kept reserved, as set in Flotille Manifest → Settings (Pixel Wall tab)."
+msgstr "La date de début est la date de publication de l’emplacement. Une fois cette date de fin passée, l’emplacement est retiré et la zone est libérée ou reste réservée, selon le réglage de Flotille Manifest → Réglages (onglet Pixel Wall)."
+
+#: build/wall/placement-editor.js:2
+msgid "No end date"
+msgstr "Pas de date de fin"
+
+#: build/wall/placement-editor.js:1
+msgid "Placement on the wall"
+msgstr "Emplacement sur le mur"
+
+#: build/directory/variations.js:3
+msgid "A query of directory entries. Build each card from blocks, and bind text/image blocks to directory fields."
+msgstr "Une requête de fiches du répertoire. Construisez chaque vignette avec des blocs, et liez les blocs de texte et d’image aux champs du répertoire."
+
+#: build/directory/variations.js:3
+msgid "No field of these types is marked \"Filter\" yet (Flotille Manifest → Types & Fields)."
+msgstr "Aucun champ de ces types n’est encore marqué « Filtre » (Flotille Manifest → Types et champs)."
+
+#: build/directory/variations.js:3
+msgid "Featured entries only"
+msgstr "Fiches mises en avant uniquement"
+
+#: build/directory/variations.js:3
+msgid "Show only the entries that match. Within a field, any ticked value matches; across fields, all must match."
+msgstr "N’affiche que les fiches correspondantes. Dans un même champ, une seule valeur cochée suffit ; d’un champ à l’autre, toutes doivent correspondre."
+
+#: build/directory/variations.js:3
+msgid "Directory filters"
+msgstr "Filtres du répertoire"
+
+#: build/directory/types-fields.js:233
+msgid "Add group"
+msgstr "Ajouter un groupe"
+
+#: build/directory/types-fields.js:233
+msgid "New group name"
+msgstr "Nom du nouveau groupe"
+
+#: build/directory/types-fields.js:233
+msgid "Delete this group? Its types become ungrouped; entries and fields are untouched."
+msgstr "Supprimer ce groupe ? Ses types deviennent sans groupe ; les fiches et les champs ne sont pas touchés."
+
+#. translators: %d: number of types.
+#: build/directory/types-fields.js:233
+msgid "%d type(s)"
+msgstr "%d type(s)"
+
+#: build/directory/types-fields.js:232
+msgid "No groups — every type is in one shared directory."
+msgstr "Aucun groupe — tous les types sont dans un seul répertoire partagé."
+
+#: build/directory/types-fields.js:232
+msgid "A group is a self-contained directory on this site (e.g. “Music” vs “Companies”). Types in different groups don’t appear together in the admin list, the group archive, or a group-scoped block."
+msgstr "Un groupe est un répertoire autonome sur ce site (p. ex. « Musique » et « Entreprises »). Les types de groupes différents n’apparaissent pas ensemble dans la liste de l’administration, l’archive du groupe ou un bloc limité à un groupe."
+
+#: build/directory/types-fields.js:232
+msgid "Add edge attribute"
+msgstr "Ajouter un attribut de lien"
+
+#: build/directory/types-fields.js:232
+msgid "An entry cannot be published while one of its links lacks it."
+msgstr "Une fiche ne peut pas être publiée tant qu’un de ses liens n’a pas cet attribut."
+
+#: build/directory/types-fields.js:232
+msgid "Attributes of the link itself (e.g. \"member from/to years\") — one fixed value per linked pair, not per entry."
+msgstr "Attributs du lien lui-même (p. ex. « membre de/à telle année ») — une valeur fixe par paire reliée, pas par fiche."
+
+#: build/directory/types-fields.js:232
+msgid "Add relationship"
+msgstr "Ajouter une relation"
+
+#: build/directory/types-fields.js:232
+msgid "Cardinality"
+msgstr "Cardinalité"
+
+#: build/directory/types-fields.js:232
+msgid "Label on \"to\" side"
+msgstr "Libellé côté arrivée"
+
+#: build/directory/types-fields.js:232
+msgid "Label on \"from\" side"
+msgstr "Libellé côté départ"
+
+#: build/directory/types-fields.js:232
+msgid "To type"
+msgstr "Type d’arrivée"
+
+#: build/directory/types-fields.js:232
+msgid "From type"
+msgstr "Type de départ"
+
+#: build/directory/types-fields.js:232
+msgid "Add at least one type before defining relationships."
+msgstr "Ajoutez au moins un type avant de définir des relations."
+
+#: build/directory/types-fields.js:232
+msgid "Add condition"
+msgstr "Ajouter une condition"
+
+#: build/directory/types-fields.js:232
+msgid "Remove condition"
+msgstr "Retirer la condition"
+
+#: build/directory/types-fields.js:232
+msgid "Value"
+msgstr "Valeur"
+
+#: build/directory/types-fields.js:232
+msgid "Operator"
+msgstr "Opérateur"
+
+#: build/directory/types-fields.js:232
+msgid "Show this field only if (all conditions must match):"
+msgstr "Afficher ce champ uniquement si (toutes les conditions doivent être remplies) :"
+
+#: build/directory/types-fields.js:232
+msgid "is less than"
+msgstr "est inférieur à"
+
+#: build/directory/types-fields.js:232
+msgid "is greater than"
+msgstr "est supérieur à"
+
+#: build/directory/types-fields.js:232
+msgid "contains"
+msgstr "contient"
+
+#: build/directory/types-fields.js:232
+msgid "is not"
+msgstr "n’est pas"
+
+#: build/directory/types-fields.js:232
+msgid "is"
+msgstr "est"
+
+#: build/directory/types-fields.js:232
+msgid "Max value"
+msgstr "Valeur maximum"
+
+#: build/directory/types-fields.js:232
+msgid "Min value"
+msgstr "Valeur minimum"
+
+#: build/directory/types-fields.js:232
+msgid "Max length"
+msgstr "Longueur maximum"
+
+#: build/directory/types-fields.js:232
+msgid "Min length"
+msgstr "Longueur minimum"
+
+#: build/directory/types-fields.js:232
+msgid "Pattern (regex)"
+msgstr "Motif (expression régulière)"
+
+#: build/directory/types-fields.js:232
+msgid "Validation (optional)"
+msgstr "Validation (facultative)"
+
+#: build/directory/types-fields.js:232
+msgid "Add sub-field"
+msgstr "Ajouter un sous-champ"
+
+#: build/directory/types-fields.js:232
+msgid "Options (one value|label per line)"
+msgstr "Options (une valeur|libellé par ligne)"
+
+#: build/directory/types-fields.js:232
+msgid "No sub-fields yet."
+msgstr "Aucun sous-champ pour l’instant."
+
+#: build/directory/types-fields.js:232
+msgid "Max rows (0 = ∞)"
+msgstr "Lignes maximum (0 = ∞)"
+
+#: build/directory/types-fields.js:232
+msgid "Min rows"
+msgstr "Lignes minimum"
+
+#: build/directory/types-fields.js:232
+msgid "A group is a mini table: each row has the sub-fields below. Turn on “Repeatable” for many rows, off for a single fixed row."
+msgstr "Un groupe est un mini-tableau : chaque ligne contient les sous-champs ci-dessous. Activez « Répétable » pour plusieurs lignes, désactivez-le pour une seule ligne fixe."
+
+#: build/directory/types-fields.js:232 build/wall/placement-editor.js:2
+msgid "Done"
+msgstr "Terminé"
+
+#: build/directory/types-fields.js:232
+msgid "Add field"
+msgstr "Ajouter un champ"
+
+#. translators: %s: option label.
+#: build/directory/types-fields.js:232
+msgid "\"%s\" used more than two levels of \"-\" — only two levels of nesting are supported here, so it was kept as a top-level option."
+msgstr "« %s » utilise plus de deux niveaux de « - » — seuls deux niveaux d’imbrication sont pris en charge ici, elle a donc été conservée comme option de premier niveau."
+
+#. translators: %s: option label.
+#: build/directory/types-fields.js:231
+msgid "\"%s\" starts with \"--\" but there’s no child option (\"-\") above it to nest under — kept as top-level."
+msgstr "« %s » commence par « -- » mais aucune option enfant (« - ») au-dessus ne permet de l’imbriquer — conservée au premier niveau."
+
+#. translators: %s: option label.
+#: build/directory/types-fields.js:230
+msgid "\"%s\" starts with \"-\" but there’s no option above it to nest under — kept as top-level."
+msgstr "« %s » commence par « - » mais aucune option au-dessus ne permet de l’imbriquer — conservée au premier niveau."
+
+#: build/directory/types-fields.js:229
+msgid "Options (one value|label per line — start a line with \"-\" to nest it under the nearest option above, or \"--\" to nest it under the nearest \"-\" option)"
+msgstr "Options (une valeur|libellé par ligne — commencez une ligne par « - » pour l’imbriquer sous l’option la plus proche au-dessus, ou par « -- » pour l’imbriquer sous l’option « - » la plus proche)"
+
+#: build/directory/types-fields.js:229
+msgid "Let a bound member change this field (still reviewed)."
+msgstr "Permettre à un membre lié de modifier ce champ (toujours relu)."
+
+#: build/directory/types-fields.js:229
+msgid "Member-editable"
+msgstr "Modifiable par le membre"
+
+#: build/directory/types-fields.js:229
+msgid "Offer as a facet on the directory list."
+msgstr "Proposer comme facette dans la liste du répertoire."
+
+#: build/directory/types-fields.js:229
+msgid "Filter"
+msgstr "Filtre"
+
+#: build/directory/types-fields.js:229
+msgid "Repeatable"
+msgstr "Répétable"
+
+#: build/directory/types-fields.js:229
+msgid "The entry cannot be published while it is empty."
+msgstr "La fiche ne peut pas être publiée tant qu’il est vide."
+
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Required"
+msgstr "Obligatoire"
+
+#: build/directory/types-fields.js:229
+msgid "Auto from label"
+msgstr "Automatique d’après le libellé"
+
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Key"
+msgstr "Clé"
+
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Label"
+msgstr "Libellé"
+
+#: build/directory/types-fields.js:229
+msgid "No fields yet."
+msgstr "Aucun champ pour l’instant."
+
+#: build/directory/types-fields.js:229
+msgid "Shows a “Claim this listing” button on the entry. An approved claim makes the member its owner; their edits go to a review queue."
+msgstr "Affiche un bouton « Revendiquer cette fiche » sur la fiche. Une revendication approuvée fait du membre sa personne propriétaire ; ses modifications passent par une file de relecture."
+
+#: build/directory/types-fields.js:229
+msgid "Members can claim & manage these entries"
+msgstr "Les membres peuvent revendiquer et gérer ces fiches"
+
+#: build/directory/types-fields.js:229
+msgid "— Ungrouped —"
+msgstr "— Sans groupe —"
+
+#: build/directory/types-fields.js:229
+msgid "An independent sub-directory. Types in different groups don’t mix in listings or default queries."
+msgstr "Un sous-répertoire indépendant. Les types de groupes différents ne se mélangent pas dans les listes ni dans les requêtes par défaut."
+
+#: build/directory/types-fields.js:229
+msgid "Used in meta keys and URLs. Changing it orphans existing values."
+msgstr "Utilisé dans les clés méta et les URL. Le modifier rend orphelines les valeurs existantes."
+
+#: build/directory/types-fields.js:229
+msgid "Label (plural)"
+msgstr "Libellé (pluriel)"
+
+#: build/directory/types-fields.js:229
+msgid "Label (singular)"
+msgstr "Libellé (singulier)"
+
+#. translators: %s: type label.
+#: build/directory/types-fields.js:229
+msgid "Edit type: %s"
+msgstr "Modifier le type : %s"
+
+#: build/directory/types-fields.js:228
+msgid "Add type"
+msgstr "Ajouter un type"
+
+#: build/directory/types-fields.js:228
+msgid "Types & fields"
+msgstr "Types et champs"
+
+#: build/directory/types-fields.js:228
+msgid "Save failed — use Save now"
+msgstr "L’enregistrement a échoué — utilisez Enregistrer maintenant"
+
+#. translators: %s: type slug.
+#: build/directory/types-fields.js:228
+msgid "Remove the \"%s\" type from the schema? Existing entries keep their data."
+msgstr "Retirer le type « %s » du schéma ? Les fiches existantes conservent leurs données."
+
+#: build/directory/types-fields.js:227 build/directory/types-fields.js:233
+msgid "Delete"
+msgstr "Supprimer"
+
+#: build/directory/types-fields.js:227 build/directory/types-fields.js:229
+msgid "Slug"
+msgstr "Slug"
+
+#: build/directory/types-fields.js:227
+msgid "New type name"
+msgstr "Nom du nouveau type"
+
+#. translators: %s: comma-separated type slugs.
+#: build/directory/types-fields.js:227
+msgid "Saved, but the server rejected: %s. Give each one a slug and at least one keyed field."
+msgstr "Enregistré, mais le serveur a refusé : %s. Donnez à chacun un slug et au moins un champ avec une clé."
+
+#. translators: %s: Field label.
+#: build/directory/types-fields.js:226
+msgid "Could not load the schema."
+msgstr "Impossible de charger le schéma."
+
+#. translators: %s: comma-separated field labels.
+#: build/directory/editor.js:239
+msgid "Required before publishing: %s"
+msgstr "Obligatoire avant de publier : %s"
+
+#: build/directory/editor.js:238
+msgid "This type has no fields yet. Add some under Flotille Manifest → Types & Fields."
+msgstr "Ce type n’a pas encore de champs. Ajoutez-en dans Flotille Manifest → Types et champs."
+
+#: build/directory/editor.js:238
+msgid "Directory fields"
+msgstr "Champs du répertoire"
+
+#: build/directory/editor.js:238
+msgid "e.g. +1 555 0100"
+msgstr "p. ex. +1 555 0100"
+
+#: build/directory/editor.js:238
+msgid "YYYY, YYYY-MM, or YYYY-MM-DD — as precise as you know it."
+msgstr "AAAA, AAAA-MM ou AAAA-MM-JJ — aussi précis que vous le savez."
+
+#: build/directory/editor.js:238
+msgid "A year, e.g. 1997. Leave empty for “ongoing”."
+msgstr "Une année, p. ex. 1997. Laissez vide pour « en cours »."
+
+#: build/directory/editor.js:238
+msgid "Order all featured entries"
+msgstr "Ordonner toutes les fiches mises en avant"
+
+#: build/directory/editor.js:238
+msgid "1 comes first. Without a number, the entry follows the numbered ones."
+msgstr "1 vient en premier. Sans numéro, la fiche suit les fiches numérotées."
+
+#: build/directory/editor.js:238
+msgid "Position among featured entries"
+msgstr "Position parmi les fiches mises en avant"
+
+#: build/directory/editor.js:238
+msgid "Shown first in directory lists: a sponsor, a paid listing, or any entry you want to highlight."
+msgstr "Affichée en premier dans les listes du répertoire : un sponsor, une fiche payante ou toute fiche que vous voulez mettre en valeur."
+
+#: build/directory/editor.js:238
+msgid "Featured entry"
+msgstr "Fiche mise en avant"
+
+#: build/directory/editor.js:238
+msgid "— Select a type —"
+msgstr "— Sélectionner un type —"
+
+#: build/directory/editor.js:238
+msgid "No types defined yet. Add one under Flotille Manifest → Types & Fields."
+msgstr "Aucun type défini pour l’instant. Ajoutez-en un dans Flotille Manifest → Types et champs."
+
+#: build/directory/editor.js:238 build/directory/types-fields.js:227
+#: build/directory/types-fields.js:228
+msgid "Relationships"
+msgstr "Relations"
+
+#. translators: %s: source type slug.
+#: build/directory/editor.js:238
+msgid "Linked from %s"
+msgstr "Reliées depuis : %s"
+
+#. translators: %s: target type slug.
+#: build/directory/editor.js:237
+msgid "Linked %s"
+msgstr "Reliées : %s"
+
+#: build/directory/editor.js:236
+msgid "Save this entry once, then link others here."
+msgstr "Enregistrez d’abord cette fiche, puis reliez-y d’autres fiches ici."
+
+#: build/directory/editor.js:236
+msgid "Search entries to link…"
+msgstr "Rechercher des fiches à relier…"
+
+#: build/directory/editor.js:236
+msgid "This relationship allows only one linked entry here. Remove it to link another."
+msgstr "Cette relation n’autorise qu’une seule fiche liée ici. Retirez-la pour en lier une autre."
+
+#: build/directory/editor.js:236
+msgid "Nothing linked yet."
+msgstr "Rien n’est encore relié."
+
+#: build/directory/editor.js:236
+msgid "Your changes to this list wait for review."
+msgstr "Vos modifications de cette liste sont en attente de relecture."
+
+#: build/directory/editor.js:236
+msgid "The linked entries could not be loaded. Reload the page to edit them."
+msgstr "Les fiches liées n’ont pas pu être chargées. Rechargez la page pour les modifier."
+
+#: build/directory/editor.js:236
+msgid "…or paste the address (it geocodes when you save)"
+msgstr "…ou collez l’adresse (elle est géocodée à l’enregistrement)"
+
+#: build/directory/editor.js:236
+msgid "No matches."
+msgstr "Aucun résultat."
+
+#: build/directory/editor.js:236
+msgid "Address lookup failed — try again."
+msgstr "La recherche d’adresse a échoué — réessayez."
+
+#: build/directory/editor.js:236
+msgid "Searching…"
+msgstr "Recherche…"
+
+#: build/directory/editor.js:236
+msgid "Start typing, e.g. 10 Downing Street…"
+msgstr "Commencez à saisir, p. ex. 10 Downing Street…"
+
+#: build/directory/editor.js:236
+msgid "Search for an address"
+msgstr "Rechercher une adresse"
+
+#: build/directory/editor.js:236
+msgid "Clear"
+msgstr "Effacer"
+
+#: build/directory/editor.js:236
+msgid "Change"
+msgstr "Modifier"
+
+#. translators: %d: star number, 1-5.
+#: build/directory/editor.js:236
+msgid "%d star"
+msgstr "%d étoile(s)"
+
+#: build/directory/editor.js:235
+msgid "Pick a colour"
+msgstr "Choisir une couleur"
+
+#: build/directory/editor.js:235
+msgid "Choose an image"
+msgstr "Choisir une image"
+
+#: build/directory/editor.js:235
+msgid "Replace image"
+msgstr "Remplacer l’image"
+
+#: build/directory/editor.js:235
+msgid "Choose images"
+msgstr "Choisir des images"
+
+#: build/directory/editor.js:235
+msgid "Edit gallery"
+msgstr "Modifier la galerie"
+
+#: build/directory/editor.js:235
+msgid "Move later"
+msgstr "Placer après"
+
+#: build/directory/editor.js:235
+msgid "Move earlier"
+msgstr "Placer avant"
+
+#: build/directory/editor.js:235
+msgid "Add row"
+msgstr "Ajouter une ligne"
+
+#: build/directory/editor.js:235 build/directory/editor.js:236
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Move down"
+msgstr "Descendre"
+
+#: build/directory/editor.js:235 build/directory/editor.js:236
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Move up"
+msgstr "Monter"
+
+#: build/directory/editor.js:235
+msgid "Add"
+msgstr "Ajouter"
+
+#: build/directory/editor.js:235
+msgid "Type a value, then Enter or Add"
+msgstr "Saisissez une valeur, puis Entrée ou Ajouter"
+
+#: build/directory/editor.js:235
+msgid "New value"
+msgstr "Nouvelle valeur"
+
+#: build/blocks/repeater/index.js:1
+msgid "Pick a group field in the block settings."
+msgstr "Choisissez un champ de groupe dans les réglages du bloc."
+
+#: build/blocks/repeater/index.js:1
+msgid "Leave empty to use the field label."
+msgstr "Laissez vide pour utiliser le libellé du champ."
+
+#: build/blocks/repeater/index.js:1
+msgid "Show sub-field labels"
+msgstr "Afficher les libellés des sous-champs"
+
+#: build/blocks/repeater/index.js:1
+msgid "Show header row"
+msgstr "Afficher la ligne d’entête"
+
+#: build/blocks/repeater/index.js:1
+msgid "Table"
+msgstr "Tableau"
+
+#: build/blocks/repeater/index.js:1
+msgid "Columns (leave empty for all)"
+msgstr "Colonnes (laisser vide pour toutes)"
+
+#: build/blocks/repeater/index.js:1
+msgid "— Select a group field —"
+msgstr "— Sélectionner un champ de groupe —"
+
+#: build/blocks/repeater/index.js:1
+msgid "No group fields defined. Add one under Flotille Manifest → Types & Fields."
+msgstr "Aucun champ de groupe défini. Ajoutez-en un dans Flotille Manifest → Types et champs."
+
+#: build/blocks/repeater/index.js:1
+msgid "Group field"
+msgstr "Champ de groupe"
+
+#: build/blocks/related/index.js:1
+msgid "Add this inside a directory entry to preview its links."
+msgstr "Ajoutez ce bloc dans une fiche du répertoire pour prévisualiser ses liens."
+
+#: build/blocks/related/index.js:1
+msgid "Show featured image"
+msgstr "Afficher l’image mise en avant"
+
+#: build/blocks/related/index.js:1
+msgid "Leave empty to use the relationship label."
+msgstr "Laissez vide pour utiliser le libellé de la relation."
+
+#: build/blocks/related/index.js:1 build/blocks/repeater/index.js:1
+msgid "Display"
+msgstr "Affichage"
+
+#: build/blocks/related/index.js:1
+msgid "The nearest entries come first; the furthest are left out."
+msgstr "Les fiches les plus proches viennent en premier ; les plus éloignées sont omises."
+
+#: build/blocks/related/index.js:1
+msgid "Maximum number of entries"
+msgstr "Nombre maximum de fiches"
+
+#: build/blocks/related/index.js:1
+msgid "3: and one step further"
+msgstr "3 : et un niveau de plus"
+
+#: build/blocks/related/index.js:1
+msgid "2: and the entries linked to those"
+msgstr "2 : et les fiches liées à celles-ci"
+
+#: build/blocks/related/index.js:1
+msgid "1: linked entries"
+msgstr "1 : fiches liées"
+
+#: build/blocks/related/index.js:1
+msgid "How far to follow a relationship that links a type to itself under one label. Other relationships always show linked entries only."
+msgstr "Jusqu’où suivre une relation qui relie un type à lui-même sous un même libellé. Les autres relations affichent toujours uniquement les fiches liées."
+
+#: build/blocks/related/index.js:1
+msgid "Steps"
+msgstr "Profondeur"
+
+#: build/blocks/related/index.js:1
+msgid "Reverse (from)"
+msgstr "Sens inverse (vers le départ)"
+
+#: build/blocks/related/index.js:1
+msgid "Forward (to)"
+msgstr "Sens direct (vers l’arrivée)"
+
+#: build/blocks/related/index.js:1
+msgid "Auto"
+msgstr "Auto"
+
+#: build/blocks/related/index.js:1
+msgid "Auto follows the relationship from whichever end this entry sits on."
+msgstr "Auto suit la relation depuis l’extrémité où se trouve cette fiche."
+
+#: build/blocks/related/index.js:1
+msgid "No relationships defined. Add one under Flotille Manifest → Types & Fields."
+msgstr "Aucune relation définie. Ajoutez-en une dans Flotille Manifest → Types et champs."
+
+#: build/blocks/related/index.js:1
+msgid "Relationship"
+msgstr "Relation"
+
+#: build/blocks/related/index.js:1
+msgid "All relationships for this entry"
+msgstr "Toutes les relations de cette fiche"
+
+#: build/blocks/pixel-wall/index.js:1
+msgid "Add a Pixel Wall Sponsor List block below to give the wall a List view."
+msgstr "Ajoutez ci-dessous un bloc Liste des sponsors Pixel Wall pour donner au mur un affichage Liste."
+
+#: build/blocks/pixel-wall/index.js:1
+msgid "Below: the wall’s List view. Visitors switch to it with the List tab."
+msgstr "Ci-dessous : l’affichage Liste du mur. Les internautes y accèdent avec l’onglet Liste."
+
+#: build/blocks/pixel-wall/index.js:1
+msgid "Sponsor logos, the drag-to-select grid and the request form render here on the front end. Configure the wall under Flotille Manifest → Settings (Pixel Wall tab)."
+msgstr "Les logos des sponsors, la grille de sélection par glisser-déposer et le formulaire de demande s’affichent ici sur l’interface publique. Configurez le mur dans Flotille Manifest → Réglages (onglet Pixel Wall)."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "No price paid set (nothing is shown)"
+msgstr "Aucun prix payé indiqué (rien n’est affiché)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Empty = the site’s date format."
+msgstr "Vide = le format de date du site."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Date format"
+msgstr "Format de date"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Separator"
+msgstr "Séparateur"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "When the list is grouped by category, the category is already the group title."
+msgstr "Quand la liste est groupée par catégorie, la catégorie sert déjà de titre au groupe."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Leave out the group’s own category"
+msgstr "Omettre la catégorie propre au groupe"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Category, Category"
+msgstr "Catégorie, Catégorie"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "No category (nothing is shown)"
+msgstr "Aucune catégorie (rien n’est affiché)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "No other category (nothing is shown)"
+msgstr "Aucune autre catégorie (rien n’est affiché)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Sponsor name"
+msgstr "Nom du sponsor"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Box height (px)"
+msgstr "Hauteur du cadre (px)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Box width (px)"
+msgstr "Largeur du cadre (px)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Title of the group without a category"
+msgstr "Titre du groupe sans catégorie"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Category name"
+msgstr "Nom de la catégorie"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Category name (shown only when the list is grouped by category)"
+msgstr "Nom de la catégorie (affiché seulement quand la liste est groupée par catégorie)"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "No live sponsor yet: the cards below show sample text. Published placements appear here."
+msgstr "Aucun sponsor en ligne pour l’instant : les cartes ci-dessous affichent un texte d’exemple. Les emplacements publiés apparaissent ici."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "One section per category, with the category name as its title. A sponsor in several categories appears in each; sponsors without a category come last. Everything inside this block repeats for each category; the editor shows the first one."
+msgstr "Une section par catégorie, avec le nom de la catégorie comme titre. Un sponsor présent dans plusieurs catégories apparaît dans chacune ; les sponsors sans catégorie viennent en dernier. Tout ce qui se trouve dans ce bloc se répète pour chaque catégorie ; l’éditeur affiche la première."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Group by category"
+msgstr "Grouper par catégorie"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+#: build/directory/types-fields.js:228
+msgid "Groups"
+msgstr "Groupes"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Link to the sponsor’s website"
+msgstr "Lien vers le site du sponsor"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Ascending = A to Z, oldest first, lowest price first. Sponsors without a value (no category, no price paid) always come last; equal values end in name order."
+msgstr "Croissant = de A à Z, du plus ancien au plus récent, du prix le plus bas au plus élevé. Les sponsors sans valeur (sans catégorie, sans prix payé) viennent toujours en dernier ; à valeur égale, l’ordre est celui des noms."
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Add a sort level"
+msgstr "Ajouter un niveau de tri"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Remove this sort level"
+msgstr "Retirer ce niveau de tri"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1 build/blocks/related/index.js:1
+msgid "Direction"
+msgstr "Sens"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Then by"
+msgstr "Puis par"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Price paid"
+msgstr "Prix payé"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Date added"
+msgstr "Date d’ajout"
+
+#: build/blocks/pixel-wall-sponsors/index.js:1
+#: build/directory/types-fields.js:232
+msgid "Name"
+msgstr "Nom"
+
+#: build/blocks/my-listings/index.js:1
+msgid "Shown to a signed-in member: the listings they own, plus pending claims."
+msgstr "Affiché pour un membre connecté : les fiches qu’il ou elle possède, ainsi que les revendications en attente."
+
+#: build/blocks/my-listings/index.js:1
+msgid "publish"
+msgstr "publiée"
+
+#: build/blocks/my-listings/index.js:1
+msgid "Example listing"
+msgstr "Fiche d’exemple"
+
+#: build/blocks/my-listings/index.js:1
+msgid "Text when there are none"
+msgstr "Texte quand il n’y en a aucune"
+
+#: build/blocks/my-listings/index.js:1
+msgid "Show claims awaiting review"
+msgstr "Afficher les revendications en attente de relecture"
+
+#: build/blocks/my-listings/index.js:1 build/blocks/related/index.js:1
+#: build/blocks/repeater/index.js:1
+msgid "Heading level"
+msgstr "Niveau de titre"
+
+#: build/blocks/my-listings/index.js:1
+msgid "My listings"
+msgstr "Mes fiches"
+
+#: build/blocks/map/index.js:1
+msgid "Add this inside a directory entry with an address to see the map."
+msgstr "Ajoutez ce bloc dans une fiche du répertoire ayant une adresse pour voir la carte."
+
+#: build/blocks/map/index.js:1
+msgid "“View larger map” link"
+msgstr "Lien « Voir une carte plus grande »"
+
+#: build/blocks/map/index.js:1
+msgid "Zoom"
+msgstr "Zoom"
+
+#: build/blocks/map/index.js:1
+msgid "Leave empty to use the type’s first address field."
+msgstr "Laissez vide pour utiliser le premier champ d’adresse du type."
+
+#: build/blocks/map/index.js:1
+msgid "Address field key"
+msgstr "Clé du champ d’adresse"
+
+#: build/blocks/list/index.js:1
+msgid "A field key shown on each card instead — e.g. \"bio\" for people, \"tagline\" for companies. Looked up per entry’s own type; falls back to the excerpt above when empty here or missing on that type."
+msgstr "Une clé de champ affichée sur chaque vignette à la place — p. ex. « bio » pour les personnes, « tagline » pour les entreprises. Recherchée selon le type de chaque fiche ; à défaut (vide ici ou absente de ce type), l’extrait ci-dessus est utilisé."
+
+#: build/blocks/list/index.js:1
+msgid "Description field"
+msgstr "Champ de description"
+
+#: build/blocks/list/index.js:1
+msgid "Type badge"
+msgstr "Badge du type"
+
+#: build/blocks/list/index.js:1 build/blocks/repeater/index.js:1
+msgid "Layout"
+msgstr "Mise en page"
+
+#: build/blocks/list/index.js:1 build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Descending"
+msgstr "Décroissant"
+
+#: build/blocks/list/index.js:1 build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Ascending"
+msgstr "Croissant"
+
+#: build/blocks/list/index.js:1
+msgid "Menu order"
+msgstr "Ordre du menu"
+
+#: build/blocks/list/index.js:1
+msgid "Date"
+msgstr "Date"
+
+#: build/blocks/list/index.js:1 build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Order by"
+msgstr "Trier par"
+
+#: build/blocks/list-map/index.js:1 build/blocks/map/index.js:1
+msgid "Height (px)"
+msgstr "Hauteur (px)"
+
+#: build/blocks/list-map/index.js:1
+msgid "Only entries with a geocoded address show a pin."
+msgstr "Seules les fiches ayant une adresse géocodée affichent un marqueur."
+
+#: build/blocks/list-map/index.js:1 build/blocks/list/index.js:1
+msgid "Max entries"
+msgstr "Nombre maximum de fiches"
+
+#: build/blocks/list-map/index.js:1 build/blocks/list/index.js:1
+msgid "Scope to one sub-directory. Overrides the type list below."
+msgstr "Limiter à un sous-répertoire. Remplace la liste des types ci-dessous."
+
+#: build/blocks/join/index.js:1
+msgid "Visitors see \"Sign in\" and \"Register\"; signed-in people ask to join; members get links to add their entry and to their entries."
+msgstr "Les internautes voient « Connectez-vous » et « inscrivez-vous » ; les personnes connectées demandent à rejoindre le répertoire ; les membres reçoivent des liens pour ajouter leur fiche et vers leurs fiches."
+
+#: build/blocks/join/index.js:1
+msgid "Join block"
+msgstr "Bloc d’adhésion"
+
+#: build/blocks/filters/index.js:1
+msgid "Filters a paired Query Loop (the \"Directory entries\" variation) whose post-template items are wrapped in a \"Directory entry card\" block — filtering needs that wrapper to work. The Query Loop also needs \"Enhanced pagination\" turned on (its own Advanced settings) for a filter change to actually re-run the query — the \"Directory entries\" variation enables this by default, but a hand-built Query Loop needs it switched on manually."
+msgstr "Filtre une boucle de requête associée (la variation « Fiches du répertoire ») dont les éléments du modèle de publication sont enveloppés dans un bloc « Vignette de fiche du répertoire » — le filtrage a besoin de ce conteneur pour fonctionner. La boucle de requête doit aussi avoir la « Pagination améliorée » activée (dans ses propres réglages avancés) pour qu’un changement de filtre relance vraiment la requête — la variation « Fiches du répertoire » l’active par défaut, mais une boucle de requête construite à la main doit l’activer manuellement."
+
+#: build/blocks/filters/index.js:1 build/blocks/list/index.js:1
+msgid "Field facets"
+msgstr "Facettes de champs"
+
+#: build/blocks/filters/index.js:1 build/blocks/list/index.js:1
+msgid "Type chips"
+msgstr "Pastilles de type"
+
+#: build/blocks/filters/index.js:1 build/blocks/list/index.js:1
+msgid "Search box"
+msgstr "Champ de recherche"
+
+#: build/blocks/filters/index.js:1 build/blocks/list/index.js:1
+msgid "Controls"
+msgstr "Contrôles"
+
+#: build/blocks/filters/index.js:1
+msgid "Match this to the paired Query block’s own taxonomy filter."
+msgstr "Faites correspondre ce réglage au filtre de taxonomie du bloc Boucle de requête associé."
+
+#: build/blocks/filters/index.js:1 build/blocks/list-map/index.js:1
+#: build/blocks/list/index.js:1
+msgid "Types (empty = all)"
+msgstr "Types (vide = tous)"
+
+#: build/blocks/filters/index.js:1 build/blocks/list-map/index.js:1
+#: build/blocks/list/index.js:1
+msgid "— Any / use types —"
+msgstr "— Tous / utiliser les types —"
+
+#: build/blocks/filters/index.js:1
+msgid "Scope to one sub-directory. Overrides the type list below. Match this to the paired Query block."
+msgstr "Limiter à un sous-répertoire. Remplace la liste des types ci-dessous. Faites correspondre ce réglage au bloc Boucle de requête associé."
+
+#: build/blocks/filters/index.js:1 build/blocks/list-map/index.js:1
+#: build/blocks/list/index.js:1 build/directory/types-fields.js:227
+#: build/directory/types-fields.js:229
+msgid "Group"
+msgstr "Groupe"
+
+#: build/blocks/filters/index.js:1 build/blocks/list-map/index.js:1
+#: build/blocks/list/index.js:1
+msgid "Query"
+msgstr "Requête"
+
+#: build/blocks/fields/index.js:1
+msgid "Add this inside a directory entry to see its fields."
+msgstr "Ajoutez ce bloc dans une fiche du répertoire pour voir ses champs."
+
+#: build/blocks/fields/index.js:1 build/blocks/list/index.js:1
+#: build/blocks/related/index.js:1
+msgid "Columns"
+msgstr "Colonnes"
+
+#: build/blocks/fields/index.js:1
+msgid "Hide empty fields"
+msgstr "Masquer les champs vides"
+
+#: build/blocks/fields/index.js:1
+msgid "Hide these keys"
+msgstr "Masquer ces clés"
+
+#: build/blocks/fields/index.js:1
+msgid "Only these keys"
+msgstr "Uniquement ces clés"
+
+#: build/blocks/fields/index.js:1 build/directory/types-fields.js:227
+#: build/directory/types-fields.js:229
+msgid "Fields"
+msgstr "Champs"
+
+#: build/blocks/entry-card/index.js:1
+msgid "Place this inside a Query Loop's post template (the \"Directory entries\" variation) — outside one it has no entry to show."
+msgstr "Placez ce bloc dans le modèle de publication d’une boucle de requête (la variation « Fiches du répertoire ») — en dehors, il n’a aucune fiche à afficher."
+
+#: build/blocks/claim/index.js:1
+msgid "Shown to signed-in visitors on claimable entries only."
+msgstr "Affiché uniquement aux personnes connectées, sur les fiches pouvant être revendiquées."
+
+#: build/blocks/claim/index.js:1 build/blocks/join/index.js:1
+msgid "Button label"
+msgstr "Libellé du bouton"
+
+#: build/blocks/claim/index.js:1 build/blocks/join/index.js:1
+#: build/blocks/my-listings/index.js:1 build/blocks/related/index.js:1
+#: build/blocks/repeater/index.js:1
+msgid "Heading"
+msgstr "Titre"
+
+#: build/blocks/claim/index.js:1
+msgid "Claim block"
+msgstr "Bloc de revendication"
+
+#: build/admin/settings.js:247
+msgid "The Pixel Wall needs the Directory: members choose areas through their own directory entry. Switch the Directory on in the General tab."
+msgstr "Le Pixel Wall a besoin du Répertoire : les membres choisissent leurs zones depuis leur propre fiche du répertoire. Activez le Répertoire dans l’onglet Général."
+
+#: build/admin/settings.js:247
+msgid "General"
+msgstr "Général"
+
+#: build/admin/settings.js:247
+msgid "When the plugin is deleted, also delete this site’s data (both parts, even one switched off). Pictures stay in the Media Library. Off: everything stays in the database."
+msgstr "Lorsque l’extension est supprimée, supprimer aussi les données de ce site (les deux parties, même si l’une est désactivée). Les images restent dans la médiathèque. Désactivé : tout reste dans la base de données."
+
+#: build/admin/settings.js:247
+msgid "When the plugin is deleted, also delete this site’s data (both parts, even one switched off). The network’s setting can also delete it. Pictures stay in the Media Library."
+msgstr "Lorsque l’extension est supprimée, supprimer aussi les données de ce site (les deux parties, même si l’une est désactivée). Le réglage du réseau peut aussi les supprimer. Les images restent dans la médiathèque."
+
+#: build/admin/settings.js:247
+msgid "A sponsor wall: visitors request an area for their logo, you place it after review."
+msgstr "Un mur des sponsors : les internautes demandent une zone pour leur logo, vous le placez après relecture."
+
+#: build/admin/settings.js:247
+msgid "Entry types with their own fields, links between entries, directory pages, filters and maps, member claims."
+msgstr "Des types de fiches avec leurs propres champs, des liens entre fiches, des pages de répertoire, des filtres et des cartes, des revendications par les membres."
+
+#: build/admin/settings.js:247
+msgid "When the plugin is deleted, also delete its data on every site: directory entries, types and fields, links, claims, wall placements and requests, categories and settings. Pictures stay in the Media Library. Off: each site decides."
+msgstr "Lorsque l’extension est supprimée, supprimer aussi ses données sur chaque site : fiches du répertoire, types et champs, liens, revendications, emplacements et demandes du mur, catégories et réglages. Les images restent dans la médiathèque. Désactivé : chaque site décide."
+
+#: build/admin/settings.js:247
+msgid "Delete data on uninstall"
+msgstr "Supprimer les données à la désinstallation"
+
+#: build/admin/settings.js:247
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: build/admin/settings.js:247
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#: build/admin/settings.js:247
+msgid "None"
+msgstr "Aucune"
+
+#: build/admin/settings.js:247
+msgid "Shown to visitors who cannot choose an area yet: the page with the Join the directory block. None: the sign-in page."
+msgstr "Affichée aux internautes qui ne peuvent pas encore choisir de zone : la page contenant le bloc Rejoindre le répertoire. Aucune : la page de connexion."
+
+#: build/admin/settings.js:247
+msgid "Page to join the directory"
+msgstr "Page pour rejoindre le répertoire"
+
+#: build/admin/settings.js:247
+msgid "Logo links to"
+msgstr "Le logo renvoie vers"
+
+#: build/admin/settings.js:247
+msgid "Taken from the sponsor’s directory entry: its featured image, or one of its picture fields."
+msgstr "Pris dans la fiche du répertoire du sponsor : son image mise en avant, ou l’un de ses champs d’image."
+
+#: build/admin/settings.js:247
+msgid "Reserved area colour"
+msgstr "Couleur des zones réservées"
+
+#: build/admin/settings.js:247
+msgid "Grid line colour"
+msgstr "Couleur des lignes de la grille"
+
+#: build/admin/settings.js:247
+msgid "rel attribute of sponsor links"
+msgstr "Attribut rel des liens des sponsors"
+
+#: build/admin/settings.js:247
+msgid "Label on areas not started yet"
+msgstr "Libellé des zones pas encore commencées"
+
+#: build/admin/settings.js:247
+msgid "Label on reserved areas"
+msgstr "Libellé des zones réservées"
+
+#: build/admin/settings.js:247
+msgid "Keep the area reserved"
+msgstr "Garder la zone réservée"
+
+#: build/admin/settings.js:247
+msgid "Free the area"
+msgstr "Libérer la zone"
+
+#: build/admin/settings.js:247
+msgid "When a placement passes its end date"
+msgstr "Quand un emplacement dépasse sa date de fin"
+
+#: build/admin/settings.js:247
+msgid "The price cannot be negative."
+msgstr "Le prix ne peut pas être négatif."
+
+#: build/admin/settings.js:247
+msgid "0: free. Without FluentCart, payments are arranged with the member and marked paid on the request."
+msgstr "0 : gratuit. Sans FluentCart, les paiements sont convenus avec le membre et marqués comme payés sur la demande."
+
+#: build/admin/settings.js:247
+msgid "In the store currency (FluentCart). 0: free. An entry that is already a paid sponsor pays this minus the sponsor price (Directory tab); a paid area also makes the entry a sponsor for the period."
+msgstr "Dans la devise de la boutique (FluentCart). 0 : gratuit. Une fiche qui est déjà un sponsor payant paie ce prix moins le prix du statut de sponsor (onglet Répertoire) ; une zone payée fait aussi de la fiche un sponsor pour la période."
+
+#: build/admin/settings.js:247
+msgid "Price per pixel"
+msgstr "Prix par pixel"
+
+#. translators: %s: store currency sign.
+#: build/admin/settings.js:247
+msgid "Price per pixel (%s)"
+msgstr "Prix par pixel (%s)"
+
+#: build/admin/settings.js:246
+msgid "Smallest height (px)"
+msgstr "Hauteur minimale (px)"
+
+#: build/admin/settings.js:246
+msgid "Smallest width (px)"
+msgstr "Largeur minimale (px)"
+
+#: build/admin/settings.js:246
+msgid "Spacing around each placement (px)"
+msgstr "Espacement autour de chaque emplacement (px)"
+
+#: build/admin/settings.js:246
+msgid "Grid step (px)"
+msgstr "Pas de la grille (px)"
+
+#: build/admin/settings.js:246
+msgid "Canvas height (px)"
+msgstr "Hauteur du mur (px)"
+
+#. translators: %d: widest canvas, in pixels.
+#: build/admin/settings.js:246
+msgid "Up to %d px, so that one pixel of the wall stays one pixel on a computer screen. Need more room? Make the wall taller instead."
+msgstr "Jusqu’à %d px, pour qu’un pixel du mur reste un pixel sur un écran d’ordinateur. Besoin de plus de place ? Rendez plutôt le mur plus haut."
+
+#: build/admin/settings.js:245
+msgid "Canvas width (px)"
+msgstr "Largeur du mur (px)"
+
+#: build/admin/settings.js:245
+msgid "Empty: the default text, which follows the site language."
+msgstr "Vide : le texte par défaut, qui suit la langue du site."
+
+#: build/admin/settings.js:245
+msgid "Enter a six-digit hex code."
+msgstr "Saisissez un code hexadécimal à six chiffres."
+
+#: build/admin/settings.js:245
+msgid "A six-digit hex code, for example #e6e6e6."
+msgstr "Un code hexadécimal à six chiffres, par exemple #e6e6e6."
+
+#. translators: 1: smallest value, 2: largest value.
+#: build/admin/settings.js:245
+msgid "From %1$d to %2$d."
+msgstr "De %1$d à %2$d."
+
+#. translators: 1: relationship edges restored, 2: edges that could not be
+#. resolved.
+#: build/admin/settings.js:244
+msgid "Relationships: %1$d edge(s) linked, %2$d unresolved."
+msgstr "Relations : %1$d lien(s) établi(s), %2$d non résolu(s)."
+
+#. translators: 1: entries created, 2: entries updated, 3: entries skipped.
+#: build/admin/settings.js:241
+msgid "Entries: %1$d created, %2$d updated, %3$d skipped."
+msgstr "Fiches : %1$d créée(s), %2$d mise(s) à jour, %3$d passée(s)."
+
+#. translators: 1: number of types added, 2: number of groups added, 3: number
+#. of relationship types added.
+#: build/admin/settings.js:238
+msgid "Schema: %1$d type(s), %2$d group(s), %3$d relationship type(s) added."
+msgstr "Schéma : %1$d type(s), %2$d groupe(s), %3$d type(s) de relation ajouté(s)."
+
+#: build/admin/settings.js:235
+msgid "Import complete."
+msgstr "Importation terminée."
+
+#: build/admin/settings.js:235
+msgid "Import bundle"
+msgstr "Importer le lot"
+
+#: build/admin/settings.js:235
+msgid "Import failed."
+msgstr "L’importation a échoué."
+
+#: build/admin/settings.js:235
+msgid "That file is not valid JSON."
+msgstr "Ce fichier n’est pas un JSON valide."
+
+#: build/admin/settings.js:235
+msgid "Choose a bundle file first."
+msgstr "Choisissez d’abord un fichier de lot."
+
+#: build/admin/settings.js:235
+msgid "Also import settings from the bundle"
+msgstr "Importer aussi les réglages du lot"
+
+#: build/admin/settings.js:235
+msgid "Skip (keep as-is)"
+msgstr "Passer (garder telles quelles)"
+
+#: build/admin/settings.js:235
+msgid "Update in place"
+msgstr "Mettre à jour sur place"
+
+#: build/admin/settings.js:235
+msgid "Existing entries"
+msgstr "Fiches existantes"
+
+#: build/admin/settings.js:235
+msgid "Replace — overwrite the whole schema"
+msgstr "Remplacer — écraser tout le schéma"
+
+#: build/admin/settings.js:235
+msgid "Merge — add missing types/fields/relations"
+msgstr "Fusionner — ajouter les types, champs et relations manquants"
+
+#: build/admin/settings.js:235
+msgid "Schema"
+msgstr "Schéma"
+
+#: build/admin/settings.js:235
+msgid "Applies a bundle exported from this or another site. Entries are matched by slug."
+msgstr "Applique un lot exporté depuis ce site ou un autre. Les fiches sont associées par leur slug."
+
+#: build/admin/settings.js:235
+msgid "Import"
+msgstr "Importation"
+
+#: build/admin/settings.js:235
+msgid "Download bundle"
+msgstr "Télécharger le lot"
+
+#: build/admin/settings.js:235
+msgid "Export failed."
+msgstr "L’exportation a échoué."
+
+#: build/admin/settings.js:235
+msgid "Include settings"
+msgstr "Inclure les réglages"
+
+#: build/admin/settings.js:235
+msgid "Scope"
+msgstr "Portée"
+
+#: build/admin/settings.js:235
+msgid "Downloads the type definitions, field sets, entries, tags and relationships as one JSON file."
+msgstr "Télécharge les définitions de types, les champs, les fiches, les étiquettes et les relations dans un seul fichier JSON."
+
+#: build/admin/settings.js:235
+msgid "Export"
+msgstr "Exportation"
+
+#: build/admin/settings.js:235
+msgid "Import / Export"
+msgstr "Importation / exportation"
+
+#: build/admin/settings.js:235
+msgid "Whole directory (all groups)"
+msgstr "Tout le répertoire (tous les groupes)"
+
+#: build/admin/settings.js:235
+msgid "Comma-separated. Leave blank to notify everyone who can review claims."
+msgstr "Séparées par des virgules. Laissez vide pour notifier toutes les personnes pouvant relire les revendications."
+
+#: build/admin/settings.js:235
+msgid "Reviewer address(es)"
+msgstr "Adresse(s) de relecture"
+
+#: build/admin/settings.js:235
+msgid "Email reviewers when a new claim comes in"
+msgstr "Envoyer un e-mail aux personnes chargées de la relecture à chaque nouvelle revendication"
+
+#: build/admin/settings.js:235
+msgid "Email the member when their claim is approved or rejected"
+msgstr "Envoyer un e-mail au membre quand sa revendication est approuvée ou rejetée"
+
+#: build/admin/settings.js:235
+msgid "Notification emails"
+msgstr "E-mails de notification"
+
+#: build/admin/settings.js:235
+msgid "Featured tags — an approved claim by someone with one of these makes the entry featured"
+msgstr "Étiquettes de mise en avant — une revendication approuvée, faite par une personne ayant l’une de ces étiquettes, met la fiche en avant"
+
+#: build/admin/settings.js:235
+msgid "A reviewer approving a claim sees a checkbox per tag above, checked by default, to add it to the new owner’s FluentCRM contact — nothing is applied automatically."
+msgstr "La personne qui approuve une revendication voit une case à cocher par étiquette ci-dessus, cochée par défaut, pour l’ajouter au contact FluentCRM de la nouvelle personne propriétaire — rien n’est appliqué automatiquement."
+
+#: build/admin/settings.js:235
+msgid "Tag(s) a contact needs to edit. If empty, any owner can edit their entry"
+msgstr "Étiquette(s) qu’un contact doit avoir pour modifier. Si vide, toute personne propriétaire peut modifier sa fiche"
+
+#: build/admin/settings.js:235
+msgid "Tag(s) a contact needs to claim. If empty, any user can claim an entry"
+msgstr "Étiquette(s) qu’un contact doit avoir pour revendiquer. Si vide, n’importe quel compte peut revendiquer une fiche"
+
+#: build/admin/settings.js:235
+msgid "No FluentCRM tags found. Create tags in FluentCRM to gate claiming/editing."
+msgstr "Aucune étiquette FluentCRM trouvée. Créez des étiquettes dans FluentCRM pour conditionner la revendication et la modification."
+
+#: build/admin/settings.js:235
+msgid "Gate claiming and editing by FluentCRM tag. Off: any signed-in member may claim or edit."
+msgstr "Conditionner la revendication et la modification à une étiquette FluentCRM. Désactivé : tout membre connecté peut revendiquer ou modifier."
+
+#: build/admin/settings.js:235
+msgid "Integration with FluentCRM"
+msgstr "Intégration avec FluentCRM"
+
+#: build/admin/settings.js:235
+msgid "FluentCRM is not active — tag rules below are ignored, and any signed-in member may claim or edit."
+msgstr "FluentCRM n’est pas actif — les règles d’étiquettes ci-dessous sont ignorées, et tout membre connecté peut revendiquer ou modifier."
+
+#: build/admin/settings.js:235
+msgid "Automatic approval needs the FluentCRM integration and at least one tag a contact needs to claim. Without one, any signed-in account (on a network, any account of the network) would become a member without review."
+msgstr "L’approbation automatique nécessite l’intégration FluentCRM et au moins une étiquette qu’un contact doit avoir pour revendiquer. Sans cela, tout compte connecté (sur un réseau, tout compte du réseau) deviendrait membre sans relecture."
+
+#: build/admin/settings.js:235
+msgid "Approval"
+msgstr "Approbation"
+
+#: build/admin/settings.js:235
+msgid "Master switch. Each type still needs “Members can claim” ticked under Types & Fields."
+msgstr "Interrupteur général. Chaque type doit aussi avoir « Les membres peuvent revendiquer » coché dans Types et champs."
+
+#: build/admin/settings.js:235
+msgid "Let members claim & manage listings"
+msgstr "Permettre aux membres de revendiquer et gérer des fiches"
+
+#: build/admin/settings.js:235
+msgid "Their author archive"
+msgstr "Sa page d’archive d’auteur ou d’autrice"
+
+#: build/admin/settings.js:235
+msgid "Nothing — plain text"
+msgstr "Rien — texte simple"
+
+#: build/admin/settings.js:235
+msgid "Link the name to"
+msgstr "Lier le nom à"
+
+#: build/admin/settings.js:235
+msgid "Also show it for listings not yet claimed by a member (still authored by the directory owner)"
+msgstr "L’afficher aussi pour les fiches pas encore revendiquées par un membre (dont l’auteur est toujours le compte propriétaire du répertoire)"
+
+#: build/admin/settings.js:235
+msgid "Show \"This entry is managed by…\" on a listing"
+msgstr "Afficher « Cette fiche est gérée par… » sur une fiche"
+
+#: build/admin/settings.js:235
+msgid "Ownership & claims"
+msgstr "Propriété et revendications"
+
+#: build/admin/settings.js:235
+msgid "Automatic when the account is entitled"
+msgstr "Automatique quand le compte y a droit"
+
+#: build/admin/settings.js:235
+msgid "Manual — every claim waits for review"
+msgstr "Manuelle — chaque revendication attend une relecture"
+
+#: build/admin/settings.js:235
+msgid "Entries still authored by this account count as unclaimed — normally whichever account entered/imported the directory data."
+msgstr "Les fiches dont ce compte est encore l’auteur comptent comme non revendiquées — normalement le compte qui a saisi ou importé les données du répertoire."
+
+#: build/admin/settings.js:235
+msgid "Directory owner (main user)"
+msgstr "Propriétaire du répertoire (compte principal)"
+
+#: build/admin/settings.js:235
+msgid "After an approval. An approval not paid in time expires and its wall area is freed."
+msgstr "Après une approbation. Une approbation non payée à temps expire et sa zone du mur est libérée."
+
+#: build/admin/settings.js:235
+msgid "Days to pay"
+msgstr "Délai de paiement, en jours"
+
+#: build/admin/settings.js:235
+msgid "How long a paid sponsorship or wall area lasts. Then the logo comes off and the entry is no longer featured, unless the member pays again."
+msgstr "Durée d’un statut de sponsor ou d’une zone du mur payés. Ensuite, le logo est retiré et la fiche n’est plus mise en avant, sauf si le membre paie de nouveau."
+
+#: build/admin/settings.js:235
+msgid "Period, in months"
+msgstr "Période, en mois"
+
+#: build/admin/settings.js:235
+msgid "In the store currency. 0: free once approved. Also taken off the price of a wall area for an entry that is already a paid sponsor."
+msgstr "Dans la devise de la boutique. 0 : gratuit une fois approuvé. Également déduit du prix d’une zone du mur pour une fiche qui est déjà un sponsor payant."
+
+#: build/admin/settings.js:235
+msgid "Sponsor price"
+msgstr "Prix du statut de sponsor"
+
+#: build/admin/settings.js:235
+msgid "Members ask for the sponsor status on one of their entries (My listings block); you approve on Claims & edits; they pay through FluentCart when it is active, or you mark the payment as arranged. A sponsor is featured for the period. A paid Pixel Wall area includes it."
+msgstr "Les membres demandent le statut de sponsor pour l’une de leurs fiches (bloc Mes fiches du répertoire) ; vous approuvez dans Revendications et modifications ; ils paient par FluentCart lorsqu’il est actif, ou vous marquez le paiement comme convenu. Un sponsor est mis en avant pendant la période. Une zone payée du Pixel Wall inclut ce statut."
+
+#: build/admin/settings.js:235
+msgid "Sponsors and payments"
+msgstr "Sponsors et paiements"
+
+#: build/admin/settings.js:235 build/directory/types-fields.js:228
+msgid "Save now"
+msgstr "Enregistrer maintenant"
+
+#: build/admin/settings.js:235
+msgid "Optional. Plain-text credit shown on the maps, required by most tile servers. Leave empty for the built-in OpenStreetMap / CARTO credit."
+msgstr "Facultatif. Mention en texte brut affichée sur les cartes, exigée par la plupart des serveurs de tuiles. Laissez vide pour la mention OpenStreetMap / CARTO intégrée."
+
+#: build/admin/settings.js:235
+msgid "Custom attribution"
+msgstr "Attribution personnalisée"
+
+#: build/admin/settings.js:235
+msgid "Optional. Tile URL template (https://…/{z}/{x}/{y}.png) of a self-hosted or third-party tile server, used instead of CARTO. Leave empty for the built-in CARTO tiles."
+msgstr "Facultatif. Modèle d’URL de tuiles (https://…/{z}/{x}/{y}.png) d’un serveur de tuiles auto-hébergé ou tiers, utilisé à la place de CARTO. Laissez vide pour les tuiles CARTO intégrées."
+
+#: build/admin/settings.js:235
+msgid "Custom tile layer URL"
+msgstr "URL de couche de tuiles personnalisée"
+
+#: build/admin/settings.js:235
+msgid "Request a free key"
+msgstr "Demander une clé gratuite"
+
+#: build/admin/settings.js:235
+msgid "Needed for the built-in map tiles: without a key, the interactive maps are replaced by the plain OpenStreetMap map (never a watermarked one). Free up to 5 million tiles a month. Ignored when a custom tile layer URL is set below."
+msgstr "Nécessaire pour les tuiles de carte intégrées : sans clé, les cartes interactives sont remplacées par la carte simple d’OpenStreetMap (jamais par une carte filigranée). Gratuit jusqu’à 5 millions de tuiles par mois. Ignorée lorsqu’une URL de couche de tuiles personnalisée est définie ci-dessous."
+
+#: build/admin/settings.js:235
+msgid "CARTO API key"
+msgstr "Clé de l’API CARTO"
+
+#: build/admin/settings.js:235
+msgid "Load at once"
+msgstr "Charger immédiatement"
+
+#: build/admin/settings.js:235
+msgid "Load after a click"
+msgstr "Charger après un clic"
+
+#: build/admin/settings.js:235
+msgid "After a click: visitors first see where the map comes from and a \"Show the map\" button; nothing is loaded from the map service before. At once: the map loads with the page, so every visitor connects to the map service."
+msgstr "Après un clic : les internautes voient d’abord d’où vient la carte et un bouton « Afficher la carte » ; rien n’est chargé depuis le service de cartes avant ce clic. Immédiatement : la carte se charge avec la page, donc chaque internaute se connecte au service de cartes."
+
+#: build/admin/settings.js:235
+msgid "Maps"
+msgstr "Cartes"
+
+#: build/admin/settings.js:235
+msgid "Leave empty for the public photon.komoot.io service. Set a self-hosted Photon URL for heavy use."
+msgstr "Laissez vide pour utiliser le service public photon.komoot.io. Définissez l’URL d’un Photon auto-hébergé en cas d’usage intensif."
+
+#: build/admin/settings.js:235
+msgid "Photon endpoint URL"
+msgstr "URL du point de terminaison Photon"
+
+#: build/admin/settings.js:235
+msgid "Geocoding"
+msgstr "Géocodage"
+
+#: build/admin/settings.js:235
+msgid "Save failed"
+msgstr "L’enregistrement a échoué"
+
+#: build/admin/settings.js:235 build/directory/types-fields.js:228
+msgid "Saving shortly…"
+msgstr "Enregistrement imminent…"
+
+#: build/admin/settings.js:235 build/directory/types-fields.js:228
+msgid "All changes saved"
+msgstr "Toutes les modifications sont enregistrées"
+
+#: build/admin/settings.js:235 build/directory/types-fields.js:228
+msgid "Saving…"
+msgstr "Enregistrement…"
+
+#: build/admin/settings.js:235 build/directory/editor.js:236
+#: build/directory/types-fields.js:227
+msgid "Save failed."
+msgstr "L’enregistrement a échoué."
+
+#. translators: %d: Number of fields that need attention
+#: build/admin/settings.js:235
+msgid "Could not load settings."
+msgstr "Impossible de charger les réglages."
+
+#: includes/wall/class-sponsor-list.php:512
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Other sponsors"
+msgstr "Autres sponsors"
+
+#: includes/wall/class-sponsor-list.php:482
+msgid "Sponsors"
+msgstr "Sponsors"
+
+#: includes/wall/class-settings.php:69
+msgid "Coming soon"
+msgstr "Bientôt"
+
+#. translators: %s: directory entry title.
+#: includes/wall/class-requests.php:526
+msgid "Pixel Wall area: %s"
+msgstr "Zone du Pixel Wall : %s"
+
+#: includes/wall/class-requests.php:325
+msgid "Could not create the placement."
+msgstr "Impossible de créer l’emplacement."
+
+#: includes/wall/class-requests.php:312
+msgid "That area is now outside the wall or overlaps another placement or reservation (spacing included): release the request."
+msgstr "Cette zone est désormais en dehors du mur ou chevauche un autre emplacement ou une réservation (marge comprise) : libérez la demande."
+
+#: includes/wall/class-requests.php:307
+msgid "The directory entry of this request no longer exists: release it."
+msgstr "La fiche du répertoire de cette demande n’existe plus : libérez la demande."
+
+#: includes/wall/class-requests.php:302
+msgid "That request is not waiting for review."
+msgstr "Cette demande n’est pas en attente de relecture."
+
+#. translators: 1: directory entry title, 2: x, 3: y, 4: width, 5: height.
+#: includes/wall/class-requests.php:186
+msgid "%1$s: %2$d, %3$d (%4$d×%5$d)"
+msgstr "%1$s : %2$d, %3$d (%4$d×%5$d)"
+
+#: includes/wall/class-requests.php:176
+msgid "That area overlaps a taken spot or its spacing: choose another one."
+msgstr "Cette zone chevauche une place prise ou sa marge : choisissez-en une autre."
+
+#: includes/wall/class-requests.php:173
+msgid "This entry already has a wall request in progress: wait for its review, or ask the site to release it."
+msgstr "Cette fiche a déjà une demande de zone en cours : attendez sa relecture, ou demandez au site de la libérer."
+
+#: includes/wall/class-requests.php:170
+msgid "That area is outside the wall or smaller than the smallest size."
+msgstr "Cette zone est en dehors du mur ou plus petite que la taille minimale."
+
+#: includes/wall/class-requests.php:157
+msgid "Choose one of your own published entries."
+msgstr "Choisissez l’une de vos propres fiches publiées."
+
+#: includes/wall/class-requests.php:85
+msgid "You need a published directory entry of your own to choose an area."
+msgstr "Vous devez avoir votre propre fiche publiée dans le répertoire pour choisir une zone."
+
+#. translators: 1: x, 2: y, 3: width, 4: height (pixels).
+#: includes/wall/class-privacy.php:205
+msgid "Erased request: %1$d, %2$d (%3$d×%4$d)"
+msgstr "Demande effacée : %1$d, %2$d (%3$d×%4$d)"
+
+#: includes/wall/class-privacy.php:127
+msgid "Sent on"
+msgstr "Envoyée le"
+
+#: includes/wall/class-privacy.php:61 includes/wall/class-privacy.php:75
+#: includes/wall/class-privacy.php:166
+msgid "Pixel Wall requests"
+msgstr "Demandes Pixel Wall"
+
+#: includes/wall/class-privacy.php:50
+msgid "Flotille Manifest: Pixel Wall"
+msgstr "Flotille Manifest : Pixel Wall"
+
+#: includes/wall/class-privacy.php:49
+msgid "Payments go through our shop (FluentCart), which keeps its own order records, or are arranged with us directly. The wall sets no cookie; it remembers the view you chose (whole wall, actual size or list) in your own browser only."
+msgstr "Les paiements passent par notre boutique (FluentCart), qui conserve ses propres enregistrements de commandes, ou sont convenus directement avec nous. Le mur ne dépose aucun cookie ; il mémorise l’affichage que vous avez choisi (mur entier, taille réelle ou liste) uniquement dans votre propre navigateur."
+
+#: includes/wall/class-privacy.php:48
+msgid "Members who choose an area on our sponsor wall send a request linked to their account and to their directory entry: we keep the area, the entry, who asked, the date, the amount due and, once paid, the order number of the payment. We use them to review the request, to show the logo of the entry on the wall for the period paid, and for our records."
+msgstr "Les membres qui choisissent une zone sur notre mur des sponsors envoient une demande liée à leur compte et à leur fiche du répertoire : nous conservons la zone, la fiche, la personne qui a fait la demande, la date, le montant dû et, une fois le paiement effectué, le numéro de commande du paiement. Nous les utilisons pour relire la demande, pour afficher le logo de la fiche sur le mur pendant la période payée, et pour nos archives."
+
+#: includes/wall/class-post-types.php:1088
+msgid "Overlaps"
+msgstr "Chevauchement"
+
+#: includes/wall/class-post-types.php:1075
+msgid "Quoted:"
+msgstr "Prix annoncé :"
+
+#: includes/wall/class-post-types.php:1073
+msgid "Due:"
+msgstr "À payer :"
+
+#: includes/wall/class-post-types.php:1037
+msgid "Fits?"
+msgstr "Place libre ?"
+
+#: includes/wall/class-post-types.php:1035
+msgid "Sponsor"
+msgstr "Sponsor"
+
+#: includes/wall/class-post-types.php:1019
+msgctxt "request status"
+msgid "Refunded"
+msgstr "Remboursée"
+
+#: includes/wall/class-post-types.php:1018
+msgctxt "request status"
+msgid "Released"
+msgstr "Libérée"
+
+#: includes/wall/class-post-types.php:1017
+msgctxt "request status"
+msgid "Not paid in time"
+msgstr "Non payée à temps"
+
+#: includes/wall/class-post-types.php:1016
+msgctxt "request status"
+msgid "Paid, live"
+msgstr "Payée, en ligne"
+
+#: includes/wall/class-post-types.php:1015
+msgctxt "request status"
+msgid "Approved, waiting for payment"
+msgstr "Approuvée, en attente de paiement"
+
+#: includes/wall/class-post-types.php:1014
+msgctxt "request status"
+msgid "Waiting for review"
+msgstr "En attente de relecture"
+
+#: includes/wall/class-post-types.php:1000
+msgid "conflict"
+msgstr "conflit"
+
+#: includes/wall/class-post-types.php:995
+msgid "ends"
+msgstr "fin"
+
+#: includes/wall/class-post-types.php:988
+msgid "starts"
+msgstr "début"
+
+#: includes/wall/class-post-types.php:981
+msgid "Hidden"
+msgstr "Masqué"
+
+#: includes/wall/class-post-types.php:980
+msgid "Expired"
+msgstr "Expiré"
+
+#: includes/wall/class-post-types.php:979
+msgid "Scheduled"
+msgstr "Planifié"
+
+#: includes/wall/class-post-types.php:978 includes/wall/class-settings.php:68
+msgid "Reserved"
+msgstr "Réservé"
+
+#: includes/wall/class-post-types.php:977
+msgid "Live"
+msgstr "En ligne"
+
+#: includes/wall/class-post-types.php:934
+msgid "State"
+msgstr "État"
+
+#: includes/wall/class-post-types.php:933
+msgid "Link"
+msgstr "Lien"
+
+#: includes/wall/class-post-types.php:931 build/admin/settings.js:247
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Logo"
+msgstr "Logo"
+
+#: includes/wall/class-post-types.php:809
+msgid "What the sponsor paid: filled in when a request is paid. Used to sort the sponsor list; shown only where a Sponsor price block is added."
+msgstr "Ce que le sponsor a payé : rempli lorsqu’une demande est payée. Sert à trier la liste des sponsors ; affiché uniquement là où un bloc Prix payé par le sponsor est ajouté."
+
+#: includes/wall/class-post-types.php:806 build/wall/placement-editor.js:3
+msgid "Price paid (optional)"
+msgstr "Prix payé (facultatif)"
+
+#: includes/wall/class-post-types.php:799 build/wall/placement-editor.js:3
+msgid "Price at the current rate:"
+msgstr "Prix au tarif actuel :"
+
+#: includes/wall/class-post-types.php:786
+msgid "The start date is the placement’s publish date. Once this end date passes, the placement is removed and the area is freed or kept reserved, as set in the Pixel Wall settings."
+msgstr "La date de début est la date de publication de l’emplacement. Une fois cette date de fin passée, l’emplacement est retiré et la zone est libérée ou reste réservée, selon les réglages du Pixel Wall."
+
+#: includes/wall/class-post-types.php:784 build/wall/placement-editor.js:2
+msgid "End date & time (optional)"
+msgstr "Date et heure de fin (facultatif)"
+
+#: includes/wall/class-post-types.php:778 build/wall/placement-editor.js:2
+msgid "Image alt text"
+msgstr "Texte alternatif de l’image"
+
+#: includes/wall/class-post-types.php:774 build/wall/placement-editor.js:2
+msgid "If left empty, the placement title is used."
+msgstr "Si ce champ est vide, le titre de l’emplacement est utilisé."
+
+#: includes/wall/class-post-types.php:772 build/wall/placement-editor.js:2
+msgid "Link name (shown on hover)"
+msgstr "Nom du lien (affiché au survol)"
+
+#: includes/wall/class-post-types.php:767 build/wall/placement-editor.js:2
+msgid "Target URL"
+msgstr "URL de destination"
+
+#: includes/wall/class-post-types.php:753 build/wall/placement-editor.js:1
+msgid "Height"
+msgstr "Hauteur"
+
+#: includes/wall/class-post-types.php:752 build/wall/placement-editor.js:1
+msgid "Width"
+msgstr "Largeur"
+
+#: includes/wall/class-post-types.php:751 build/wall/placement-editor.js:1
+msgid "Y"
+msgstr "Y"
+
+#: includes/wall/class-post-types.php:750 build/wall/placement-editor.js:1
+msgid "X"
+msgstr "X"
+
+#. translators: %d is the grid step in pixels.
+#: includes/wall/class-post-types.php:742 build/wall/placement-editor.js:2
+msgid "Coordinates are measured from the top-left of the wall, in wall pixels, and snap to a %d px grid on save."
+msgstr "Les coordonnées partent du coin supérieur gauche du mur, en pixels du mur, et s’alignent sur une grille de %d px à l’enregistrement."
+
+#: includes/wall/class-post-types.php:729 build/wall/placement-editor.js:1
+msgid "This placement currently overlaps another placement or a reserved request (including the spacing buffer). Adjust the coordinates."
+msgstr "Cet emplacement chevauche actuellement un autre emplacement ou une demande réservée (marge d’espacement comprise). Modifiez les coordonnées."
+
+#: includes/wall/class-post-types.php:679
+msgid "Placement geometry & link"
+msgstr "Position et lien de l’emplacement"
+
+#: includes/wall/class-post-types.php:366
+msgid "Private notes, never shown on the site: links to the order or invoice, contact details, the sponsor’s directory entry…"
+msgstr "Notes privées, jamais affichées sur le site : liens vers la commande ou la facture, coordonnées, fiche du sponsor dans le répertoire…"
+
+#: includes/wall/class-post-types.php:352
+msgid "Past its end date — the logo is hidden and the area is free again (as set in Flotille Manifest → Settings (Pixel Wall tab))."
+msgstr "Date de fin dépassée — le logo est masqué et la zone est de nouveau libre (selon le réglage de Flotille Manifest → Réglages, onglet Pixel Wall)."
+
+#: includes/wall/class-post-types.php:351
+msgid "Past its end date — the logo is hidden and the area stays reserved (as set in Flotille Manifest → Settings (Pixel Wall tab))."
+msgstr "Date de fin dépassée — le logo est masqué et la zone reste réservée (selon le réglage de Flotille Manifest → Réglages, onglet Pixel Wall)."
+
+#: includes/wall/class-post-types.php:349
+msgid "Draft — this placement is not on the wall and does not hold any space."
+msgstr "Brouillon : cet emplacement n’est pas sur le mur et ne retient aucune place."
+
+#: includes/wall/class-post-types.php:348
+msgid "Scheduled — the area is held until the publish date, then the logo goes live automatically."
+msgstr "Planifié : la zone est retenue jusqu’à la date de publication, puis le logo est mis en ligne automatiquement."
+
+#: includes/wall/class-post-types.php:347
+msgid "Currently reserved (Pending Review) — the area is held and shown in the reserved area colour, without a logo."
+msgstr "Actuellement réservé (en attente de relecture) : la zone est retenue et affichée dans la couleur des zones réservées, sans logo."
+
+#: includes/wall/class-post-types.php:336
+msgid "This placement follows its <strong>status</strong>: <strong>Published</strong> = live on the wall · <strong>Pending Review</strong> = the area is reserved (shown in the reserved area colour, no logo) · a <strong>scheduled</strong> future publish date holds the area until then · <strong>Draft</strong> = off the wall."
+msgstr "Cet emplacement suit son <strong>état</strong> : <strong>Publié</strong> = en ligne sur le mur · <strong>En attente de relecture</strong> = la zone est réservée (affichée dans la couleur des zones réservées, sans logo) · une date de publication <strong>planifiée</strong> retient la zone jusqu’à cette date · <strong>Brouillon</strong> = hors du mur."
+
+#: includes/wall/class-post-types.php:184
+msgid "Add New Category"
+msgstr "Ajouter une catégorie"
+
+#: includes/wall/class-post-types.php:182
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Category"
+msgstr "Catégorie"
+
+#: includes/wall/class-post-types.php:181
+#: includes/wall/class-post-types.php:183
+msgid "Categories"
+msgstr "Catégories"
+
+#: includes/wall/class-post-types.php:162
+msgid "Wall requests"
+msgstr "Demandes du mur"
+
+#: includes/wall/class-post-types.php:160
+msgid "View Request"
+msgstr "Voir la demande"
+
+#: includes/wall/class-post-types.php:158
+#: includes/wall/class-post-types.php:161
+msgid "Requests"
+msgstr "Demandes"
+
+#: includes/wall/class-post-types.php:138
+msgid "Wall placements"
+msgstr "Emplacements du mur"
+
+#: includes/wall/class-post-types.php:136
+msgid "Edit Placement"
+msgstr "Modifier l’emplacement"
+
+#: includes/wall/class-post-types.php:135
+msgid "Add New Placement"
+msgstr "Ajouter un emplacement"
+
+#: includes/wall/class-post-types.php:134
+msgid "Placement"
+msgstr "Emplacement"
+
+#: includes/wall/class-post-types.php:133
+#: includes/wall/class-post-types.php:137
+msgid "Placements"
+msgstr "Emplacements"
+
+#: includes/wall/class-block.php:406
+msgid "Close"
+msgstr "Fermer"
+
+#: includes/wall/class-block.php:405
+msgid "Visit website"
+msgstr "Visiter le site"
+
+#: includes/wall/class-block.php:317
+msgid "Choose an area on the wall"
+msgstr "Choisir une zone du mur"
+
+#: includes/wall/class-block.php:316
+msgid "sponsor wall"
+msgstr "mur des sponsors"
+
+#: includes/wall/class-block.php:291
+msgid "Cancel"
+msgstr "Annuler"
+
+#: includes/wall/class-block.php:290
+msgid "Send my request"
+msgstr "Envoyer ma demande"
+
+#: includes/wall/class-block.php:282
+msgid "For your entry"
+msgstr "Pour votre fiche"
+
+#: includes/wall/class-block.php:262 build/blocks/repeater/index.js:1
+msgid "List"
+msgstr "Liste"
+
+#: includes/wall/class-block.php:259
+msgid "Actual size"
+msgstr "Taille réelle"
+
+#: includes/wall/class-block.php:258
+msgid "Whole wall"
+msgstr "Mur entier"
+
+#: includes/wall/class-block.php:255
+msgid "Wall view"
+msgstr "Affichage du mur"
+
+#: includes/wall/class-block.php:189
+msgid "Sending your request…"
+msgstr "Envoi de votre demande…"
+
+#: includes/wall/class-block.php:188
+msgid "Your request was sent: the area is now reserved for you. You will get an email once it is reviewed."
+msgstr "Votre demande a été envoyée : la zone vous est maintenant réservée. Vous recevrez un e-mail une fois qu’elle aura été relue."
+
+#: includes/wall/class-block.php:187
+msgid "There is no free area left on the wall."
+msgstr "Il ne reste aucune zone libre sur le mur."
+
+#: includes/wall/class-block.php:186
+msgid "Estimated price:"
+msgstr "Prix estimé :"
+
+#: includes/wall/class-block.php:185
+msgid "That area overlaps a taken spot or its spacing buffer: move or resize it."
+msgstr "Cette zone chevauche une place prise ou sa marge d’espacement : déplacez-la ou redimensionnez-la."
+
+#: includes/wall/class-block.php:176
+msgid "Keyboard: press Enter to place a box, arrow keys to move it, Shift + arrow keys to resize it, Enter again to send your request, Escape to cancel."
+msgstr "Clavier : appuyez sur Entrée pour poser un cadre, sur les flèches pour le déplacer, sur Maj + flèches pour le redimensionner, de nouveau sur Entrée pour envoyer votre demande, et sur Échap pour annuler."
+
+#: includes/wall/class-block.php:175
+msgid "Drag a rectangle over an empty area to choose your spot. On a touch screen, tap to drop a box, then resize it."
+msgstr "Faites glisser un rectangle sur une zone vide pour choisir votre place. Sur un écran tactile, touchez pour poser un cadre, puis redimensionnez-le."
+
+#: includes/wall/class-block.php:71
+msgid "Add or claim your directory entry (published after review) to choose an area on the wall."
+msgstr "Ajoutez ou revendiquez votre fiche du répertoire (publiée après relecture) pour choisir une zone sur le mur."
+
+#: includes/wall/class-block.php:68
+msgid "Sign in and add or claim your directory entry to choose an area on the wall."
+msgstr "Connectez-vous, puis ajoutez ou revendiquez votre fiche du répertoire pour choisir une zone sur le mur."
+
+#: includes/wall/class-block.php:61
+msgid "Members choose areas through their directory entry: switch the Directory on in Flotille Manifest, Settings."
+msgstr "Les membres choisissent leurs zones depuis leur fiche du répertoire : activez le Répertoire dans Flotille Manifest, Réglages."
+
+#. translators: %d: FluentCart order number.
+#: includes/wall/class-admin.php:407
+msgid "FluentCart order #%d paid after this request stopped waiting for payment: give the area by hand, or refund the order."
+msgstr "Commande FluentCart n° %d payée après que cette demande a cessé d’attendre le paiement : attribuez la zone à la main, ou remboursez la commande."
+
+#: includes/wall/class-admin.php:403
+msgid "Payment to check"
+msgstr "Paiement à vérifier"
+
+#: includes/wall/class-admin.php:395
+msgid "To pay by"
+msgstr "À payer d’ici le"
+
+#: includes/wall/class-admin.php:388
+msgid "Price when asked"
+msgstr "Prix au moment de la demande"
+
+#. translators: 1: x, 2: y, 3: width, 4: height (pixels).
+#: includes/wall/class-admin.php:379
+msgid "x %1$d, y %2$d · %3$d × %4$d px"
+msgstr "x %1$d, y %2$d · %3$d × %4$d px"
+
+#: includes/wall/class-admin.php:375 includes/wall/class-post-types.php:932
+#: includes/wall/class-post-types.php:1034 includes/wall/class-privacy.php:131
+msgid "Area"
+msgstr "Zone"
+
+#: includes/wall/class-admin.php:372
+msgid "Member"
+msgstr "Membre"
+
+#: includes/wall/class-admin.php:341
+msgid "Request details"
+msgstr "Détails de la demande"
+
+#: includes/wall/class-admin.php:330
+msgid "Request released: the area is free again."
+msgstr "Demande libérée : la zone est de nouveau libre."
+
+#: includes/wall/class-admin.php:327
+msgid "Marked as paid: the logo is live."
+msgstr "Marquée comme payée : le logo est en ligne."
+
+#: includes/wall/class-admin.php:322
+msgid "Approved. The area is held for the member, who was sent the payment link. The logo goes live once paid (or when you mark it paid)."
+msgstr "Approuvée. La zone est réservée au membre, qui a reçu le lien de paiement. Le logo sera mis en ligne une fois le paiement reçu (ou quand vous marquerez la demande comme payée)."
+
+#: includes/wall/class-admin.php:321
+msgid "Approved. Nothing to pay: the logo is live."
+msgstr "Approuvée. Rien à payer : le logo est en ligne."
+
+#: includes/wall/class-admin.php:312
+msgid "This request cannot do that now."
+msgstr "Cette demande ne permet pas cette action pour le moment."
+
+#: includes/wall/class-admin.php:305
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas le droit de faire cela."
+
+#: includes/wall/class-admin.php:282 includes/wall/class-admin.php:287
+msgid "Release"
+msgstr "Libérer"
+
+#: includes/wall/class-admin.php:236
+msgid "Add placement"
+msgstr "Ajouter un emplacement"
+
+#: includes/wall/class-admin.php:234
+msgid "Manage placements"
+msgstr "Gérer les emplacements"
+
+#: includes/wall/class-admin.php:232
+msgid "Review requests"
+msgstr "Examiner les demandes"
+
+#. translators: 1: live, 2: reserved placements, 3: scheduled, 4: expired, 5:
+#. reserved requests, 6: pixels used, 7: total, 8: percent.
+#: includes/wall/class-admin.php:181
+msgid "%1$d live · %2$d reserved · %3$d scheduled · %4$d expired · %5$d requests waiting · %6$s / %7$s px used (%8$s%%)"
+msgstr "%1$d en ligne · %2$d réservés · %3$d planifiés · %4$d expirés · %5$d demandes en attente · %6$s / %7$s px utilisés (%8$s %%)"
+
+#: includes/wall/class-admin.php:176
+msgid "Pixel Wall Overview"
+msgstr "Vue d’ensemble Pixel Wall"
+
+#: includes/wall/class-admin.php:100 includes/wall/class-admin.php:101
+msgid "Wall categories"
+msgstr "Catégories du mur"
+
+#: includes/wall/class-admin.php:82 includes/wall/class-admin.php:83
+#: build/admin/settings.js:247 build/blocks/pixel-wall/index.js:1
+msgid "Pixel Wall"
+msgstr "Pixel Wall"
+
+#: includes/directory/class-templates.php:72
+msgid "One directory type — a filterable list scoped to that type."
+msgstr "Un type du répertoire — une liste filtrable limitée à ce type."
+
+#: includes/directory/class-templates.php:71
+msgid "Directory type archive"
+msgstr "Archive d’un type du répertoire"
+
+#: includes/directory/class-templates.php:62
+msgid "The directory index — a filterable list of every entry."
+msgstr "L’index du répertoire — une liste filtrable de toutes les fiches."
+
+#: includes/directory/class-templates.php:61
+msgid "Directory archive"
+msgstr "Archive du répertoire"
+
+#: includes/directory/class-templates.php:51
+msgid "A single directory entry: title, description, its fields, and every linked relationship."
+msgstr "Une fiche du répertoire : titre, description, ses champs et chaque relation liée."
+
+#: includes/directory/class-sponsors.php:285
+msgid "The entry no longer exists."
+msgstr "La fiche n’existe plus."
+
+#: includes/directory/class-sponsors.php:280
+msgid "That request is no longer pending."
+msgstr "Cette demande n’est plus en attente."
+
+#: includes/directory/class-sponsors.php:236
+msgid "This entry already has a sponsor request in progress."
+msgstr "Cette fiche a déjà une demande de sponsor en cours."
+
+#: includes/directory/class-sponsors.php:233
+msgid "You can ask for the sponsor status on your own published entries only."
+msgstr "Vous pouvez demander le statut de sponsor uniquement pour vos propres fiches publiées."
+
+#: includes/directory/class-sponsors.php:230
+msgid "Sign in to ask for the sponsor status."
+msgstr "Connectez-vous pour demander le statut de sponsor."
+
+#: includes/directory/class-sponsors.php:108
+msgid "Your request was sent. You will get an email once it is reviewed."
+msgstr "Votre demande a été envoyée. Vous recevrez un e-mail une fois qu’elle aura été relue."
+
+#: includes/directory/class-roles.php:163
+msgid "Directory Member"
+msgstr "Membre du répertoire"
+
+#: includes/directory/class-rest.php:933
+msgid "This relationship does not apply to this kind of entry."
+msgstr "Cette relation ne s’applique pas à ce type de fiche."
+
+#: includes/directory/class-rest.php:917
+msgid "The two ends of this relationship are separate lists."
+msgstr "Les deux extrémités de cette relation sont des listes distinctes."
+
+#: includes/directory/class-rest.php:913
+msgid "Not a directory entry."
+msgstr "Ce n’est pas une fiche du répertoire."
+
+#: includes/directory/class-rest.php:909
+msgid "Unknown relationship."
+msgstr "Relation inconnue."
+
+#: includes/directory/class-rest.php:702
+msgid "No bundle in the request."
+msgstr "Aucun lot dans la requête."
+
+#. translators: %s: the type slug that collides with another plugin's URL.
+#: includes/directory/class-rest.php:563
+msgid "The type slug \"%s\" is used by another active plugin's own front-end URLs and can't be saved — pick a different slug."
+msgstr "Le slug de type « %s » est utilisé par les URL publiques d’une autre extension active et ne peut pas être enregistré — choisissez un autre slug."
+
+#. translators: 1: entry being linked, 2: the entry it is already linked to.
+#: includes/directory/class-relations.php:342
+msgid "\"%1$s\" is already linked to \"%2$s\", and this relationship allows only one link for it."
+msgstr "« %1$s » est déjà liée à « %2$s », et cette relation n’autorise qu’un seul lien pour elle."
+
+#. translators: %s: entry being linked.
+#: includes/directory/class-relations.php:332
+msgid "\"%s\" is already linked to another entry, and this relationship allows only one link for it."
+msgstr "« %s » est déjà liée à une autre fiche, et cette relation n’autorise qu’un seul lien pour elle."
+
+#: includes/directory/class-relations.php:313
+msgid "This relationship allows only one linked entry here."
+msgstr "Cette relation n’autorise qu’une seule fiche liée ici."
+
+#: includes/directory/class-relations.php:67
+msgid "Links to other directory entries, per relationship and side."
+msgstr "Liens vers d’autres fiches du répertoire, par relation et par côté."
+
+#. translators: %s: plugin name.
+#: includes/directory/class-privacy.php:323
+msgid "%s: Directory"
+msgstr "%s : Répertoire"
+
+#: includes/directory/class-privacy.php:319
+msgid "You can ask for an export or the deletion of your claims and pending edits; listings you manage are then handed back to us, and their content is kept."
+msgstr "Vous pouvez demander l’exportation ou la suppression de vos revendications et de vos modifications en attente ; les fiches que vous gérez nous sont alors rendues, et leur contenu est conservé."
+
+#: includes/directory/class-privacy.php:318
+msgid "Maps on our pages are loaded from OpenStreetMap or CARTO, which receive your IP address when your browser shows them."
+msgstr "Les cartes de nos pages sont chargées depuis OpenStreetMap ou CARTO, qui reçoivent votre adresse IP lorsque votre navigateur les affiche."
+
+#: includes/directory/class-privacy.php:317
+msgid "Maps on our pages are loaded from OpenStreetMap or CARTO only when you click \"Show the map\"; these services then receive your IP address. If you tick \"Remember for this site\", your browser keeps that choice (in its local storage, not a cookie) and shows our maps at once on your next visits."
+msgstr "Les cartes de nos pages sont chargées depuis OpenStreetMap ou CARTO uniquement lorsque vous cliquez sur « Afficher la carte » ; ces services reçoivent alors votre adresse IP. Si vous cochez « Mémoriser pour ce site », votre navigateur conserve ce choix (dans son stockage local, pas dans un cookie) et affiche directement nos cartes lors de vos prochaines visites."
+
+#: includes/directory/class-privacy.php:315
+msgid "When you claim a listing, we keep your account, the note you wrote and our decision, and we may send you an e-mail about it. When you manage a listing, your changes are kept for review before they are published."
+msgstr "Lorsque vous revendiquez une fiche, nous conservons votre compte, la note que vous avez écrite et notre décision, et nous pouvons vous envoyer un e-mail à ce sujet. Lorsque vous gérez une fiche, vos modifications sont conservées pour relecture avant d’être publiées."
+
+#: includes/directory/class-privacy.php:314
+msgid "The directory's listings are public. Information in a listing (its fields, address and links) can be read by anyone, including through the site's programming interface."
+msgstr "Les fiches du répertoire sont publiques. Les informations d’une fiche (ses champs, son adresse et ses liens) peuvent être lues par tout le monde, y compris par l’interface de programmation du site."
+
+#: includes/directory/class-privacy.php:313
+msgid "Suggested text for the parts of your directory you use. Adapt it to your site."
+msgstr "Texte suggéré pour les parties de votre répertoire que vous utilisez. Adaptez-le à votre site."
+
+#. translators: %d: number of listings.
+#: includes/directory/class-privacy.php:255
+msgid "%d directory listing was handed back to the directory owner; its content was kept."
+msgid_plural "%d directory listings were handed back to the directory owner; their content was kept."
+msgstr[0] "%d fiche du répertoire a été rendue à la personne propriétaire du répertoire ; son contenu a été conservé."
+msgstr[1] "%d fiches du répertoire ont été rendues à la personne propriétaire du répertoire ; leur contenu a été conservé."
+
+#. translators: %d: number of claims.
+#: includes/directory/class-privacy.php:231
+msgid "%d directory claim deleted."
+msgid_plural "%d directory claims deleted."
+msgstr[0] "%d revendication du répertoire supprimée."
+msgstr[1] "%d revendications du répertoire supprimées."
+
+#: includes/directory/class-privacy.php:175
+msgid "Proposed changes"
+msgstr "Modifications proposées"
+
+#: includes/directory/class-privacy.php:171
+#: includes/wall/class-post-types.php:1038
+msgid "Submitted"
+msgstr "Date d’envoi"
+
+#: includes/directory/class-privacy.php:163
+msgid "Directory edits awaiting review"
+msgstr "Modifications du répertoire en attente de relecture"
+
+#: includes/directory/class-privacy.php:148
+msgid "Address"
+msgstr "Adresse"
+
+#: includes/directory/class-privacy.php:140
+msgid "Directory listings you manage"
+msgstr "Fiches du répertoire que vous gérez"
+
+#: includes/directory/class-privacy.php:129
+msgid "Decided"
+msgstr "Décidée le"
+
+#: includes/directory/class-privacy.php:125
+msgid "Requested"
+msgstr "Demandée le"
+
+#: includes/directory/class-privacy.php:114
+msgid "Claim"
+msgstr "Revendication"
+
+#: includes/directory/class-privacy.php:114
+msgid "Join"
+msgstr "Adhésion"
+
+#: includes/directory/class-privacy.php:114
+msgid "Sponsor status"
+msgstr "Statut de sponsor"
+
+#: includes/directory/class-privacy.php:113
+#: includes/wall/class-post-types.php:159
+#: includes/wall/class-post-types.php:1033
+msgid "Request"
+msgstr "Demande"
+
+#: includes/directory/class-privacy.php:110
+msgid "(request to join the directory)"
+msgstr "(demande d’adhésion au répertoire)"
+
+#: includes/directory/class-privacy.php:105
+msgid "Directory claims"
+msgstr "Revendications du répertoire"
+
+#. translators: %d: FluentCart order number.
+#: includes/directory/class-privacy.php:98 includes/wall/class-admin.php:399
+#: includes/wall/class-privacy.php:154 build/blocks/list/index.js:1
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Order"
+msgstr "Commande"
+
+#: includes/directory/class-privacy.php:93 includes/wall/class-admin.php:391
+#: includes/wall/class-privacy.php:153
+msgid "Amount due"
+msgstr "Montant dû"
+
+#: includes/directory/class-privacy.php:49
+#: includes/directory/class-privacy.php:63
+msgid "Directory claims, listings and edits"
+msgstr "Revendications, fiches et modifications du répertoire"
+
+#: includes/directory/class-post-types.php:495 build/directory/variations.js:3
+msgid "Directory entries"
+msgstr "Fiches du répertoire"
+
+#: includes/directory/class-post-types.php:494
+msgid "Search directory"
+msgstr "Rechercher dans le répertoire"
+
+#: includes/directory/class-post-types.php:493
+msgid "Edit directory entry"
+msgstr "Modifier la fiche"
+
+#: includes/directory/class-post-types.php:491
+#: includes/directory/class-post-types.php:492
+msgid "Add entry"
+msgstr "Ajouter une fiche"
+
+#: includes/directory/class-post-types.php:488
+#: includes/directory/class-templates.php:50 includes/wall/class-admin.php:369
+#: includes/wall/class-privacy.php:148
+msgid "Directory entry"
+msgstr "Fiche du répertoire"
+
+#: includes/directory/class-post-types.php:468
+msgid "Popular tags"
+msgstr "Étiquettes populaires"
+
+#: includes/directory/class-post-types.php:467
+msgid "Search tags"
+msgstr "Rechercher des étiquettes"
+
+#: includes/directory/class-post-types.php:466
+msgid "Add tag"
+msgstr "Ajouter une étiquette"
+
+#: includes/directory/class-post-types.php:465
+msgid "Tag"
+msgstr "Étiquette"
+
+#: includes/directory/class-post-types.php:464
+#: includes/directory/class-post-types.php:469
+msgid "Tags"
+msgstr "Étiquettes"
+
+#: includes/directory/class-post-types.php:437 build/directory/editor.js:238
+#: build/directory/editor.js:239
+msgid "Directory type"
+msgstr "Type du répertoire"
+
+#: includes/directory/class-post-types.php:436
+msgid "Directory types"
+msgstr "Types du répertoire"
+
+#: includes/directory/class-porter.php:236
+msgid "Not a directory export file."
+msgstr "Ce n’est pas un fichier d’exportation de répertoire."
+
+#: includes/directory/class-patterns.php:138
+#: includes/directory/class-templates.php:148
+msgid "No entries found."
+msgstr "Aucune fiche trouvée."
+
+#: includes/directory/class-patterns.php:78
+msgid "Title, image, description, all fields and every linked relationship. For a single-entry template or page."
+msgstr "Titre, image, description, tous les champs et chaque relation liée. Pour un modèle de fiche seule ou une page."
+
+#: includes/directory/class-patterns.php:77
+msgid "Directory entry — detail layout"
+msgstr "Fiche du répertoire — mise en page détaillée"
+
+#: includes/directory/class-patterns.php:67
+msgid "A vertical list of directory entries, media beside text."
+msgstr "Une liste verticale de fiches du répertoire, média à côté du texte."
+
+#: includes/directory/class-patterns.php:66
+msgid "Directory rows"
+msgstr "Lignes du répertoire"
+
+#: includes/directory/class-patterns.php:56
+msgid "A responsive grid of directory entries with image, title, type and fields."
+msgstr "Une grille adaptative de fiches du répertoire avec image, titre, type et champs."
+
+#: includes/directory/class-patterns.php:55
+msgid "Directory grid"
+msgstr "Grille du répertoire"
+
+#: includes/directory/class-patterns.php:49
+#: includes/directory/class-post-types.php:487
+#: includes/directory/class-templates.php:64 build/admin/settings.js:247
+msgid "Directory"
+msgstr "Répertoire"
+
+#. translators: 1: requester, 2: listing title.
+#: includes/directory/class-notifications.php:809
+msgid "%1$s asked to manage the listing \"%2$s\"."
+msgstr "%1$s a demandé à gérer la fiche « %2$s »."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:801
+msgid "[%s] A directory listing claim is awaiting review"
+msgstr "[%s] Une revendication de fiche du répertoire attend une relecture"
+
+#: includes/directory/class-notifications.php:792
+msgid "A member"
+msgstr "Un membre"
+
+#. translators: 1: site name, 2: listing title.
+#: includes/directory/class-notifications.php:757
+msgid "[%1$s] Your claim for \"%2$s\" was not approved"
+msgstr "[%1$s] Votre revendication de « %2$s » n’a pas été approuvée"
+
+#. translators: %s: listing title.
+#: includes/directory/class-notifications.php:740
+msgid "Your request to manage the listing \"%s\" was not approved."
+msgstr "Votre demande pour gérer la fiche « %s » n’a pas été approuvée."
+
+#. translators: 1: site name, 2: listing title.
+#: includes/directory/class-notifications.php:695
+msgid "[%1$s] Your claim for \"%2$s\" was approved"
+msgstr "[%1$s] Votre revendication de « %2$s » a été approuvée"
+
+#: includes/directory/class-notifications.php:686
+msgid "View it on the site:"
+msgstr "La voir sur le site :"
+
+#: includes/directory/class-notifications.php:683
+msgid "Edit your listing:"
+msgstr "Modifier votre fiche :"
+
+#. translators: %s: listing title.
+#: includes/directory/class-notifications.php:677
+msgid "Your request to manage the listing \"%s\" has been approved. You can now edit it."
+msgstr "Votre demande pour gérer la fiche « %s » a été approuvée. Vous pouvez désormais la modifier."
+
+#. translators: 1: member's name and email address, 2: entry title.
+#: includes/directory/class-notifications.php:620
+msgid "%1$s submitted the entry \"%2$s\"."
+msgstr "%1$s a envoyé la fiche « %2$s »."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:612
+msgid "[%s] A new directory entry is waiting for review"
+msgstr "[%s] Une nouvelle fiche du répertoire attend une relecture"
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:573
+msgid "[%s] Your request to join the directory was not approved"
+msgstr "[%s] Votre demande d’adhésion au répertoire n’a pas été approuvée"
+
+#: includes/directory/class-notifications.php:566
+#: includes/directory/class-notifications.php:749
+msgid "If you think this is a mistake, reply to this email to get in touch."
+msgstr "Si vous pensez qu’il s’agit d’une erreur, répondez à cet e-mail pour nous contacter."
+
+#: includes/directory/class-notifications.php:559
+msgid "Your request to join the directory was not approved."
+msgstr "Votre demande d’adhésion au répertoire n’a pas été approuvée."
+
+#: includes/directory/class-notifications.php:528
+msgid "Your entries:"
+msgstr "Vos fiches :"
+
+#: includes/directory/class-notifications.php:527
+msgid "Add your entry:"
+msgstr "Ajouter votre fiche :"
+
+#: includes/directory/class-notifications.php:525
+msgid "Your request to join the directory has been approved. You can now add your entry (it is published after review), or claim an entry that is already listed."
+msgstr "Votre demande d’adhésion au répertoire a été approuvée. Vous pouvez maintenant ajouter votre fiche (elle est publiée après relecture), ou revendiquer une fiche déjà présente."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:513
+msgid "[%s] Welcome to the directory"
+msgstr "[%s] Bienvenue dans le répertoire"
+
+#. translators: %s: requester's name and email address.
+#: includes/directory/class-notifications.php:480
+msgid "%s asked to join the directory."
+msgstr "%s a demandé à rejoindre le répertoire."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:472
+msgid "[%s] Someone asked to join the directory"
+msgstr "[%s] Une personne a demandé à rejoindre le répertoire"
+
+#. translators: %s: person's display name.
+#: includes/directory/class-notifications.php:439
+#: includes/directory/class-notifications.php:521
+#: includes/directory/class-notifications.php:555
+#: includes/directory/class-notifications.php:671
+#: includes/directory/class-notifications.php:734
+msgid "Hi %s,"
+msgstr "Bonjour %s,"
+
+#: includes/directory/class-notifications.php:373
+msgid "The site will contact you to arrange the payment."
+msgstr "Le site vous contactera pour organiser le paiement."
+
+#: includes/directory/class-notifications.php:372
+msgid "Pay here (sign in first):"
+msgstr "Payer ici (connectez-vous d’abord) :"
+
+#. translators: 1: amount, 2: date.
+#: includes/directory/class-notifications.php:365
+msgid "Amount due: %1$s, to pay by %2$s."
+msgstr "Montant dû : %1$s, à payer d’ici le %2$s."
+
+#: includes/directory/class-notifications.php:346
+msgid "Your approved area of the Pixel Wall was not paid in time, so it is free again. You can choose an area again on the wall."
+msgstr "Votre zone approuvée sur le Pixel Wall n’a pas été payée à temps, elle est donc de nouveau libre. Vous pouvez choisir de nouveau une zone sur le mur."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:345
+msgid "[%s] Your wall area expired"
+msgstr "[%s] Votre zone du mur a expiré"
+
+#. translators: %s: date.
+#: includes/directory/class-notifications.php:326
+msgid "Thank you: your logo is on the Pixel Wall until %s, and your entry is a sponsor until then."
+msgstr "Merci : votre logo est sur le Pixel Wall jusqu’au %s, et votre fiche est sponsor jusqu’à cette date."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:322
+msgid "[%s] Your logo is on the wall"
+msgstr "[%s] Votre logo est sur le mur"
+
+#: includes/directory/class-notifications.php:301
+msgid "Your request for an area of the Pixel Wall is approved. The area is held for you."
+msgstr "Votre demande de zone sur le Pixel Wall est approuvée. La zone vous est réservée."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:299
+msgid "[%s] Your wall area is approved"
+msgstr "[%s] Votre zone du mur est approuvée"
+
+#: includes/directory/class-notifications.php:269
+#: includes/directory/class-notifications.php:408
+#: includes/directory/class-notifications.php:484
+#: includes/directory/class-notifications.php:625
+#: includes/directory/class-notifications.php:814
+msgid "Review it:"
+msgstr "La relire :"
+
+#: includes/directory/class-notifications.php:266
+msgid "sponsor status"
+msgstr "statut de sponsor"
+
+#: includes/directory/class-notifications.php:266
+msgid "wall area"
+msgstr "zone du mur"
+
+#. translators: 1: FluentCart order number, 2: "wall area" or "sponsor status".
+#: includes/directory/class-notifications.php:264
+msgid "FluentCart order #%1$d paid for a %2$s that was no longer waiting for payment (its approval expired, it was released, or it was already marked paid). Nothing was given for this payment: give it by hand, or refund the order in FluentCart."
+msgstr "La commande FluentCart n° %1$d a été payée pour l’élément « %2$s », qui n’attendait plus de paiement (son approbation avait expiré, il avait été libéré ou déjà marqué comme payé). Rien n’a été attribué pour ce paiement : attribuez l’élément à la main, ou remboursez la commande dans FluentCart."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:258
+msgid "[%s] A payment needs your attention"
+msgstr "[%s] Un paiement demande votre attention"
+
+#. translators: 1: member, 2: entry title.
+#: includes/directory/class-notifications.php:228
+msgid "%1$s asks for an area of the Pixel Wall for \"%2$s\"."
+msgstr "%1$s demande une zone du Pixel Wall pour « %2$s »."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:225
+msgid "[%s] A member asks for an area of the wall"
+msgstr "[%s] Un membre demande une zone du mur"
+
+#. translators: 1: entry title, 2: date.
+#: includes/directory/class-notifications.php:202
+msgid "The sponsorship of \"%1$s\" ends on %2$s. To go on, ask again from your listings (and choose a wall area again, if you had one)."
+msgstr "Le statut de sponsor de « %1$s » prend fin le %2$s. Pour le prolonger, refaites la demande depuis vos fiches (et choisissez de nouveau une zone du mur, si vous en aviez une)."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:198
+msgid "[%s] Your sponsorship ends soon"
+msgstr "[%s] Votre statut de sponsor prend bientôt fin"
+
+#. translators: %s: entry title.
+#: includes/directory/class-notifications.php:178
+msgid "The sponsor status of \"%s\" was not paid in time, so the approval expired. You can ask again from your listings."
+msgstr "Le statut de sponsor de « %s » n’a pas été payé à temps, l’approbation a donc expiré. Vous pouvez refaire la demande depuis vos fiches."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:174
+msgid "[%s] Your sponsor request expired"
+msgstr "[%s] Votre demande de sponsor a expiré"
+
+#. translators: 1: entry title, 2: date.
+#: includes/directory/class-notifications.php:152
+msgid "Thank you: \"%1$s\" is a sponsor until %2$s."
+msgstr "Merci : « %1$s » est sponsor jusqu’au %2$s."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:148
+msgid "[%s] Your entry is a sponsor"
+msgstr "[%s] Votre fiche est sponsor"
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:131
+msgid "[%s] Your sponsor request"
+msgstr "[%s] Votre demande de sponsor"
+
+#: includes/directory/class-notifications.php:128
+#: includes/directory/class-notifications.php:563
+#: includes/directory/class-notifications.php:746
+msgid "Reason:"
+msgstr "Motif :"
+
+#. translators: %s: entry title.
+#: includes/directory/class-notifications.php:123
+msgid "Your request to make \"%s\" a sponsor was not approved."
+msgstr "Votre demande pour faire de « %s » un sponsor n’a pas été approuvée."
+
+#. translators: %s: entry title.
+#: includes/directory/class-notifications.php:100
+msgid "Your request to make \"%s\" a sponsor is approved."
+msgstr "Votre demande pour faire de « %s » un sponsor est approuvée."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:95
+msgid "[%s] Your sponsor request is approved"
+msgstr "[%s] Votre demande de sponsor est approuvée"
+
+#. translators: 1: member, 2: entry title.
+#: includes/directory/class-notifications.php:69
+msgid "%1$s asks for the sponsor status of \"%2$s\"."
+msgstr "%1$s demande le statut de sponsor pour « %2$s »."
+
+#. translators: %s: site name.
+#: includes/directory/class-notifications.php:66
+msgid "[%s] A member asks to be a sponsor"
+msgstr "[%s] Un membre demande à devenir sponsor"
+
+#: includes/directory/class-moderation.php:530
+msgid "(empty)"
+msgstr "(vide)"
+
+#. translators: %s: human time diff.
+#: includes/directory/class-moderation.php:516
+msgid "%s ago"
+msgstr "il y a %s"
+
+#: includes/directory/class-moderation.php:496
+msgid "That action could not be completed."
+msgstr "Cette action n’a pas pu être effectuée."
+
+#: includes/directory/class-moderation.php:494
+msgid "Pending changes discarded."
+msgstr "Modifications en attente ignorées."
+
+#: includes/directory/class-moderation.php:492
+msgid "Changes applied to the listing."
+msgstr "Modifications appliquées à la fiche."
+
+#: includes/directory/class-moderation.php:490
+msgid "Marked as paid: the entry is a sponsor for the period."
+msgstr "Marquée comme payée : la fiche est sponsor pour la période."
+
+#: includes/directory/class-moderation.php:488
+msgid "Sponsor request rejected."
+msgstr "Demande de sponsor rejetée."
+
+#: includes/directory/class-moderation.php:486
+msgid "Sponsor request approved: the member was sent what to pay (nothing due: the entry is a sponsor now)."
+msgstr "Demande de sponsor approuvée : le membre a reçu le montant à payer (aucun montant dû : la fiche est désormais sponsor)."
+
+#: includes/directory/class-moderation.php:484
+msgid "Request to join rejected."
+msgstr "Demande d’adhésion rejetée."
+
+#: includes/directory/class-moderation.php:482
+msgid "Request approved: the person is now a Directory Member and can add or claim entries."
+msgstr "Demande approuvée : la personne est maintenant Membre du répertoire et peut ajouter ou revendiquer des fiches."
+
+#: includes/directory/class-moderation.php:480
+msgid "Claim rejected."
+msgstr "Revendication rejetée."
+
+#: includes/directory/class-moderation.php:478
+msgid "Claim approved — the member now manages that listing."
+msgstr "Revendication approuvée — le membre gère désormais cette fiche."
+
+#: includes/directory/class-moderation.php:437
+msgid "You cannot review directory edits."
+msgstr "Vous n’avez pas le droit de relire les modifications du répertoire."
+
+#: includes/directory/class-moderation.php:351
+msgid "Discard"
+msgstr "Ignorer les modifications"
+
+#: includes/directory/class-moderation.php:349
+msgid "Apply changes"
+msgstr "Appliquer les modifications"
+
+#: includes/directory/class-moderation.php:339
+msgid "Proposed"
+msgstr "Proposé"
+
+#: includes/directory/class-moderation.php:338
+msgid "Current"
+msgstr "Actuel"
+
+#: includes/directory/class-moderation.php:337 build/blocks/repeater/index.js:1
+#: build/directory/types-fields.js:232
+msgid "Field"
+msgstr "Champ"
+
+#: includes/directory/class-moderation.php:329
+msgid "a member"
+msgstr "un membre"
+
+#. translators: 1: user name, 2: relative time.
+#: includes/directory/class-moderation.php:328
+msgid "Submitted by %1$s, %2$s."
+msgstr "Envoyée par %1$s, %2$s."
+
+#: includes/directory/class-moderation.php:306
+msgid "No edits awaiting review."
+msgstr "Aucune modification en attente de relecture."
+
+#: includes/directory/class-moderation.php:303
+msgid "Pending listing edits"
+msgstr "Modifications de fiches en attente"
+
+#. translators: %s: FluentCRM tag name.
+#: includes/directory/class-moderation.php:281
+msgid "Add the \"%s\" tag to this contact in FluentCRM"
+msgstr "Ajouter l’étiquette « %s » à ce contact dans FluentCRM"
+
+#: includes/directory/class-moderation.php:266
+#: includes/directory/class-rest.php:327
+msgid "(deleted entry)"
+msgstr "(fiche supprimée)"
+
+#: includes/directory/class-moderation.php:242
+msgid "No claims awaiting review."
+msgstr "Aucune revendication en attente de relecture."
+
+#: includes/directory/class-moderation.php:239
+msgid "Listing claims"
+msgstr "Revendications de fiches"
+
+#: includes/directory/class-moderation.php:227
+msgid "Reject"
+msgstr "Rejeter"
+
+#: includes/directory/class-moderation.php:225
+msgid "Reason (optional, emailed)"
+msgstr "Motif (facultatif, envoyé par e-mail)"
+
+#: includes/directory/class-moderation.php:204
+#: includes/wall/class-admin.php:286
+msgid "Mark as paid"
+msgstr "Marquer comme payé"
+
+#. translators: %d: FluentCart order number.
+#: includes/directory/class-moderation.php:193
+msgid "FluentCart order #%d paid after this request stopped waiting for payment: give the sponsor status by hand, or refund the order."
+msgstr "Commande FluentCart n° %d payée après que cette demande a cessé d’attendre le paiement : attribuez le statut de sponsor à la main, ou remboursez la commande."
+
+#. translators: %d: FluentCart order number.
+#: includes/directory/class-moderation.php:186
+#: includes/wall/class-admin.php:399
+msgid "FluentCart order #%d"
+msgstr "Commande FluentCart n° %d"
+
+#. translators: 1: amount, 2: date.
+#: includes/directory/class-moderation.php:179
+msgid "Approved: %1$s due by %2$s"
+msgstr "Approuvée : %1$s à payer d’ici le %2$s"
+
+#: includes/directory/class-moderation.php:163
+#: includes/directory/class-privacy.php:117 includes/wall/class-admin.php:367
+#: includes/wall/class-post-types.php:1036 includes/wall/class-privacy.php:141
+msgid "Status"
+msgstr "État"
+
+#: includes/directory/class-moderation.php:161
+#: includes/directory/class-moderation.php:247
+#: includes/directory/class-privacy.php:109
+#: includes/directory/class-privacy.php:144
+#: includes/directory/class-privacy.php:167
+msgid "Listing"
+msgstr "Fiche"
+
+#: includes/directory/class-moderation.php:156
+msgid "No sponsor requests awaiting review or payment."
+msgstr "Aucune demande de sponsor en attente de relecture ou de paiement."
+
+#: includes/directory/class-moderation.php:154
+msgid "Sponsor requests"
+msgstr "Demandes de sponsor"
+
+#: includes/directory/class-moderation.php:138
+#: includes/directory/class-moderation.php:200
+#: includes/directory/class-moderation.php:287
+#: includes/wall/class-admin.php:281
+msgid "Approve"
+msgstr "Approuver"
+
+#: includes/directory/class-moderation.php:135
+#: includes/directory/class-moderation.php:171
+#: includes/directory/class-moderation.php:269
+#: includes/directory/class-rest.php:335
+msgid "(deleted user)"
+msgstr "(compte supprimé)"
+
+#: includes/directory/class-moderation.php:130
+#: includes/directory/class-moderation.php:165
+#: includes/directory/class-moderation.php:251
+msgid "Action"
+msgstr "Action"
+
+#: includes/directory/class-moderation.php:129
+#: includes/directory/class-moderation.php:164
+#: includes/directory/class-moderation.php:250
+#: includes/directory/class-privacy.php:121
+msgid "Note"
+msgstr "Note"
+
+#: includes/directory/class-moderation.php:128
+#: includes/directory/class-moderation.php:249
+msgid "When"
+msgstr "Quand"
+
+#: includes/directory/class-moderation.php:127
+#: includes/directory/class-moderation.php:162
+#: includes/directory/class-moderation.php:248
+msgid "Requested by"
+msgstr "Demandée par"
+
+#: includes/directory/class-moderation.php:122
+msgid "No requests to join awaiting review."
+msgstr "Aucune demande d’adhésion en attente de relecture."
+
+#: includes/directory/class-moderation.php:120
+msgid "Requests to join"
+msgstr "Demandes d’adhésion"
+
+#: includes/directory/class-moderation.php:90
+msgid "Directory claims & edits"
+msgstr "Revendications et modifications du répertoire"
+
+#: includes/directory/class-moderation.php:87
+#: includes/directory/class-moderation.php:397
+msgid "You cannot review directory claims."
+msgstr "Vous n’avez pas le droit de relire les revendications du répertoire."
+
+#: includes/directory/class-moderation.php:72
+msgid "Claims & edits"
+msgstr "Revendications et modifications"
+
+#: includes/directory/class-moderation.php:65
+msgid "Claims &amp; edits"
+msgstr "Revendications &amp; modifications"
+
+#. translators: %s: comma-separated field labels.
+#: includes/directory/class-meta.php:143
+msgid "Fill in the required fields before publishing: %s."
+msgstr "Remplissez les champs obligatoires avant de publier : %s."
+
+#: includes/directory/class-member-edits.php:442 build/blocks/list/index.js:1
+msgid "Excerpt"
+msgstr "Extrait"
+
+#: includes/directory/class-member-edits.php:441
+#: build/directory/types-fields.js:229
+msgid "Description"
+msgstr "Description"
+
+#: includes/directory/class-member-edits.php:440 build/blocks/list/index.js:1
+msgid "Title"
+msgstr "Titre"
+
+#: includes/directory/class-joins.php:201
+msgid "That person no longer has an account."
+msgstr "Cette personne n’a plus de compte."
+
+#: includes/directory/class-joins.php:159
+#: includes/directory/class-sponsors.php:254
+#: includes/wall/class-requests.php:197
+msgid "Your request could not be saved. Please try again."
+msgstr "Votre demande n’a pas pu être enregistrée. Veuillez réessayer."
+
+#: includes/directory/class-joins.php:141
+msgid "Your account cannot join this directory."
+msgstr "Votre compte ne peut pas rejoindre ce répertoire."
+
+#: includes/directory/class-joins.php:138
+msgid "Your request to join is already waiting for review."
+msgstr "Votre demande d’adhésion est déjà en attente de relecture."
+
+#: includes/directory/class-joins.php:135
+msgid "This directory does not take new members."
+msgstr "Ce répertoire n’accepte pas de nouveaux membres."
+
+#: includes/directory/class-joins.php:132
+msgid "You are already a member of this directory."
+msgstr "Vous êtes déjà membre de ce répertoire."
+
+#: includes/directory/class-joins.php:129
+msgid "Sign in to ask to join the directory."
+msgstr "Connectez-vous pour demander à rejoindre le répertoire."
+
+#: includes/directory/class-format.php:285 build/directory/variations.js:3
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/directory/class-featured-screen.php:326
+msgid "Change the featured order"
+msgstr "Modifier l’ordre des fiches mises en avant"
+
+#. translators: %d: number of entries.
+#: includes/directory/class-featured-screen.php:319
+msgid "%d entry removed from featured."
+msgid_plural "%d entries removed from featured."
+msgstr[0] "%d fiche n’est plus mise en avant."
+msgstr[1] "%d fiches ne sont plus mises en avant."
+
+#. translators: %d: number of entries.
+#: includes/directory/class-featured-screen.php:316
+msgid "%d entry marked as featured."
+msgid_plural "%d entries marked as featured."
+msgstr[0] "%d fiche mise en avant."
+msgstr[1] "%d fiches mises en avant."
+
+#: includes/directory/class-featured-screen.php:250
+msgid "Mark as featured"
+msgstr "Mettre en avant"
+
+#: includes/directory/class-featured-screen.php:159
+msgid "Save order"
+msgstr "Enregistrer l’ordre"
+
+#. translators: %d: Number of fields that need attention
+#: includes/directory/class-featured-screen.php:154
+#: build/directory/editor.js:235 build/directory/editor.js:236
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Remove"
+msgstr "Retirer"
+
+#. translators: %s: entry title.
+#: includes/directory/class-featured-screen.php:149
+msgid "Move %s down"
+msgstr "Descendre %s"
+
+#. translators: %s: entry title.
+#: includes/directory/class-featured-screen.php:147
+msgid "Move %s up"
+msgstr "Monter %s"
+
+#. translators: %s: entry title.
+#: includes/directory/class-featured-screen.php:134
+msgid "Position of %s"
+msgstr "Position de %s"
+
+#: includes/directory/class-featured-screen.php:128
+msgid "(no title)"
+msgstr "(sans titre)"
+
+#: includes/directory/class-featured-screen.php:119
+#: includes/directory/class-featured-screen.php:251
+msgid "Remove from featured"
+msgstr "Retirer de la mise en avant"
+
+#: includes/directory/class-featured-screen.php:118
+msgid "Move"
+msgstr "Déplacer"
+
+#: includes/directory/class-featured-screen.php:116
+msgid "Entry"
+msgstr "Fiche"
+
+#: includes/directory/class-featured-screen.php:115
+msgid "Position"
+msgstr "Position"
+
+#: includes/directory/class-featured-screen.php:106
+msgid "No entry is featured yet."
+msgstr "Aucune fiche n’est encore mise en avant."
+
+#: includes/directory/class-featured-screen.php:103
+msgid "To feature an entry, tick \"Featured entry\" in its editor (Directory type panel), or select entries in the entry list and choose \"Mark as featured\"."
+msgstr "Pour mettre une fiche en avant, cochez « Fiche mise en avant » dans son éditeur (panneau Type du répertoire), ou sélectionnez des fiches dans la liste des fiches et choisissez « Mettre en avant »."
+
+#: includes/directory/class-featured-screen.php:102
+msgid "Featured entries come first in directory lists, in this order; the other entries follow in each list's own order. Use featured entries for sponsors and paid listings, or for any entry you want to highlight."
+msgstr "Les fiches mises en avant apparaissent en premier dans les listes du répertoire, dans cet ordre ; les autres fiches suivent dans l’ordre propre à chaque liste. Utilisez la mise en avant pour les sponsors et les fiches payantes, ou pour toute fiche que vous voulez mettre en valeur."
+
+#: includes/directory/class-featured-screen.php:94
+msgid "Featured order saved."
+msgstr "L’ordre des fiches mises en avant a bien été enregistré."
+
+#: includes/directory/class-featured-screen.php:85
+#: includes/directory/class-featured-screen.php:210
+msgid "You cannot change the featured entries."
+msgstr "Vous ne pouvez pas modifier les fiches mises en avant."
+
+#: includes/directory/class-featured-screen.php:70
+#: includes/directory/class-featured-screen.php:71
+#: includes/directory/class-featured-screen.php:89
+msgid "Featured entries"
+msgstr "Fiches mises en avant"
+
+#: includes/directory/class-entry-editor.php:209
+msgid "All types"
+msgstr "Tous les types"
+
+#: includes/directory/class-entry-editor.php:196
+msgid "All groups"
+msgstr "Tous les groupes"
+
+#: includes/directory/class-entry-editor.php:144
+#: includes/directory/class-featured-screen.php:117
+#: build/directory/editor.js:238 build/directory/types-fields.js:227
+#: build/directory/types-fields.js:229 build/directory/types-fields.js:232
+msgid "Type"
+msgstr "Type"
+
+#: includes/directory/class-claims.php:284
+msgid "You do not manage this listing."
+msgstr "Vous ne gérez pas cette fiche."
+
+#: includes/directory/class-claims.php:202
+msgid "The user or entry no longer exists."
+msgstr "Le compte ou la fiche n’existe plus."
+
+#: includes/directory/class-claims.php:188
+#: includes/directory/class-claims.php:249
+msgid "That claim is no longer pending."
+msgstr "Cette revendication n’est plus en attente."
+
+#: includes/directory/class-claims.php:185
+#: includes/directory/class-claims.php:246
+msgid "Claim not found."
+msgstr "Revendication introuvable."
+
+#: includes/directory/class-claims.php:136
+msgid "Your account is not eligible to claim a listing."
+msgstr "Votre compte ne remplit pas les conditions pour revendiquer une fiche."
+
+#: includes/directory/class-claims.php:133
+msgid "Your claim for this listing is already awaiting review."
+msgstr "Votre revendication de cette fiche est déjà en attente de relecture."
+
+#: includes/directory/class-claims.php:130
+msgid "This listing is already managed by someone else."
+msgstr "Cette fiche est déjà gérée par une autre personne."
+
+#: includes/directory/class-claims.php:127
+msgid "You already manage this listing."
+msgstr "Vous gérez déjà cette fiche."
+
+#: includes/directory/class-claims.php:124
+msgid "This kind of listing cannot be claimed."
+msgstr "Ce type de fiche ne peut pas être revendiqué."
+
+#: includes/directory/class-claims.php:121
+msgid "You must be signed in to claim a listing."
+msgstr "Vous devez être connecté ou connectée pour revendiquer une fiche."
+
+#: includes/directory/class-claims.php:118
+msgid "That entry does not exist."
+msgstr "Cette fiche n’existe pas."
+
+#: includes/directory/class-bindings.php:64 build/directory/variations.js:1
+msgid "Directory field"
+msgstr "Champ du répertoire"
+
+#: includes/directory/class-admin.php:122
+msgid "Run npm install && npm run build in the plugin folder."
+msgstr "Lancez npm install && npm run build dans le dossier de l’extension."
+
+#: includes/directory/class-admin.php:92
+msgid "Submissions"
+msgstr "Envois"
+
+#. translators: %s: pending count bubble markup.
+#: includes/directory/class-admin.php:89
+msgid "Submissions %s"
+msgstr "Envois %s"
+
+#: includes/directory/class-admin.php:85
+msgid "Submissions awaiting review"
+msgstr "Envois en attente de relecture"
+
+#: includes/directory/class-admin.php:46
+msgid "Types & Fields"
+msgstr "Types et champs"
+
+#. translators: 1: OpenStreetMap credit link, 2: CARTO credit link.
+#: includes/directory/class-address.php:191
+msgid "© %1$s contributors © %2$s"
+msgstr "© contributeurs et contributrices %1$s © %2$s"
+
+#: includes/directory/class-address.php:156
+msgid "Remember for this site"
+msgstr "Mémoriser pour ce site"
+
+#: includes/directory/class-address.php:152
+msgid "Show the map"
+msgstr "Afficher la carte"
+
+#. translators: %s: name of the map service, such as CARTO or OpenStreetMap.
+#: includes/directory/class-address.php:144
+msgid "Showing the map loads its pictures from %s."
+msgstr "Afficher la carte charge ses images depuis %s."
+
+#: includes/directory/class-address.php:121
+msgid "another website"
+msgstr "un autre site"
+
+#: includes/class-updater.php:419
+msgid "The update package does not have the expected folder. Update stopped."
+msgstr "Le paquet de mise à jour ne contient pas le dossier attendu. Mise à jour interrompue."
+
+#: includes/class-updater.php:416
+msgid "The update package does not match its published checksum. Update stopped."
+msgstr "Le paquet de mise à jour ne correspond pas à sa somme de contrôle publiée. Mise à jour interrompue."
+
+#: includes/class-updater.php:313
+msgid "The update package could not be downloaded from GitHub."
+msgstr "Le paquet de mise à jour n’a pas pu être téléchargé depuis GitHub."
+
+#: includes/class-updater.php:305
+msgid "This update package is not the latest release of the plugin. Check for updates again."
+msgstr "Ce paquet de mise à jour n’est pas la dernière version publiée de l’extension. Vérifiez à nouveau les mises à jour."
+
+#: includes/class-updater.php:297
+msgid "This update package belongs to another plugin. Update stopped."
+msgstr "Ce paquet de mise à jour appartient à une autre extension. Mise à jour interrompue."
+
+#: includes/class-rest.php:255
+msgid "The plugin is not active for the whole network."
+msgstr "L’extension n’est pas activée sur tout le réseau."
+
+#. translators: 1: field label, 2: entry type label.
+#: includes/class-rest.php:195
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: includes/class-rest.php:188
+msgid "The entry’s directory page"
+msgstr "La page de la fiche dans le répertoire"
+
+#: includes/class-rest.php:187 build/blocks/list/index.js:1
+msgid "Featured image"
+msgstr "Image mise en avant"
+
+#: includes/class-rest.php:156
+msgid "The Pixel Wall is off on this site."
+msgstr "Le Pixel Wall est désactivé sur ce site."
+
+#: includes/class-payments.php:372
+msgid "This payment is no longer due: the approval expired or was already paid. Please contact the site."
+msgstr "Ce paiement n’est plus dû : l’approbation a expiré ou le montant a déjà été payé. Veuillez contacter le site."
+
+#. translators: %s: directory entry title.
+#: includes/class-payments.php:238
+msgid "Sponsor: %s"
+msgstr "Sponsor : %s"
+
+#: includes/class-admin.php:149
+msgid "This screen needs JavaScript."
+msgstr "Cet écran nécessite JavaScript."
+
+#: includes/class-admin.php:98 includes/class-admin.php:139
+#: build/blocks/pixel-wall-sponsors/index.js:1
+msgid "Settings"
+msgstr "Réglages"
+
+#: build/blocks/my-listings/render.php:255
+msgid "pending"
+msgstr "en attente"
+
+#: build/blocks/my-listings/render.php:241
+msgid "Claims awaiting review"
+msgstr "Revendications en attente de relecture"
+
+#: build/blocks/my-listings/render.php:212
+msgid "Your Pixel Wall areas"
+msgstr "Vos zones sur le Pixel Wall"
+
+#: build/blocks/my-listings/render.php:198
+msgid "Become a sponsor"
+msgstr "Devenir sponsor"
+
+#: build/blocks/my-listings/render.php:198
+msgid "Renew the sponsor status"
+msgstr "Renouveler le statut de sponsor"
+
+#. translators: %s: date.
+#: build/blocks/my-listings/render.php:177
+msgid "sponsor until %s"
+msgstr "sponsor jusqu’au %s"
+
+#: build/blocks/my-listings/render.php:169
+msgid "sponsor request awaiting review"
+msgstr "demande de sponsor en attente de relecture"
+
+#: build/blocks/my-listings/render.php:165
+msgid "Sponsor approved:"
+msgstr "Sponsor approuvé :"
+
+#: build/blocks/my-listings/render.php:152 build/blocks/my-listings/index.js:1
+#: build/directory/types-fields.js:227
+msgid "Edit"
+msgstr "Modifier"
+
+#: build/blocks/my-listings/render.php:147
+msgid "changes awaiting review"
+msgstr "modifications en attente de relecture"
+
+#: build/blocks/my-listings/render.php:115 includes/wall/class-block.php:190
+msgid "Your request could not be sent. Please try again."
+msgstr "Votre demande n’a pas pu être envoyée. Veuillez réessayer."
+
+#: build/blocks/my-listings/render.php:107
+msgid "payment arranged with the site"
+msgstr "paiement convenu avec le site"
+
+#: build/blocks/my-listings/render.php:107
+msgid "payment started: see your order email"
+msgstr "paiement lancé : consultez l’e-mail de votre commande"
+
+#: build/blocks/my-listings/render.php:105
+msgid "Pay now"
+msgstr "Payer maintenant"
+
+#. translators: 1: amount, 2: date.
+#: build/blocks/my-listings/render.php:98
+msgid "%1$s due by %2$s"
+msgstr "%1$s à payer d’ici le %2$s"
+
+#: build/blocks/my-listings/render.php:48
+msgid "You don’t manage any listings yet."
+msgstr "Vous ne gérez encore aucune fiche."
+
+#: build/blocks/my-listings/render.php:45 build/blocks/my-listings/index.js:1
+msgid "Listings you manage"
+msgstr "Fiches que vous gérez"
+
+#: build/blocks/map/render.php:144
+msgid "View larger map"
+msgstr "Voir une carte plus grande"
+
+#: build/blocks/map/render.php:96 build/blocks/map/index.js:1
+msgid "Map"
+msgstr "Carte"
+
+#: build/blocks/join/render.php:108
+msgid "A note for the reviewer (optional)"
+msgstr "Une note pour la personne chargée de la relecture (facultatif)"
+
+#: build/blocks/join/render.php:102
+msgid "Your entries"
+msgstr "Vos fiches"
+
+#: build/blocks/join/render.php:101
+msgid "Add your entry"
+msgstr "Ajouter votre fiche"
+
+#: build/blocks/join/render.php:99
+msgid "You are a member of this directory. New entries are published after review; to manage an entry already listed, use \"Claim this listing\" on its page."
+msgstr "Vous êtes membre de ce répertoire. Les nouvelles fiches sont publiées après relecture ; pour gérer une fiche déjà présente, utilisez « Revendiquer cette fiche » sur sa page."
+
+#: build/blocks/join/render.php:96
+msgid "Your request to join is waiting for review."
+msgstr "Votre demande d’adhésion est en attente de relecture."
+
+#: build/blocks/join/render.php:93
+msgid "This directory does not take new members at the moment."
+msgstr "Ce répertoire n’accepte pas de nouveaux membres pour le moment."
+
+#: build/blocks/join/render.php:88
+msgid "Sign in to join the directory"
+msgstr "Connectez-vous pour rejoindre le répertoire"
+
+#. translators: 1: sign in link, 2: register link.
+#: build/blocks/join/render.php:82
+msgid "%1$s or %2$s to join the directory."
+msgstr "%1$s ou %2$s pour rejoindre le répertoire."
+
+#: build/blocks/join/render.php:44
+msgid "Welcome: you are now a member. Reload the page for the links to your entries."
+msgstr "Bienvenue : vous êtes maintenant membre. Rechargez la page pour voir les liens vers vos fiches."
+
+#: build/blocks/join/render.php:43
+msgid "Thanks: your request to join has been sent for review. You will get an email."
+msgstr "Merci : votre demande d’adhésion a été envoyée pour relecture. Vous recevrez un e-mail."
+
+#: build/blocks/join/render.php:42
+msgid "Sending…"
+msgstr "Envoi…"
+
+#: build/blocks/join/render.php:34 build/blocks/join/index.js:1
+msgid "Ask to join"
+msgstr "Demander à rejoindre"
+
+#: build/blocks/filters/render.php:150 build/blocks/list/render.php:242
+msgid "Clear filters"
+msgstr "Effacer les filtres"
+
+#: build/blocks/filters/render.php:90 build/blocks/list/render.php:181
+msgid "Filter by type"
+msgstr "Filtrer par type"
+
+#: build/blocks/filters/render.php:83 build/blocks/list/render.php:174
+msgid "Search entries"
+msgstr "Rechercher des fiches"
+
+#: build/blocks/filters/render.php:82 build/blocks/list/render.php:173
+msgid "Search…"
+msgstr "Rechercher…"
+
+#: build/blocks/claim/render.php:204
+msgid "Your claim for this listing is awaiting review."
+msgstr "Votre revendication de cette fiche est en attente de relecture."
+
+#: build/blocks/claim/render.php:198
+msgid "Release this listing"
+msgstr "Libérer cette fiche"
+
+#: build/blocks/claim/render.php:193
+msgid "Edit listing"
+msgstr "Modifier la fiche"
+
+#: build/blocks/claim/render.php:187
+msgid "Editing this listing requires an additional tag — contact the site owner."
+msgstr "Pour modifier cette fiche, une étiquette supplémentaire est nécessaire — contactez la personne qui gère le site."
+
+#: build/blocks/claim/render.php:182
+msgid "You manage this listing."
+msgstr "Vous gérez cette fiche."
+
+#: build/blocks/claim/render.php:175
+msgid "Sign in to claim this listing"
+msgstr "Connectez-vous pour revendiquer cette fiche"
+
+#: build/blocks/claim/render.php:170 build/blocks/join/render.php:84
+msgid "register"
+msgstr "inscrivez-vous"
+
+#: build/blocks/claim/render.php:169 build/blocks/join/render.php:83
+msgid "Sign in"
+msgstr "Connectez-vous"
+
+#. translators: 1: sign in link, 2: register link.
+#: build/blocks/claim/render.php:168
+msgid "%1$s or %2$s to claim this listing."
+msgstr "%1$s ou %2$s pour revendiquer cette fiche."
+
+#. translators: %s: name of the member/owner managing this listing (may be a
+#. link).
+#: build/blocks/claim/render.php:138 build/blocks/claim/render.php:146
+msgid "This entry is managed by %s."
+msgstr "Cette fiche est gérée par %s."
+
+#: build/blocks/claim/render.php:101 build/blocks/join/render.php:45
+msgid "Sorry, that did not work. Please try again."
+msgstr "Désolé, cela n’a pas fonctionné. Veuillez réessayer."
+
+#: build/blocks/claim/render.php:100
+msgid "Release this listing? You will no longer be able to edit it."
+msgstr "Libérer cette fiche ? Vous ne pourrez plus la modifier."
+
+#: build/blocks/claim/render.php:99
+msgid "You have released this listing."
+msgstr "Vous avez libéré cette fiche."
+
+#: build/blocks/claim/render.php:98
+msgid "Done: you now manage this listing. Reload the page to edit it."
+msgstr "C’est fait : vous gérez maintenant cette fiche. Rechargez la page pour la modifier."
+
+#: build/blocks/claim/render.php:97
+msgid "Thanks: your claim has been sent for review."
+msgstr "Merci : votre revendication a été envoyée pour relecture."
+
+#: build/blocks/claim/render.php:96
+msgid "Working…"
+msgstr "En cours…"
+
+#: build/blocks/claim/render.php:86 build/blocks/claim/index.js:1
+msgid "Claim this listing"
+msgstr "Revendiquer cette fiche"
+
+#. Author URI of the plugin
+#: flotille-manifest.php:10
+msgid "https://patriciabt.com"
+msgstr "https://patriciabt.com"
+
+#. Author of the plugin
+#: flotille-manifest.php:9
+msgid "Patricia BT"
+msgstr "Patricia BT"
+
+#. Description of the plugin
+#: flotille-manifest.php:5
+msgid "A directory with your own entry types, fields and links, and a pixel wall where sponsors request an area for their logo."
+msgstr "Un répertoire avec vos propres types de fiches, champs et liens, et un mur de pixels où les sponsors demandent une zone pour leur logo."
+
+#. Plugin URI of the plugin
+#: flotille-manifest.php:4
+msgid "https://www.webpresencecare.com/plugins"
+msgstr "https://www.webpresencecare.com/plugins"
+
+#. Plugin Name of the plugin
+#: flotille-manifest.php:3
+msgid "Flotille Manifest - Directory and Pixel Wall"
+msgstr "Flotille Manifest - Répertoire et Pixel Wall"
