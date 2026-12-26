@@ -33,7 +33,7 @@ import {
 import { useSelect } from '@wordpress/data';
 import { dateI18n, getSettings as getDateSettings } from '@wordpress/date';
 import { memo, useMemo, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
+import { __, _x } from '@wordpress/i18n';
 
 import { STORE } from './store';
 import './style.scss';
@@ -171,7 +171,7 @@ function OrderPanel( { levels, onChange } ) {
 	);
 
 	return (
-		<PanelBody title={ __( 'Order', 'flotille-manifest' ) }>
+		<PanelBody title={ _x( 'Order', 'sort order', 'flotille-manifest' ) }>
 			{ levels.map( ( l, i ) => (
 				<div
 					key={ l.key }

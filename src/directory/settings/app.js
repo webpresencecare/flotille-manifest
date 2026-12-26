@@ -54,6 +54,7 @@ export default function App() {
 			.catch( ( e ) =>
 				setError(
 					e.message ||
+						/* translators: Error message on the Directory tab of the settings screen. */
 						__( 'Could not load settings.', 'flotille-manifest' )
 				)
 			);

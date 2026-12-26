@@ -283,6 +283,13 @@ class WallTest extends Manifest_TestCase {
 		$this->assertStringNotContainsString( 'flotille-manifest-wall__hint', $html );
 	}
 
+	public function test_the_request_box_names_the_order(): void {
+		$request = self::factory()->post->create( array( 'post_type' => Post_Types::REQUEST ) );
+		update_post_meta( $request, Post_Types::META_ORDER, 12 );
+		$box = get_echo( array( \Flotille\Manifest\Wall\Admin::class, 'render_request_box' ), array( get_post( $request ) ) );
+		$this->assertStringContainsString( '<th scope="row" style="width:30%">Order</th><td>FluentCart order #12</td>', $box );
+	}
+
 	public function test_the_placement_routes_need_the_capability_in_any_letter_case(): void {
 		$id = $this->placement(
 			'publish',

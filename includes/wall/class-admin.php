@@ -395,8 +395,9 @@ class Admin {
 			$rows[] = array( __( 'To pay by', 'flotille-manifest' ), esc_html( (string) wp_date( (string) get_option( 'date_format' ), $pay_by ) ) );
 		}
 		if ( (int) $meta( Post_Types::META_ORDER ) > 0 ) {
+			$order_label = __( 'Order', 'flotille-manifest' );
 			/* translators: %d: FluentCart order number. */
-			$rows[] = array( __( 'Order', 'flotille-manifest' ), esc_html( sprintf( __( 'FluentCart order #%d', 'flotille-manifest' ), (int) $meta( Post_Types::META_ORDER ) ) ) );
+			$rows[] = array( $order_label, esc_html( sprintf( __( 'FluentCart order #%d', 'flotille-manifest' ), (int) $meta( Post_Types::META_ORDER ) ) ) );
 		}
 		foreach ( \Flotille\Manifest\Payments::unmatched( 'wall', (int) $post->ID ) as $unmatched ) {
 			$rows[] = array(

@@ -519,7 +519,10 @@ export function RepeatableField( { field, typeSlug, value, onChange } ) {
 							variant="tertiary"
 							onClick={ () => remove( index ) }
 						>
-							{ __( 'Remove', 'flotille-manifest' ) }
+							{
+								/* translators: Label of a button or checkbox that removes the item beside it. */
+								__( 'Remove', 'flotille-manifest' )
+							}
 						</Button>
 					</FlexItem>
 				</Flex>

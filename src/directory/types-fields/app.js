@@ -257,6 +257,7 @@ export default function App( { config } ) {
 				setSchema( EMPTY_SCHEMA );
 				setError(
 					e.message ||
+						/* translators: Error message on the Types & fields screen of the directory. */
 						__( 'Could not load the schema.', 'flotille-manifest' )
 				);
 			} );

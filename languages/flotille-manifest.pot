@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-26T09:54:04+01:00\n"
-"Project-Id-Version: Flotille Manifest - Directory and Pixel Wall 0.3.7\n"
+"POT-Creation-Date: 2026-12-26T13:30:49+01:00\n"
+"Project-Id-Version: Flotille Manifest - Directory and Pixel Wall 0.3.8\n"
 "Report-Msgid-Bugs-To: https://github.com/webpresencecare/flotille-manifest/issues\n"
 "X-Domain: flotille-manifest\n"
 "X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
@@ -234,7 +234,7 @@ msgstr ""
 
 #: build/blocks/my-listings/render.php:152
 #: build/blocks/my-listings/index.js:1
-#: build/directory/types-fields.js:227
+#: build/directory/types-fields.js:228
 msgid "Edit"
 msgstr ""
 
@@ -446,10 +446,10 @@ msgstr ""
 
 #: includes/directory/class-entry-editor.php:144
 #: includes/directory/class-featured-screen.php:117
-#: build/directory/editor.js:238
-#: build/directory/types-fields.js:227
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/editor.js:239
+#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Type"
 msgstr ""
 
@@ -527,12 +527,12 @@ msgstr ""
 msgid "Move %s down"
 msgstr ""
 
-#. translators: %d: Number of fields that need attention
+#. translators: Label of a button or checkbox that removes the item beside it.
 #: includes/directory/class-featured-screen.php:154
-#: build/directory/editor.js:235
 #: build/directory/editor.js:236
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/editor.js:237
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Remove"
 msgstr ""
 
@@ -605,7 +605,7 @@ msgid "Title"
 msgstr ""
 
 #: includes/directory/class-member-edits.php:441
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Description"
 msgstr ""
 
@@ -715,7 +715,7 @@ msgstr ""
 
 #. translators: %d: FluentCart order number.
 #: includes/directory/class-moderation.php:186
-#: includes/wall/class-admin.php:399
+#: includes/wall/class-admin.php:400
 #, php-format
 msgid "FluentCart order #%d"
 msgstr ""
@@ -778,7 +778,7 @@ msgstr ""
 
 #: includes/directory/class-moderation.php:337
 #: build/blocks/repeater/index.js:1
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Field"
 msgstr ""
 
@@ -1134,7 +1134,7 @@ msgstr ""
 #: includes/directory/class-patterns.php:49
 #: includes/directory/class-post-types.php:487
 #: includes/directory/class-templates.php:64
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Directory"
 msgstr ""
 
@@ -1176,8 +1176,8 @@ msgid "Directory types"
 msgstr ""
 
 #: includes/directory/class-post-types.php:437
-#: build/directory/editor.js:238
 #: build/directory/editor.js:239
+#: build/directory/editor.js:240
 msgid "Directory type"
 msgstr ""
 
@@ -1238,12 +1238,9 @@ msgstr ""
 msgid "Amount due"
 msgstr ""
 
-#. translators: %d: FluentCart order number.
 #: includes/directory/class-privacy.php:98
-#: includes/wall/class-admin.php:399
+#: includes/wall/class-admin.php:398
 #: includes/wall/class-privacy.php:154
-#: build/blocks/list/index.js:1
-#: build/blocks/pixel-wall-sponsors/index.js:1
 msgid "Order"
 msgstr ""
 
@@ -1448,7 +1445,7 @@ msgstr ""
 
 #: includes/wall/class-admin.php:82
 #: includes/wall/class-admin.php:83
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 #: build/blocks/pixel-wall/index.js:1
 msgid "Pixel Wall"
 msgstr ""
@@ -1538,12 +1535,12 @@ msgstr ""
 msgid "To pay by"
 msgstr ""
 
-#: includes/wall/class-admin.php:403
+#: includes/wall/class-admin.php:404
 msgid "Payment to check"
 msgstr ""
 
 #. translators: %d: FluentCart order number.
-#: includes/wall/class-admin.php:407
+#: includes/wall/class-admin.php:408
 #, php-format
 msgid "FluentCart order #%d paid after this request stopped waiting for payment: give the area by hand, or refund the order."
 msgstr ""
@@ -1789,7 +1786,7 @@ msgid "What the sponsor paid: filled in when a request is paid. Used to sort the
 msgstr ""
 
 #: includes/wall/class-post-types.php:931
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 #: build/blocks/pixel-wall-sponsors/index.js:1
 msgid "Logo"
 msgstr ""
@@ -1974,502 +1971,502 @@ msgstr ""
 msgid "Other sponsors"
 msgstr ""
 
-#. translators: %d: Number of fields that need attention
-#: build/admin/settings.js:235
+#. translators: Error message on the Directory tab of the settings screen.
+#: build/admin/settings.js:236
 msgid "Could not load settings."
 msgstr ""
 
-#: build/admin/settings.js:235
-#: build/directory/editor.js:236
-#: build/directory/types-fields.js:227
+#: build/admin/settings.js:236
+#: build/directory/editor.js:237
+#: build/directory/types-fields.js:228
 msgid "Save failed."
 msgstr ""
 
-#: build/admin/settings.js:235
-#: build/directory/types-fields.js:228
+#: build/admin/settings.js:236
+#: build/directory/types-fields.js:229
 msgid "Saving…"
 msgstr ""
 
-#: build/admin/settings.js:235
-#: build/directory/types-fields.js:228
+#: build/admin/settings.js:236
+#: build/directory/types-fields.js:229
 msgid "All changes saved"
 msgstr ""
 
-#: build/admin/settings.js:235
-#: build/directory/types-fields.js:228
+#: build/admin/settings.js:236
+#: build/directory/types-fields.js:229
 msgid "Saving shortly…"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Save failed"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Geocoding"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Photon endpoint URL"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Leave empty for the public photon.komoot.io service. Set a self-hosted Photon URL for heavy use."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Maps"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "After a click: visitors first see where the map comes from and a \"Show the map\" button; nothing is loaded from the map service before. At once: the map loads with the page, so every visitor connects to the map service."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Load after a click"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Load at once"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "CARTO API key"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Needed for the built-in map tiles: without a key, the interactive maps are replaced by the plain OpenStreetMap map (never a watermarked one). Free up to 5 million tiles a month. Ignored when a custom tile layer URL is set below."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Request a free key"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Custom tile layer URL"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Optional. Tile URL template (https://…/{z}/{x}/{y}.png) of a self-hosted or third-party tile server, used instead of CARTO. Leave empty for the built-in CARTO tiles."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Custom attribution"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Optional. Plain-text credit shown on the maps, required by most tile servers. Leave empty for the built-in OpenStreetMap / CARTO credit."
 msgstr ""
 
-#: build/admin/settings.js:235
-#: build/directory/types-fields.js:228
+#: build/admin/settings.js:236
+#: build/directory/types-fields.js:229
 msgid "Save now"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Sponsors and payments"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Members ask for the sponsor status on one of their entries (My listings block); you approve on Claims & edits; they pay through FluentCart when it is active, or you mark the payment as arranged. A sponsor is featured for the period. A paid Pixel Wall area includes it."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Sponsor price"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "In the store currency. 0: free once approved. Also taken off the price of a wall area for an entry that is already a paid sponsor."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Period, in months"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "How long a paid sponsorship or wall area lasts. Then the logo comes off and the entry is no longer featured, unless the member pays again."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Days to pay"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "After an approval. An approval not paid in time expires and its wall area is freed."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Directory owner (main user)"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Entries still authored by this account count as unclaimed — normally whichever account entered/imported the directory data."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Manual — every claim waits for review"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Automatic when the account is entitled"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Ownership & claims"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Show \"This entry is managed by…\" on a listing"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Also show it for listings not yet claimed by a member (still authored by the directory owner)"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Link the name to"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Nothing — plain text"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Their author archive"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Let members claim & manage listings"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Master switch. Each type still needs “Members can claim” ticked under Types & Fields."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Approval"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Automatic approval needs the FluentCRM integration and at least one tag a contact needs to claim. Without one, any signed-in account (on a network, any account of the network) would become a member without review."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "FluentCRM is not active — tag rules below are ignored, and any signed-in member may claim or edit."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Integration with FluentCRM"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Gate claiming and editing by FluentCRM tag. Off: any signed-in member may claim or edit."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "No FluentCRM tags found. Create tags in FluentCRM to gate claiming/editing."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Tag(s) a contact needs to claim. If empty, any user can claim an entry"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Tag(s) a contact needs to edit. If empty, any owner can edit their entry"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "A reviewer approving a claim sees a checkbox per tag above, checked by default, to add it to the new owner’s FluentCRM contact — nothing is applied automatically."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Featured tags — an approved claim by someone with one of these makes the entry featured"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Notification emails"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Email the member when their claim is approved or rejected"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Email reviewers when a new claim comes in"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Reviewer address(es)"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Comma-separated. Leave blank to notify everyone who can review claims."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Whole directory (all groups)"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Import / Export"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Export"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Downloads the type definitions, field sets, entries, tags and relationships as one JSON file."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Scope"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Include settings"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Export failed."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Download bundle"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Import"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Applies a bundle exported from this or another site. Entries are matched by slug."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Schema"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Merge — add missing types/fields/relations"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Replace — overwrite the whole schema"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Existing entries"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Update in place"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Skip (keep as-is)"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Also import settings from the bundle"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Choose a bundle file first."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "That file is not valid JSON."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Import failed."
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Import bundle"
 msgstr ""
 
-#: build/admin/settings.js:235
+#: build/admin/settings.js:236
 msgid "Import complete."
 msgstr ""
 
 #. translators: 1: number of types added, 2: number of groups added, 3: number of relationship types added.
-#: build/admin/settings.js:238
+#: build/admin/settings.js:239
 #, js-format
 msgid "Schema: %1$d type(s), %2$d group(s), %3$d relationship type(s) added."
 msgstr ""
 
 #. translators: 1: entries created, 2: entries updated, 3: entries skipped.
-#: build/admin/settings.js:241
+#: build/admin/settings.js:242
 #, js-format
 msgid "Entries: %1$d created, %2$d updated, %3$d skipped."
 msgstr ""
 
 #. translators: 1: relationship edges restored, 2: edges that could not be resolved.
-#: build/admin/settings.js:244
+#: build/admin/settings.js:245
 #, js-format
 msgid "Relationships: %1$d edge(s) linked, %2$d unresolved."
 msgstr ""
 
 #. translators: 1: smallest value, 2: largest value.
-#: build/admin/settings.js:245
+#: build/admin/settings.js:246
 #, js-format
 msgid "From %1$d to %2$d."
 msgstr ""
 
-#: build/admin/settings.js:245
+#: build/admin/settings.js:246
 msgid "A six-digit hex code, for example #e6e6e6."
 msgstr ""
 
-#: build/admin/settings.js:245
+#: build/admin/settings.js:246
 msgid "Enter a six-digit hex code."
 msgstr ""
 
-#: build/admin/settings.js:245
+#: build/admin/settings.js:246
 msgid "Empty: the default text, which follows the site language."
 msgstr ""
 
-#: build/admin/settings.js:245
+#: build/admin/settings.js:246
 msgid "Canvas width (px)"
 msgstr ""
 
 #. translators: %d: widest canvas, in pixels.
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 #, js-format
 msgid "Up to %d px, so that one pixel of the wall stays one pixel on a computer screen. Need more room? Make the wall taller instead."
 msgstr ""
 
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 msgid "Canvas height (px)"
 msgstr ""
 
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 msgid "Grid step (px)"
 msgstr ""
 
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 msgid "Spacing around each placement (px)"
 msgstr ""
 
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 msgid "Smallest width (px)"
 msgstr ""
 
-#: build/admin/settings.js:246
+#: build/admin/settings.js:247
 msgid "Smallest height (px)"
 msgstr ""
 
 #. translators: %s: store currency sign.
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 #, js-format
 msgid "Price per pixel (%s)"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Price per pixel"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "In the store currency (FluentCart). 0: free. An entry that is already a paid sponsor pays this minus the sponsor price (Directory tab); a paid area also makes the entry a sponsor for the period."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "0: free. Without FluentCart, payments are arranged with the member and marked paid on the request."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "The price cannot be negative."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "When a placement passes its end date"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Free the area"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Keep the area reserved"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Label on reserved areas"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Label on areas not started yet"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "rel attribute of sponsor links"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Grid line colour"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Reserved area colour"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Taken from the sponsor’s directory entry: its featured image, or one of its picture fields."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Logo links to"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Page to join the directory"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Shown to visitors who cannot choose an area yet: the page with the Join the directory block. None: the sign-in page."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "None"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Settings saved."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Save changes"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Delete data on uninstall"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "When the plugin is deleted, also delete its data on every site: directory entries, types and fields, links, claims, wall placements and requests, categories and settings. Pictures stay in the Media Library. Off: each site decides."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "Entry types with their own fields, links between entries, directory pages, filters and maps, member claims."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "A sponsor wall: visitors request an area for their logo, you place it after review."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "When the plugin is deleted, also delete this site’s data (both parts, even one switched off). The network’s setting can also delete it. Pictures stay in the Media Library."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "When the plugin is deleted, also delete this site’s data (both parts, even one switched off). Pictures stay in the Media Library. Off: everything stays in the database."
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "General"
 msgstr ""
 
-#: build/admin/settings.js:247
+#: build/admin/settings.js:248
 msgid "The Pixel Wall needs the Directory: members choose areas through their own directory entry. Switch the Directory on in the General tab."
 msgstr ""
 
@@ -2499,8 +2496,8 @@ msgid "Place this inside a Query Loop's post template (the \"Directory entries\"
 msgstr ""
 
 #: build/blocks/fields/index.js:1
-#: build/directory/types-fields.js:227
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:230
 msgid "Fields"
 msgstr ""
 
@@ -2535,8 +2532,8 @@ msgstr ""
 #: build/blocks/filters/index.js:1
 #: build/blocks/list-map/index.js:1
 #: build/blocks/list/index.js:1
-#: build/directory/types-fields.js:227
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:230
 msgid "Group"
 msgstr ""
 
@@ -2626,6 +2623,12 @@ msgstr ""
 
 #: build/blocks/list/index.js:1
 #: build/blocks/pixel-wall-sponsors/index.js:1
+msgctxt "sort order"
+msgid "Order"
+msgstr ""
+
+#: build/blocks/list/index.js:1
+#: build/blocks/pixel-wall-sponsors/index.js:1
 msgid "Ascending"
 msgstr ""
 
@@ -2702,7 +2705,7 @@ msgid "Shown to a signed-in member: the listings they own, plus pending claims."
 msgstr ""
 
 #: build/blocks/pixel-wall-sponsors/index.js:1
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Name"
 msgstr ""
 
@@ -2740,7 +2743,7 @@ msgid "Link to the sponsor’s website"
 msgstr ""
 
 #: build/blocks/pixel-wall-sponsors/index.js:1
-#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 msgid "Groups"
 msgstr ""
 
@@ -2937,504 +2940,504 @@ msgstr ""
 msgid "Pick a group field in the block settings."
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "New value"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Type a value, then Enter or Add"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Add"
 msgstr ""
 
-#: build/directory/editor.js:235
 #: build/directory/editor.js:236
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/editor.js:237
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Move up"
 msgstr ""
 
-#: build/directory/editor.js:235
 #: build/directory/editor.js:236
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/editor.js:237
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Move down"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Add row"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Move earlier"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Move later"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Edit gallery"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Choose images"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Replace image"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Choose an image"
 msgstr ""
 
-#: build/directory/editor.js:235
+#: build/directory/editor.js:236
 msgid "Pick a colour"
 msgstr ""
 
 #. translators: %d: star number, 1-5.
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 #, js-format
 msgid "%d star"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Change"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Clear"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Search for an address"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Start typing, e.g. 10 Downing Street…"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Searching…"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Address lookup failed — try again."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "No matches."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "…or paste the address (it geocodes when you save)"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "The linked entries could not be loaded. Reload the page to edit them."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Your changes to this list wait for review."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Nothing linked yet."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "This relationship allows only one linked entry here. Remove it to link another."
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Search entries to link…"
 msgstr ""
 
-#: build/directory/editor.js:236
+#: build/directory/editor.js:237
 msgid "Save this entry once, then link others here."
 msgstr ""
 
 #. translators: %s: target type slug.
-#: build/directory/editor.js:237
+#: build/directory/editor.js:238
 #, js-format
 msgid "Linked %s"
 msgstr ""
 
 #. translators: %s: source type slug.
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 #, js-format
 msgid "Linked from %s"
 msgstr ""
 
-#: build/directory/editor.js:238
-#: build/directory/types-fields.js:227
+#: build/directory/editor.js:239
 #: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 msgid "Relationships"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "No types defined yet. Add one under Flotille Manifest → Types & Fields."
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "— Select a type —"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "Featured entry"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "Shown first in directory lists: a sponsor, a paid listing, or any entry you want to highlight."
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "Position among featured entries"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "1 comes first. Without a number, the entry follows the numbered ones."
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "Order all featured entries"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "A year, e.g. 1997. Leave empty for “ongoing”."
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "YYYY, YYYY-MM, or YYYY-MM-DD — as precise as you know it."
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "e.g. +1 555 0100"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "Directory fields"
 msgstr ""
 
-#: build/directory/editor.js:238
+#: build/directory/editor.js:239
 msgid "This type has no fields yet. Add some under Flotille Manifest → Types & Fields."
 msgstr ""
 
 #. translators: %s: comma-separated field labels.
-#: build/directory/editor.js:239
+#: build/directory/editor.js:240
 #, js-format
 msgid "Required before publishing: %s"
 msgstr ""
 
-#. translators: %s: Field label.
-#: build/directory/types-fields.js:226
+#. translators: Error message on the Types & fields screen of the directory.
+#: build/directory/types-fields.js:227
 msgid "Could not load the schema."
 msgstr ""
 
 #. translators: %s: comma-separated type slugs.
-#: build/directory/types-fields.js:227
+#: build/directory/types-fields.js:228
 #, js-format
 msgid "Saved, but the server rejected: %s. Give each one a slug and at least one keyed field."
 msgstr ""
 
-#: build/directory/types-fields.js:227
+#: build/directory/types-fields.js:228
 msgid "New type name"
 msgstr ""
 
-#: build/directory/types-fields.js:227
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:230
 msgid "Slug"
 msgstr ""
 
-#: build/directory/types-fields.js:227
-#: build/directory/types-fields.js:233
+#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:234
 msgid "Delete"
 msgstr ""
 
 #. translators: %s: type slug.
-#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 #, js-format
 msgid "Remove the \"%s\" type from the schema? Existing entries keep their data."
 msgstr ""
 
-#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 msgid "Save failed — use Save now"
 msgstr ""
 
-#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 msgid "Types & fields"
 msgstr ""
 
-#: build/directory/types-fields.js:228
+#: build/directory/types-fields.js:229
 msgid "Add type"
 msgstr ""
 
 #. translators: %s: type label.
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 #, js-format
 msgid "Edit type: %s"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Label (singular)"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Label (plural)"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Used in meta keys and URLs. Changing it orphans existing values."
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "An independent sub-directory. Types in different groups don’t mix in listings or default queries."
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "— Ungrouped —"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Members can claim & manage these entries"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Shows a “Claim this listing” button on the entry. An approved claim makes the member its owner; their edits go to a review queue."
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "No fields yet."
 msgstr ""
 
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Label"
 msgstr ""
 
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Key"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Auto from label"
 msgstr ""
 
-#: build/directory/types-fields.js:229
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:230
+#: build/directory/types-fields.js:233
 msgid "Required"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "The entry cannot be published while it is empty."
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Repeatable"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Filter"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Offer as a facet on the directory list."
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Member-editable"
 msgstr ""
 
-#: build/directory/types-fields.js:229
+#: build/directory/types-fields.js:230
 msgid "Let a bound member change this field (still reviewed)."
 msgstr ""
 
-#: build/directory/types-fields.js:229
-msgid "Options (one value|label per line — start a line with \"-\" to nest it under the nearest option above, or \"--\" to nest it under the nearest \"-\" option)"
-msgstr ""
-
-#. translators: %s: option label.
 #: build/directory/types-fields.js:230
-#, js-format
-msgid "\"%s\" starts with \"-\" but there’s no option above it to nest under — kept as top-level."
+msgid "Options (one value|label per line — start a line with \"-\" to nest it under the nearest option above, or \"--\" to nest it under the nearest \"-\" option)"
 msgstr ""
 
 #. translators: %s: option label.
 #: build/directory/types-fields.js:231
 #, js-format
-msgid "\"%s\" starts with \"--\" but there’s no child option (\"-\") above it to nest under — kept as top-level."
+msgid "\"%s\" starts with \"-\" but there’s no option above it to nest under — kept as top-level."
 msgstr ""
 
 #. translators: %s: option label.
 #: build/directory/types-fields.js:232
 #, js-format
+msgid "\"%s\" starts with \"--\" but there’s no child option (\"-\") above it to nest under — kept as top-level."
+msgstr ""
+
+#. translators: %s: option label.
+#: build/directory/types-fields.js:233
+#, js-format
 msgid "\"%s\" used more than two levels of \"-\" — only two levels of nesting are supported here, so it was kept as a top-level option."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add field"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 #: build/wall/placement-editor.js:2
 msgid "Done"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "A group is a mini table: each row has the sub-fields below. Turn on “Repeatable” for many rows, off for a single fixed row."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Min rows"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Max rows (0 = ∞)"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "No sub-fields yet."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Options (one value|label per line)"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add sub-field"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Validation (optional)"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Pattern (regex)"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Min length"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Max length"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Min value"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Max value"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "is"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "is not"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "contains"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "is greater than"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "is less than"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Show this field only if (all conditions must match):"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Operator"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Value"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Remove condition"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add condition"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add at least one type before defining relationships."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "From type"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "To type"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Label on \"from\" side"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Label on \"to\" side"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Cardinality"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add relationship"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Attributes of the link itself (e.g. \"member from/to years\") — one fixed value per linked pair, not per entry."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "An entry cannot be published while one of its links lacks it."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "Add edge attribute"
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "A group is a self-contained directory on this site (e.g. “Music” vs “Companies”). Types in different groups don’t appear together in the admin list, the group archive, or a group-scoped block."
 msgstr ""
 
-#: build/directory/types-fields.js:232
+#: build/directory/types-fields.js:233
 msgid "No groups — every type is in one shared directory."
 msgstr ""
 
 #. translators: %d: number of types.
-#: build/directory/types-fields.js:233
+#: build/directory/types-fields.js:234
 #, js-format
 msgid "%d type(s)"
 msgstr ""
 
-#: build/directory/types-fields.js:233
+#: build/directory/types-fields.js:234
 msgid "Delete this group? Its types become ungrouped; entries and fields are untouched."
 msgstr ""
 
-#: build/directory/types-fields.js:233
+#: build/directory/types-fields.js:234
 msgid "New group name"
 msgstr ""
 
-#: build/directory/types-fields.js:233
+#: build/directory/types-fields.js:234
 msgid "Add group"
 msgstr ""
 

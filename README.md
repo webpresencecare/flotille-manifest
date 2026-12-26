@@ -6,7 +6,7 @@ A directory with your own entry types, fields and links, run by its members, and
 |---|---|
 | **Requires** | WordPress 7.2, PHP 8.4, a block theme for the directory's automatic pages; the Pixel Wall needs the Directory part |
 | **Optional** | [FluentCart](https://wordpress.org/plugins/fluent-cart/) (free: online payment of sponsor status and wall areas; without it, you mark payments by hand), [FluentCRM](https://wordpress.org/plugins/fluent-crm/) (free: which contacts may join, claim, edit or be featured), a free [CARTO](https://carto.com/basemaps/) key or your own tile server (interactive maps) |
-| **Stable tag** | 0.3.7 |
+| **Stable tag** | 0.3.8 |
 | **License** | GPL-2.0-or-later |
 
 ## What it does

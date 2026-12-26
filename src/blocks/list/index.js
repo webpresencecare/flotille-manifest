@@ -15,7 +15,7 @@ import {
 } from '@wordpress/components';
 import { useEffect, useState } from '@wordpress/element';
 import ServerSideRender from '@wordpress/server-side-render';
-import { __ } from '@wordpress/i18n';
+import { __, _x } from '@wordpress/i18n';
 
 import metadata from './block.json';
 import { fetchSchema } from '../../directory/shared/api';
@@ -129,7 +129,11 @@ registerBlockType( metadata.name, {
 						/>
 						<SelectControl
 							__nextHasNoMarginBottom
-							label={ __( 'Order', 'flotille-manifest' ) }
+							label={ _x(
+								'Order',
+								'sort order',
+								'flotille-manifest'
+							) }
 							value={ order }
 							options={ [
 								{
