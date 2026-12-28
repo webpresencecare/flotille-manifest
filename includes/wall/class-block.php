@@ -190,7 +190,7 @@ class Block {
 					'failed'   => __( 'Your request could not be sent. Please try again.', 'flotille-manifest' ),
 				),
 				'reservedLabel' => $reserved_label,
-				'restUrl'       => $selectable ? rest_url( \Flotille\Manifest\Rest::NAMESPACE . '/wall/requests' ) : '',
+				'restUrl'       => $selectable ? rest_url( \Flotille\Manifest\Rest::REST_NAMESPACE . '/wall/requests' ) : '',
 				'restNonce'     => $selectable ? wp_create_nonce( 'wp_rest' ) : '',
 				'isActiveTab'   => static function (): bool {
 					$context = wp_interactivity_get_context();

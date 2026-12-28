@@ -71,7 +71,7 @@ final class Sponsors {
 	 */
 	public static function register_route(): void {
 		register_rest_route(
-			Rest::NAMESPACE,
+			Rest::REST_NAMESPACE,
 			'/sponsor-requests',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,

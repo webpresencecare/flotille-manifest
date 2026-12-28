@@ -69,9 +69,9 @@ class PluginTest extends Manifest_TestCase {
 	}
 
 	public function test_registers_the_routes(): void {
-		$this->assertArrayHasKey( '/' . Rest::NAMESPACE . '/settings', rest_get_server()->get_routes() );
-		$this->assertArrayHasKey( '/' . Rest::NAMESPACE . '/network-settings', rest_get_server()->get_routes() );
-		$this->assertArrayHasKey( '/' . Rest::NAMESPACE . '/wall-settings', rest_get_server()->get_routes() );
-		$this->assertArrayHasKey( '/' . Rest::NAMESPACE . '/directory-settings', rest_get_server()->get_routes() );
+		$this->assertArrayHasKey( '/' . Rest::REST_NAMESPACE . '/settings', rest_get_server()->get_routes() );
+		$this->assertArrayHasKey( '/' . Rest::REST_NAMESPACE . '/network-settings', rest_get_server()->get_routes() );
+		$this->assertArrayHasKey( '/' . Rest::REST_NAMESPACE . '/wall-settings', rest_get_server()->get_routes() );
+		$this->assertArrayHasKey( '/' . Rest::REST_NAMESPACE . '/directory-settings', rest_get_server()->get_routes() );
 	}
 }

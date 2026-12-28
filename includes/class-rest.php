@@ -34,7 +34,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Rest {
 
 	/** Namespace. */
-	public const NAMESPACE = 'flotille-manifest/v1';
+	public const REST_NAMESPACE = 'flotille-manifest/v1';
 
 	/**
 	 * Hooks.
@@ -53,7 +53,7 @@ final class Rest {
 	public static function routes(): void {
 		$flag = array( 'type' => 'boolean' );
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/settings',
 			array(
 				array(
@@ -74,7 +74,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/wall-settings',
 			array(
 				array(
@@ -91,7 +91,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/network-settings',
 			array(
 				array(

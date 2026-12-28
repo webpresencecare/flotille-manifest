@@ -171,7 +171,7 @@ class Query_Filters {
 	 */
 	public static function routes(): void {
 		register_rest_route(
-			Rest::NAMESPACE,
+			Rest::REST_NAMESPACE,
 			'/facets',
 			array(
 				'methods'             => 'GET',

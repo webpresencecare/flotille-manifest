@@ -176,7 +176,7 @@ class Admin {
 				'window.flotilleManifest = ' . wp_json_encode(
 					array(
 						'root'          => $screen['root'],
-						'restNamespace' => Rest::NAMESPACE,
+						'restNamespace' => Rest::REST_NAMESPACE,
 						'fieldTypes'    => Schema::FIELD_TYPES,
 						'cardinalities' => Schema::CARDINALITIES,
 					)

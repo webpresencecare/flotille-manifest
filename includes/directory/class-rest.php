@@ -27,7 +27,7 @@ class Rest {
 	/**
 	 * REST namespace for every route the plugin owns.
 	 */
-	public const NAMESPACE = 'flotille-manifest/v1';
+	public const REST_NAMESPACE = 'flotille-manifest/v1';
 
 	/**
 	 * Wire hooks.
@@ -45,7 +45,7 @@ class Rest {
 	 */
 	public static function register_routes(): void {
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/schema',
 			array(
 				array(
@@ -62,7 +62,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/directory-settings',
 			array(
 				array(
@@ -79,7 +79,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/porter/export',
 			array(
 				'methods'             => 'GET',
@@ -99,7 +99,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/porter/import',
 			array(
 				'methods'             => 'POST',
@@ -109,7 +109,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/entries',
 			array(
 				'methods'             => 'GET',
@@ -137,7 +137,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/field-values',
 			array(
 				'methods'             => 'GET',
@@ -161,7 +161,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/geo/search',
 			array(
 				'methods'             => 'GET',
@@ -181,7 +181,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/relations/(?P<key>[A-Za-z0-9_-]+)',
 			array(
 				array(
@@ -201,7 +201,7 @@ class Rest {
 
 		// Claims — a member requests to manage an entry; an editor reviews.
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/claims',
 			array(
 				array(
@@ -236,7 +236,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/claims/(?P<id>\d+)/(?P<action>approve|reject)',
 			array(
 				'methods'             => 'POST',
@@ -247,7 +247,7 @@ class Rest {
 
 		// Joining: a signed-in person asks to become a Directory Member (reviewed like a claim).
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/join',
 			array(
 				'methods'             => 'POST',
@@ -264,7 +264,7 @@ class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/claims/release',
 			array(
 				'methods'             => 'POST',

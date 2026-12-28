@@ -55,7 +55,7 @@ class Requests {
 			'required' => true,
 		);
 		register_rest_route(
-			Rest::NAMESPACE,
+			Rest::REST_NAMESPACE,
 			'/wall/requests',
 			array(
 				'methods'             => WP_REST_Server::CREATABLE,
